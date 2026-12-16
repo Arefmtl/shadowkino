@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Vazirmatn } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -10,8 +10,25 @@ import {
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { ThemeSync } from "@/components/theme/ThemeSync";
-import { routing } from "@/i18n/routing";
+import { type AppLocale, routing } from "@/i18n/routing";
+import {
+  buildPageMetadata,
+  getMetadataBase,
+  getSiteUrl,
+  GITHUB_REPO_URL,
+  OG_IMAGE_PATH,
+  SITE_NAME,
+} from "@/lib/site";
 import "../globals.css";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f8fafc" },
+    { media: "(prefers-color-scheme: dark)", color: "#090d16" },
+  ],
+};
 
 const vazirmatn = Vazirmatn({
   subsets: ["arabic", "latin"],
@@ -44,10 +61,59 @@ export async function generateMetadata({
   if (!hasLocale(routing.locales, locale)) {
     return {};
   }
-  const t = await getTranslations({ locale, namespace: "brand" });
-  return {
-    title: `${t("name")} — ${t("tagline")}`,
+  const appLocale = locale as AppLocale;
+  const t = await getTranslations({ locale: appLocale, namespace: "brand" });
+  const defaultTitle = `${t("name")} — ${t("tagline")}`;
+  const pageMeta = buildPageMetadata({
+    locale: appLocale,
+    routePath: "",
+    title: defaultTitle,
     description: t("description"),
+  });
+
+  return {
+    metadataBase: getMetadataBase(),
+    ...pageMeta,
+    title: {
+      default: defaultTitle,
+      template: `%s | ${SITE_NAME}`,
+    },
+    applicationName: SITE_NAME,
+    category: "education",
+    authors: [{ name: "KinoType Contributors", url: GITHUB_REPO_URL }],
+    creator: SITE_NAME,
+    keywords: [
+      "KinoType",
+      "English typing practice",
+      "learn English with videos",
+      "video dictation",
+      "bilingual subtitles",
+      "Persian subtitles",
+      "SRT VTT typing",
+      "آموزش زبان انگلیسی با ویدیو",
+      "تایپ انگلیسی با فیلم",
+      "تقویت لیسنینگ و دیکته انگلیسی",
+      "زیرنویس دوزبانه",
+    ],
+    icons: {
+      icon: [
+        { url: "/icon.svg", type: "image/svg+xml" },
+        { url: "/favicon.ico" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+    },
+    manifest: "/manifest.webmanifest",
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
   };
 }
 
@@ -89,7 +155,24 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
+  const tBrand = await getTranslations({ locale, namespace: "brand" });
   const dir = locale === "fa" ? "rtl" : "ltr";
+  const siteUrl = getSiteUrl();
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: SITE_NAME,
+    url: `${siteUrl}/${locale}`,
+    description: tBrand("description"),
+    image: `${siteUrl}${OG_IMAGE_PATH}`,
+    applicationCategory: "EducationalApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    inLanguage: ["fa", "en"],
+    codeRepository: GITHUB_REPO_URL,
+    license: `${GITHUB_REPO_URL}/blob/main/LICENSE`,
+  };
 
   return (
     <html
@@ -101,6 +184,10 @@ export default async function LocaleLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{ __html: PRE_HYDRATION_THEME_SCRIPT }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       <body className="flex min-h-screen flex-col antialiased">

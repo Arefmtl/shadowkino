@@ -9,6 +9,8 @@
 ![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8)
 ![Tests: Vitest](https://img.shields.io/badge/Tests-Vitest-6e9f18)
 
+![KinoType Social Preview](./public/og-image.png)
+
 **KinoType** is an open-source, 100% local-first web application for learning English through real audio-synced videos, bilingual Persian (`fa`) & English (`en`) subtitles, progressive typing & dictation drills, custom video + `.srt`/`.vtt` support, and optional BYOK / local AI explanations.
 
 ---
@@ -94,6 +96,8 @@ pnpm dev
 Open:
 - Persian (RTL): [http://localhost:3000/fa](http://localhost:3000/fa)
 - English (LTR): [http://localhost:3000/en](http://localhost:3000/en)
+
+When self-hosting or deploying to production, set `NEXT_PUBLIC_SITE_URL` (e.g. `https://kinotype.example.com`) so OpenGraph cards, canonical URLs, `robots.txt`, and `sitemap.xml` resolve to your domain automatically.
 
 ### Verification Commands
 

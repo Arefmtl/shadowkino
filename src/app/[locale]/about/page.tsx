@@ -11,12 +11,33 @@ import {
   Sparkles,
   Upload,
 } from "lucide-react";
+import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
+import { type AppLocale, routing } from "@/i18n/routing";
 import { getLessonSummaries } from "@/lib/lessons";
+import { buildPageMetadata } from "@/lib/site";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) {
+    return {};
+  }
+  const appLocale = locale as AppLocale;
+  const t = await getTranslations({ locale: appLocale, namespace: "about" });
+  return buildPageMetadata({
+    locale: appLocale,
+    routePath: "/about",
+    title: t("title"),
+    description: t("lead"),
+  });
+}
 
 export default async function AboutPage({
   params,
