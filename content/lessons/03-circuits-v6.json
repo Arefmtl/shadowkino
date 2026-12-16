@@ -1,0 +1,125 @@
+{
+  "id": "03-circuits-v6",
+  "youtubeId": "ZoqMiFKspAA",
+  "targetLang": "en",
+  "category": "science",
+  "level": "B1",
+  "durationSec": 285,
+  "title": "03 Circuits v6",
+  "channel": "Code.org",
+  "tags": [
+    "science",
+    "circuits",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.48,
+      "end": 11.54,
+      "text": "One of the coolest things I've discovered about circuits is",
+      "translations": {
+        "fa": "چیز جالبی که درباره مدارها کشف کردم اینه که"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.78,
+      "end": 18.56,
+      "text": "circuitry can be an art form like if I have a creative idea, I can get that creative idea out using circuits.",
+      "translations": {
+        "fa": "مداربندی می‌تونه یه هنر باشه، چون ایده‌های خلاقانه رو می‌شه با مدار پیاده کرد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.3,
+      "end": 24.82,
+      "text": "So if you have ideas, you can use technology to make those ideas come to life.",
+      "translations": {
+        "fa": "پس اگه ایده‌ای دارید، می‌تونید اون رو با استفاده از فناوری عملی کنید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 26.86,
+      "end": 32.3,
+      "text": "Every input or output of a computer is effectively a type of information,",
+      "translations": {
+        "fa": "هر ورودی یا خروجی کامپیوتر در واقع نوعی اطلاعاته"
+      }
+    },
+    {
+      "id": 5,
+      "start": 32.34,
+      "end": 39.18,
+      "text": "which can be represented by on or off electrical signals or ones and zeros.",
+      "translations": {
+        "fa": "که با سیگنال‌های الکتریکی روشن یا خاموش یا صفر و یک قابل نمایشه."
+      }
+    },
+    {
+      "id": 6,
+      "start": 39.4,
+      "end": 46.32,
+      "text": "In order to process the information that comes in as input, and to make the information that is output,",
+      "translations": {
+        "fa": "برای پردازش اطلاعات ورودی و تولید اطلاعات خروجی،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 46.36,
+      "end": 50.04,
+      "text": "a computer needs to modify and combine the input signals.",
+      "translations": {
+        "fa": "کامپیوتر نیاز به اصلاح و ترکیب سیگنال‌های ورودی داره."
+      }
+    },
+    {
+      "id": 8,
+      "start": 50.54,
+      "end": 58.64,
+      "text": "To do this, a computer uses millions of teeny electronic components, which come together to form circuits.",
+      "translations": {
+        "fa": "بنابراین، از میلیون‌ها قطعه الکترونیکی کوچک استفاده می‌کنه که مدار رو تشکیل میدن."
+      }
+    },
+    {
+      "id": 9,
+      "start": 63.04,
+      "end": 68.58,
+      "text": "Let's take a closer look at how circuits can modify and process information that's represented in ones and zeros.",
+      "translations": {
+        "fa": "حالا ببینیم مدارها چطور اطلاعات صفر و یکی رو اصلاح و پردازش می‌کنن."
+      }
+    },
+    {
+      "id": 10,
+      "start": 69.46,
+      "end": 72.24,
+      "text": "This is an incredibly simple circuit.",
+      "translations": {
+        "fa": "این یه مدار بسیار ساده‌ست."
+      }
+    },
+    {
+      "id": 11,
+      "start": 72.28,
+      "end": 75.78,
+      "text": "It takes an electrical signal, on or off, and it flips it.",
+      "translations": {
+        "fa": "یه سیگنال الکتریکی روشن یا خاموش رو می‌گیره و اون رو برمی‌گردونه."
+      }
+    },
+    {
+      "id": 12,
+      "start": 75.82,
+      "end": 83.59,
+      "text": "So if the signal you give it is a 1, the circuit gives you a 0, and if you give the circuit a 0, it gives you a 1.",
+      "translations": {
+        "fa": "پس اگه سیگنال 1 رو بدین، مدار سیگنال 0 رو به شما می‌ده. و اگه سیگنال 0 رو بدین، سیگنال 1 رو بهتون می‌ده."
+      }
+    }
+  ]
+}

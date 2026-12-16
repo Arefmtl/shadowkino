@@ -1,0 +1,126 @@
+{
+  "id": "code-your-own-flappy-game",
+  "youtubeId": "VQ4lo6Huylc",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 94,
+  "title": "Code your own Flappy Game",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "code",
+    "flappy",
+    "game"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.39,
+      "end": 6.81,
+      "text": "Hi everyone, One of the most exiting things of a program is that it can be interactive.",
+      "translations": {
+        "fa": "سلام به همه یکی از هیجان انگیزترین چیزهای یک برنامه این است که می تواند تعاملی باشد."
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.85,
+      "end": 12.4,
+      "text": "Any time someone clicks, tabs or types something at a computer or phone, that generates a event.",
+      "translations": {
+        "fa": "هرموقع کسی در یک کامپیوتر یا تلفن، چیزی را کلیک تایپ یا ضربه بزند، واقعه ای رخ می دهد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.44,
+      "end": 16.39,
+      "text": "and there is some code that decides what to do when an event occurs.",
+      "translations": {
+        "fa": "و کدی هست که تصمیم می گیرد هنگامی که واقعه ای رخ می دهد چکار کند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.43,
+      "end": 22.39,
+      "text": "For example, you could have an eventhandler that sais \"when the mouse is clicked, play a sound\".",
+      "translations": {
+        "fa": "مثلاً ممکن است شما یک واقعه گردان داشته باشید که بگوید «وقتی موس کلیک می شود آهنگی پخش کن»"
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.58,
+      "end": 25.62,
+      "text": "Let's try an activity to see how it works.",
+      "translations": {
+        "fa": "بیایید فعالیتی انجام دهیم تا ببینیم چطور این کار می کند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 25.66,
+      "end": 28.22,
+      "text": "Have you ever heard of the game Flappy Bird?",
+      "translations": {
+        "fa": "آیا تاکنون درباره بازی Flappy Bird شنیده اید؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 28.26,
+      "end": 34.46,
+      "text": "By using eventhandlers, you can learn how to program your very own custom version of Flappy Bird.",
+      "translations": {
+        "fa": "با استفاده از واقعه گردان یاد می گیرید چگونه به نسخه تنظیمی خودتان از Flappy Bird برنامه دهید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 34.5,
+      "end": 40.76,
+      "text": "The code you write involves dragging and dropping blocks, that represents commands for the computer.",
+      "translations": {
+        "fa": "کدی که می نویسید شامل کشیدن و انداختن بلوکهاست که بیانگر دستوراتی برای کامپیوتر است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 40.8,
+      "end": 44.02,
+      "text": "Drag and drop programming is the easiest way to learn...",
+      "translations": {
+        "fa": "برنامه نویسی از طریق کشیدن و انداختن ساده ترین شیوه یادگیری است"
+      }
+    },
+    {
+      "id": 10,
+      "start": 44.06,
+      "end": 47.02,
+      "text": "It's even how university students learn how to code.",
+      "translations": {
+        "fa": "حتی دانشجویان دانشگاه هم به این شیوه کدنویسی را یاد می گیرند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 47.06,
+      "end": 50.97,
+      "text": "But under the hood, each block is represented by real code.",
+      "translations": {
+        "fa": "اما در زیر سطح، هر بلوکی نماینده کدی واقعی است."
+      }
+    },
+    {
+      "id": 12,
+      "start": 51.01,
+      "end": 56.02,
+      "text": "If you take a look at the workspace, there are some green blocks that are filled in for you.",
+      "translations": {
+        "fa": "اگر به فضای کارنگاه کنید، بلوکهای سبزی می بینید که برای شما پر شده اند."
+      }
+    }
+  ]
+}

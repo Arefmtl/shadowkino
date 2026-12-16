@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-songwriting-with-parameters",
+  "youtubeId": "5iDCKkI6y2Y",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 66,
+  "title": "Unplugged - Songwriting with Parameters",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "songwriting",
+    "parameters"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.88,
+      "end": 7.3,
+      "text": "This is the song writing lesson.",
+      "translations": {
+        "fa": "این درس نوشتن موسیقی است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.34,
+      "end": 9.76,
+      "text": "Music isa lot like a computer program.",
+      "translations": {
+        "fa": "موسیقی بسیار شبیه یک برنامه کامپیوتری است."
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.26,
+      "end": 14.64,
+      "text": "The written notes and words tell the singer exactly what to do.",
+      "translations": {
+        "fa": "نوتها و کلمات نوشته شده به خواننده دقیقا می گوید چکار کند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 14.76,
+      "end": 19.84,
+      "text": "Some parts of music are used over and over again. We call this the chorus.",
+      "translations": {
+        "fa": "برخی قسمتهای موسیقی بارها و بارها تکرار می شود. ما اینها را کر می نامیم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 21.04,
+      "end": 27.12,
+      "text": "In a computer program, the parts of the program used over and over again are called functions.",
+      "translations": {
+        "fa": "دریک برنامه کامپیوتری، قسمتهایی از برنامه که بارها و بارها استفاده می شود تابع نامیده می شود."
+      }
+    },
+    {
+      "id": 6,
+      "start": 27.94,
+      "end": 34.38,
+      "text": "When you read song lyrics, and it says the word \"chorus\", do you sing the word chorus?",
+      "translations": {
+        "fa": "وقتی که ترانه آهنگ را می خوانی، و کلمه «کر» را می گوید، آیا شما کلمه کر را می خوانید؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.62,
+      "end": 39.64,
+      "text": "No, you look at the top of the page to see what words make up the chorus.",
+      "translations": {
+        "fa": "نه، شما به بالای صفحه نگاه می کنید تا ببینید کدام کلمات کر را می سازد."
+      }
+    },
+    {
+      "id": 8,
+      "start": 39.68,
+      "end": 45.42,
+      "text": "In this lesson, you'll learn a silly little song called Little Bunny Foo Foo.",
+      "translations": {
+        "fa": "در این درس، یک آهنگ کوتاه مسخره به نام Little Bunny Foo Foo را می آموزید"
+      }
+    },
+    {
+      "id": 9,
+      "start": 45.71,
+      "end": 50.6,
+      "text": "The song has a chorus that you will sing several times over and over again.",
+      "translations": {
+        "fa": "این آهنگ یک کری دارد که شما چندین بار بارها و بارها می خوانید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.44,
+      "end": 55.7,
+      "text": "A function is a piece of code that you can call and use over and over again.",
+      "translations": {
+        "fa": "تابع بخشی از یک کد است که شما می توانید چندین بار آن را بگویید و استفاده کنید"
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.99,
+      "end": 58.58,
+      "text": "It makes programming easier and more efficient,",
+      "translations": {
+        "fa": "این کار برنامه نویسی را ساده تر و کارآمدتر می سازد،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 58.62,
+      "end": 62.5,
+      "text": "so you don't have to write out the steps of your function over and over again.",
+      "translations": {
+        "fa": "بنابراین شما مجبور نیستید گامهای تابع را بارها و بارها بنویسید"
+      }
+    }
+  ]
+}

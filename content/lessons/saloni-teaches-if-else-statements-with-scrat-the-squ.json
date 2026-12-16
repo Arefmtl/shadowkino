@@ -1,0 +1,99 @@
+{
+  "id": "saloni-teaches-if-else-statements-with-scrat-the-squ",
+  "youtubeId": "QM8fAy47kHc",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 50,
+  "title": "Saloni teaches If-Else statements with Scrat the Squirrel from Ice Age",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "saloni",
+    "teaches",
+    "else"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.33,
+      "end": 6,
+      "text": "An if-else statement is a decision between two things. For example, IF Scrat the squirrel",
+      "translations": {
+        "fa": "یک جمله ی if-else (اگر-در غیر این صورت) تصمیم گیری بین دو چیز است. برای مثال، اگر اسکرت سنجابه"
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.04,
+      "end": 11.84,
+      "text": "finds the acorn, then he's happy. ELSE he's sad, and keeps searching. Now let's see how",
+      "translations": {
+        "fa": "بلوط را پیدا کند، خوشحال است. در غیر این صورت غمگین است، و به جستجو ادامه می دهد. حالا بیایید ببینیم چگونه"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.88,
+      "end": 17.12,
+      "text": "we can use an if-else statement with our buddy Scrat. This block looks the same as the \"if\"",
+      "translations": {
+        "fa": "می توانیم با رفیقمان اسکرت از یک جمله ی if-else استفاده کنیم. این بلوک دقیقا مشابه بلوک if"
+      }
+    },
+    {
+      "id": 4,
+      "start": 17.16,
+      "end": 22.18,
+      "text": "block, but there's an extra part on the bottom that says \"else\". If I put a \"move forward\"",
+      "translations": {
+        "fa": "به نظر می رسد، اما یک قسمت اضافه در پایین هست که می گوید \"else\"(در غیر این صورت). اگر من یک بلوک \"move forward\""
+      }
+    },
+    {
+      "id": 5,
+      "start": 22.22,
+      "end": 27.32,
+      "text": "block where it says \"do\" and a \"turn left\" block where it says \"else\", that means Scrat",
+      "translations": {
+        "fa": "جایی که نوشته \"do\"(انجام بده) و یک بلوک \"turn left\" جایی که نوشته \"else\" بگذارم، معنیش این است که اسکرت"
+      }
+    },
+    {
+      "id": 6,
+      "start": 27.36,
+      "end": 31.67,
+      "text": "the squirrel will move forward if there's a path ahead. If there's not a path ahead,",
+      "translations": {
+        "fa": "سنجابه اگر یک مسیر روبرویش باشد به جلو حرکت می کند. اگر مسیری روبرویش نباشد"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.71,
+      "end": 37.45,
+      "text": "Scrat will turn left. It's making a decision and doing one of the two actions based on",
+      "translations": {
+        "fa": "اسکرت به چپ میچرخد. او دارد یک تصمیم می گیرد و یکی از دو عمل را، بر اساس آن تصمیم"
+      }
+    },
+    {
+      "id": 8,
+      "start": 37.49,
+      "end": 42.32,
+      "text": "that decision. And just like \"if\" blocks, you can put \"if-else\" blocks inside \"repeat\"",
+      "translations": {
+        "fa": "انجام می دهد. و درست مثل بلوک های \"if\" شما می توانید بلوک های \"if-else\" را داخل بلوک"
+      }
+    },
+    {
+      "id": 9,
+      "start": 42.36,
+      "end": 46.31,
+      "text": "blocks. Now let's help Scrat the squirrel get that acorn!",
+      "translations": {
+        "fa": "\"repeat\" بگذارید. حالا بیایید به اسکرت سنجابه کمک کنیم آن بلوط را بدست بیاورد!"
+      }
+    }
+  ]
+}

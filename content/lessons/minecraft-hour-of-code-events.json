@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-hour-of-code-events",
+  "youtubeId": "4eL3v0-FMkA",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 92,
+  "title": "Minecraft Hour of Code: Events",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "minecraft",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.7,
+      "end": 10.28,
+      "text": "On this next level, you can pick to be either Steve or Alex.",
+      "translations": {
+        "fa": "در این مرحله، می‌توانید انتخاب کنید که استیو یا الکس باشید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.32,
+      "end": 16.63,
+      "text": "Press the arrow buttons on your keyboard to move up, down, left, and right.",
+      "translations": {
+        "fa": "برای حرکت به پایین، چپ و راست از دکمه های جهت دار کیبورد استفاده کنید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.67,
+      "end": 20.85,
+      "text": "Now you can move around a level wherever you want.",
+      "translations": {
+        "fa": "اکنون شما می توانید یک سطح به اطراف حرکت کنید هر جا که می خواهید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.89,
+      "end": 27.3,
+      "text": "To use a creature, just walk towards it, turn to face it, and press the spacebar.",
+      "translations": {
+        "fa": "برای استفاده از یک موجود، به سوی آن حرکت کنید، رو به روی آن spacebar را فشار دهید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.34,
+      "end": 34.24,
+      "text": "If you're using a touch screen, swipe up, down, left, and right to move around.",
+      "translations": {
+        "fa": "اگر از یک صفحه لمسی استفاده می کنید، برای حرکت به اطراف، دست خود را به آن طرف بکشید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 34.28,
+      "end": 38.79,
+      "text": "Then tap the game to use the item in front of you.",
+      "translations": {
+        "fa": "سپس روی بازی ضربه بزنید تا از آیتم مقابلتان استفاده کنید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 38.83,
+      "end": 41.06,
+      "text": "But what happens when you use it?",
+      "translations": {
+        "fa": "اما وقتی از آن استفاده می کنید چه اتفاقی می افتد"
+      }
+    },
+    {
+      "id": 8,
+      "start": 41.1,
+      "end": 46.81,
+      "text": "In Minecraft, sheep drop wool when you shear them, cows run away when you hit them, and",
+      "translations": {
+        "fa": "وقتی پشم گوسفندان را می زنید پشمشان می ریزد، وقتی گاوها را می زنید فرارمی کنند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 46.85,
+      "end": 51.18,
+      "text": "creepers explode when you get near them.",
+      "translations": {
+        "fa": "و وقتی به خزنده ها نزدیک می شوید منفجر می شوند"
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.22,
+      "end": 55.4,
+      "text": "These reactions happen thanks to something called events.",
+      "translations": {
+        "fa": "این واکنشها در نتیجه چیزی رخ می دهد که وقایع نام دارند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.44,
+      "end": 59.97,
+      "text": "Events tell your program to listen or wait for when something happens.",
+      "translations": {
+        "fa": "وقایع به برنامه شما می گویند که گوش کند یا منتظر وقتی باشد که اتفاقی می افتد"
+      }
+    },
+    {
+      "id": 12,
+      "start": 60.01,
+      "end": 62.82,
+      "text": "And when it does, perform an action.",
+      "translations": {
+        "fa": "و زمانی که اتفاقی می افتد، عملی را انجام دهد."
+      }
+    }
+  ]
+}

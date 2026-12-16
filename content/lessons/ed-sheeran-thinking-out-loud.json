@@ -1,0 +1,149 @@
+{
+  "id": "ed-sheeran-thinking-out-loud",
+  "youtubeId": "lp-EO5I60KA",
+  "targetLang": "en",
+  "category": "music",
+  "level": "A2",
+  "durationSec": 297,
+  "title": "Ed Sheeran - Thinking Out Loud [Official Video]",
+  "channel": "Ed Sheeran",
+  "tags": [
+    "music",
+    "lyrics",
+    "pop"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.85,
+      "end": 13.1,
+      "text": "When your legs don't work like they used to before",
+      "translations": {
+        "fa": "وقتی پاهایت دیگر مثل قدیم‌ها توان راه رفتن ندارند"
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "used to",
+              "pos": "semi-modal",
+              "meaning": "در گذشته عادت داشت / قبلاً این‌طور بود",
+              "usage": "برای بیان وضعیت یا عادت‌های گذشته که دیگر ادامه ندارند."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "start": 14.63,
+      "end": 18.6,
+      "text": "And I can't sweep you off of your feet",
+      "translations": {
+        "fa": "و دیگر نمی‌توانم با شگفتی از جا بلندت کنم (دلت را ببرم)"
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "sweep someone off their feet",
+              "pos": "idiom",
+              "meaning": "کسی را یک‌باره شیفته و مجذوب خود کردن",
+              "usage": "اصطلاحی عاشقانه و بسیار رایج در موسیقی و داستان‌ها."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.83,
+      "end": 25.1,
+      "text": "Will your mouth still remember the taste of my love?",
+      "translations": {
+        "fa": "آیا لبانت هنوز طعم عشق مرا به یاد خواهند داشت؟"
+      }
+    },
+    {
+      "id": 4,
+      "start": 27.02,
+      "end": 30.79,
+      "text": "Will your eyes still smile from your cheeks?",
+      "translations": {
+        "fa": "آیا چشمانت هنوز از روی گونه‌هایت لبخند خواهند زد؟"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.79,
+      "end": 39.6,
+      "text": "And, darling, I will be loving you 'til we're 70",
+      "translations": {
+        "fa": "و عزیزم، تا ۷۰ سالگی‌مان هم همچنان عاشقت خواهم بود"
+      }
+    },
+    {
+      "id": 6,
+      "start": 43.21,
+      "end": 52.6,
+      "text": "And, baby, my heart could still fall as hard at 23",
+      "translations": {
+        "fa": "و عشقم، قلب من هنوز هم می‌تواند به شدت ۲۳ سالگی عاشق شود"
+      }
+    },
+    {
+      "id": 7,
+      "start": 53.53,
+      "end": 62.29,
+      "text": "And I'm thinking 'bout how people fall in love in mysterious ways",
+      "translations": {
+        "fa": "و دارم فکر می‌کنم که چطور آدم‌ها به شکل‌های مرموزی عاشق می‌شوند"
+      }
+    },
+    {
+      "id": 8,
+      "start": 62.29,
+      "end": 66.9,
+      "text": "Maybe just the touch of a hand",
+      "translations": {
+        "fa": "شاید فقط با لمس یک دست"
+      }
+    },
+    {
+      "id": 9,
+      "start": 68.18,
+      "end": 74.49,
+      "text": "Well, me, I fall in love with you every single day",
+      "translations": {
+        "fa": "خب، درباره من، من هر روز از نو عاشقت می‌شوم"
+      }
+    },
+    {
+      "id": 10,
+      "start": 74.49,
+      "end": 79.31,
+      "text": "And I just wanna tell you I am",
+      "translations": {
+        "fa": "و فقط می‌خواهم به تو بگویم که هستم"
+      }
+    },
+    {
+      "id": 11,
+      "start": 79.31,
+      "end": 82.1,
+      "text": "So honey now",
+      "translations": {
+        "fa": "پس عزیزم همین حالا"
+      }
+    },
+    {
+      "id": 12,
+      "start": 84.68,
+      "end": 88.4,
+      "text": "Take me into your loving arms",
+      "translations": {
+        "fa": "مرا در آغوش مهربانت بگیر"
+      }
+    }
+  ]
+}

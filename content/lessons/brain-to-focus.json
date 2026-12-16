@@ -1,0 +1,137 @@
+{
+  "id": "brain-to-focus",
+  "youtubeId": "Hu4Yvq-g7_Y",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 957,
+  "title": "How to get your brain to focus | Chris Bailey | TEDxManchester",
+  "channel": "TEDx Talks",
+  "tags": [
+    "focus",
+    "productivity",
+    "habits"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.58,
+      "end": 16.61,
+      "text": "A few years ago, I began to observe something in my own behavior that made me a bit uncomfortable.",
+      "translations": {
+        "fa": "چند سال پیش متوجه نکته‌ای در رفتار خودم شدم که کمی احساس ناراحتی به من می‌داد."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "a bit uncomfortable",
+              "pos": "adjective phrase",
+              "meaning": "کمی معذب / تا حدی ناراحت",
+              "usage": "«a bit» شدت صفت منفی را مودبانه و محاوره‌ای ملایم می‌کند."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "start": 16.64,
+      "end": 25.75,
+      "text": "And that was that from the moment that I woke up to the end of the day, my life was a series of screens.",
+      "translations": {
+        "fa": "و آن این بود که از لحظه‌ای که از خواب بیدار می‌شدم تا پایان روز، زندگی‌ام مجموعه‌ای از صفحه‌نمایش‌ها بود."
+      }
+    },
+    {
+      "id": 3,
+      "start": 25.79,
+      "end": 30.11,
+      "text": "I started the day with the thing that woke me up first thing in the morning, my phone,",
+      "translations": {
+        "fa": "روز را با چیزی شروع می‌کردم که اول صبح بیدارم می‌کرد، یعنی گوشی موبایلم،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 30.15,
+      "end": 34.37,
+      "text": "and so I sat there in bed watching various cooking videos on Instagram",
+      "translations": {
+        "fa": "و همان‌جا توی تخت می‌نشستم و ویدیوهای مختلف آشپزی در اینستاگرام تماشا می‌کردم"
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.41,
+      "end": 37.42,
+      "text": "and bouncing around between a bunch of different applications.",
+      "translations": {
+        "fa": "و مدام بین کلی اپلیکیشن مختلف جابه‌جا می‌شدم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 37.46,
+      "end": 43.92,
+      "text": "But then it was time to get out of bed and cook breakfast, and so the thing that I focused then on,",
+      "translations": {
+        "fa": "اما بعد نوبت بیرون آمدن از تخت و درست کردن صبحانه می‌رسید و آن موقع چیزی که رویش تمرکز می‌کردم،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 43.96,
+      "end": 49.37,
+      "text": "in addition to the omelette in the pan, was the iPad that was right next to the oven.",
+      "translations": {
+        "fa": "علاوه بر املت توی ماهیتابه، آیپدی بود که درست کنار اجاق گاز قرار داشت."
+      }
+    },
+    {
+      "id": 8,
+      "start": 49.41,
+      "end": 53.66,
+      "text": "And then it was time to do some work, and so I went to a different screen",
+      "translations": {
+        "fa": "و بعد وقت انجام کار می‌رسید و می‌رفتم سراغ یک صفحه‌نمایش دیگر"
+      }
+    },
+    {
+      "id": 9,
+      "start": 53.7,
+      "end": 55.7,
+      "text": "which was attached to another screen itself.",
+      "translations": {
+        "fa": "که خودش به یک صفحه‌نمایش دیگر وصل بود."
+      }
+    },
+    {
+      "id": 10,
+      "start": 55.74,
+      "end": 62.74,
+      "text": "All the while, this little devil on my wrist was tapping and beeping and blooping and distracting me",
+      "translations": {
+        "fa": "در تمام این مدت، این شیطان کوچک روی مچم مدام ضربه می‌زد و بوق می‌کشید و حواسم را پرت می‌کرد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 62.78,
+      "end": 66.59,
+      "text": "as I was trying to get important stuff done.",
+      "translations": {
+        "fa": "در حالی که سعی می‌کردم کارهای مهمم را انجام دهم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 67.95,
+      "end": 74.11,
+      "text": "But there was one particular offender out of all of these different devices",
+      "translations": {
+        "fa": "اما بین همه این دستگاه‌های مختلف یک مقصر اصلی وجود داشت"
+      }
+    }
+  ]
+}

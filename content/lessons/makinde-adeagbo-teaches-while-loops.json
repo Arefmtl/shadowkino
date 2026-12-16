@@ -1,0 +1,99 @@
+{
+  "id": "makinde-adeagbo-teaches-while-loops",
+  "youtubeId": "F8H-41bpJ6E",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 38,
+  "title": "Makinde Adeagbo teaches While Loops",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "makinde",
+    "adeagbo",
+    "teaches"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.78,
+      "end": 7.1,
+      "text": "While loops are pretty similar to what you do in everyday life.",
+      "translations": {
+        "fa": "درحالیکه حلقه ها کاملاً شبیه کارهایی که می کنید و زندگی روزمره است"
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.14,
+      "end": 12.3,
+      "text": "Imagine you are washing your car and you will keep scrubbing until it's clean.",
+      "translations": {
+        "fa": "تصور کنید دارید ماشینتان را می شوئید شما به سابیدن ادامه می دهد تا تمیز شود بنابراین تاوقتی که ماشین تمیز نیست"
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.34,
+      "end": 15.8,
+      "text": "So while it's not clean, you continue to scrub.",
+      "translations": {
+        "fa": "شما به سابیدن ادامه می دهد تا تمیز شود بنابراین تاوقتی که ماشین تمیز نیست به سابیدن ادامه بده. بنابراین در تمام مدت این چیزها را ارزیابی می کنید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 15.84,
+      "end": 18.22,
+      "text": "So you are evaluating the stains all the time.",
+      "translations": {
+        "fa": "به سابیدن ادامه بده. بنابراین در تمام مدت این چیزها را ارزیابی می کنید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 18.26,
+      "end": 21.66,
+      "text": "Hey there ! You got a new loop to help your farmer out.",
+      "translations": {
+        "fa": "سلام شما حلقه جدیدی برای کمک به کشاورز خود دارید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 21.7,
+      "end": 24.98,
+      "text": "It's called a “while” loop. It's pretty simple actually.",
+      "translations": {
+        "fa": "اسم آن while loop است. آن کاملاً ساده است وقتی یک گزاره"
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.02,
+      "end": 29.16,
+      "text": "While the statement at the top is true, do something.",
+      "translations": {
+        "fa": "اسم آن while loop است. آن کاملاً ساده است وقتی یک گزاره در بالا درست است کاری بکن، مثلاً اگر یک توده ای وجود دارد"
+      }
+    },
+    {
+      "id": 8,
+      "start": 29.2,
+      "end": 34.03,
+      "text": "For example, while there is a pile, remove one shovel full.",
+      "translations": {
+        "fa": "کاری بکن، مثلاً اگر یک توده ای وجود دارد آن را با بیل بردار به جلو برو و با کشاورزت آن را امتحان کن"
+      }
+    },
+    {
+      "id": 9,
+      "start": 34.34,
+      "end": 36.55,
+      "text": "Go ahead and give it a try with your farmer.",
+      "translations": {
+        "fa": "آن را با بیل بردار به جلو برو و با کشاورزت آن را امتحان کن"
+      }
+    }
+  ]
+}

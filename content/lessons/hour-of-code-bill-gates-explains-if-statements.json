@@ -1,0 +1,126 @@
+{
+  "id": "hour-of-code-bill-gates-explains-if-statements",
+  "youtubeId": "m2Ux2PnJe6E",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 107,
+  "title": "Hour of Code - Bill Gates explains If statements",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "hour",
+    "code",
+    "bill"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.9,
+      "end": 2.96,
+      "text": "People make decisions every day.",
+      "translations": {
+        "fa": "مردم هر روز تصمیم های بسیاری میگیرند"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3,
+      "end": 6.66,
+      "text": "For example before you go outside you kind of have an IF statement that says,",
+      "translations": {
+        "fa": "برای مثال، قبل از بیرون رفتن از خانه شما به نوعی فکر میکنید که \"اگر\""
+      }
+    },
+    {
+      "id": 3,
+      "start": 6.7,
+      "end": 9.96,
+      "text": "IF it's raining, THEN I need to get my jacket.",
+      "translations": {
+        "fa": "اگر قرار است که امروز باران ببارد، من بهتر است که ژاکت ببرم"
+      }
+    },
+    {
+      "id": 4,
+      "start": 10,
+      "end": 15.96,
+      "text": "And, computers are amazing once you decide those kinds of statements,",
+      "translations": {
+        "fa": "کامپیوترها شگفت انگیز عمل میکنند وقتی که شما راجع به این نوع اظهارات بریشان تصمیم می گیرید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 16,
+      "end": 20.96,
+      "text": "that they can reliably execute those things at unbelievable speed.",
+      "translations": {
+        "fa": "آنها میتوانند همه این تصمیمات را به درستی و با سرعتی باور نکردنی اجرا کنند"
+      }
+    },
+    {
+      "id": 6,
+      "start": 21,
+      "end": 31.37,
+      "text": "And so, a computer program really is a little bit of math and some IF statements, where the decision gets made.",
+      "translations": {
+        "fa": "یک برنامه کامپیوتری در حقیقت تشکیل شده از کمی ریاضی و از مقداری اظهارات \"اگر\" برای زمانی که تصمیم گیری نیاز باشد"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.41,
+      "end": 39.76,
+      "text": "So, in this puzzle the IF block helps the zombie make a decision, it checks something.",
+      "translations": {
+        "fa": "در این تمرین بلوک اگربه یک مره (زامبی) کمک می کند تا چیزی را چک کند وبعد تصمیم بگیرد"
+      }
+    },
+    {
+      "id": 8,
+      "start": 39.8,
+      "end": 44.96,
+      "text": "For example let's use the block that says, \"if there's a path to the left,\"",
+      "translations": {
+        "fa": "برای مثال ما فرمان \"اگر یک مسیر به سمت چپ وجود دارد\" را داریم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 45,
+      "end": 47.96,
+      "text": "and put a \"turn left\" command inside it.",
+      "translations": {
+        "fa": "بعد فرمان چرخش به چپ را به داخل آن قرا دهیم"
+      }
+    },
+    {
+      "id": 10,
+      "start": 48,
+      "end": 53.66,
+      "text": "So, we're telling the zombie to check its surroundings, see if there's that path on the left,",
+      "translations": {
+        "fa": "الان ما به زامبی میگوییم که اطرافش را بررسی کند و اول ببینید اگر مسیر سمت چپ وجود دارد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 53.7,
+      "end": 55.96,
+      "text": "and if so, make that turn.",
+      "translations": {
+        "fa": "و اگر چنین است، به سمت چپ بپیچد"
+      }
+    },
+    {
+      "id": 12,
+      "start": 56,
+      "end": 63.96,
+      "text": "And then we use the \"move forward\" block inside this \"repeat\" to get it to keep moving forward as long as",
+      "translations": {
+        "fa": "وحالا ما با استفاده از بلوک \"حرکت به جلو\" در داخل این \"تکرار\" به او فرمان می دهیم که حرکت رو به جلو را ادامه دهد تا زمانی که"
+      }
+    }
+  ]
+}

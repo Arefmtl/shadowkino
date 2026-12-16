@@ -1,0 +1,81 @@
+{
+  "id": "course-1-unplugged-happy-maps",
+  "youtubeId": "hrnhiKAQ1_k",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 49,
+  "title": "Course 1 - Unplugged - Happy Maps",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "course",
+    "unplugged",
+    "happy"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.1,
+      "end": 8.99,
+      "text": "This lesson is called Happy Maps. Today we're gonna help",
+      "translations": {
+        "fa": "اسم این درس نقشه های شاد است. امروز می خواهیم به دوست کوچک"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.03,
+      "end": 17.99,
+      "text": "our furry little friend Flurb get to her fruit. Make your Flurb go to your fruit. To do this",
+      "translations": {
+        "fa": "پشمالو خود Flurb کمک کنیم به میوه اش برسد. کاری کنید Flurb به میوه شما برسد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 18.03,
+      "end": 22.75,
+      "text": "you'll need to figure out which way the Flurb needs to go and direct her with arrows. In",
+      "translations": {
+        "fa": "برای این کارشما باید بفهمید او باید از کدام مسیر برود و وی را با علامتها راهنمایی کنید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.79,
+      "end": 28.01,
+      "text": "order for the Flurb to get to the apple, what direction does the Flurb have to go? Line",
+      "translations": {
+        "fa": "برای اینکه Flurb به سیب برسد، باید از چه مسیری برود؟"
+      }
+    },
+    {
+      "id": 5,
+      "start": 28.05,
+      "end": 35.27,
+      "text": "to make it go up. And to get it there you circle the direction that it has to go. Create",
+      "translations": {
+        "fa": "خط کشی کنید تا بالا برود. و برای اینکه به آنجا برسد دور مسیررا دایره بکشید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.31,
+      "end": 41.09,
+      "text": "your algorithm by gluing arrows next to the map that you're trying to solve. The second",
+      "translations": {
+        "fa": "با چسباندن علامتها به نقشه ای که دارید حل می کنید الگوریتم خود را ایجاد کنید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.13,
+      "end": 47.73,
+      "text": "one it's the same but it's going down. It's like programming with paper. And that's it!",
+      "translations": {
+        "fa": "مورد دوم نیز همین طور است اما پایین می رود مثل برنامه نویسی با کاغذ است. به همین سادگی!"
+      }
+    }
+  ]
+}

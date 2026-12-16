@@ -1,0 +1,99 @@
+{
+  "id": "unplugged-the-big-event",
+  "youtubeId": "XoApWo-IrI4",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 52,
+  "title": "Unplugged: The Big Event",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "event",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.97,
+      "end": 8.2,
+      "text": "This lesson is called The Big Event.",
+      "translations": {
+        "fa": "اسم این درس واقعه بزرگ است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.24,
+      "end": 12.81,
+      "text": "It's all about how we can control our programs,and actually change the way a program runs",
+      "translations": {
+        "fa": "این درس درباره این است که چگونه می توانیم برنامه خود را کنترل کنیم، و درواقع شیوه اجرای"
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.85,
+      "end": 17.84,
+      "text": "on the fly, using Events, like the push of a button, or the click of a mouse.",
+      "translations": {
+        "fa": "برنامه را با استفاده از وقایع به سرعت تغییر دهیم، مثل فشاردادن یک دکمه یا کلیک یک موس."
+      }
+    },
+    {
+      "id": 4,
+      "start": 17.88,
+      "end": 22.36,
+      "text": "For this lesson, you'll be using a paper controller.",
+      "translations": {
+        "fa": "برای این درس، شما از یک کنترلگر کاغذی استفاده خواهید کرد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.62,
+      "end": 26.08,
+      "text": "It's just like a real life video game.",
+      "translations": {
+        "fa": "که مثل یک بازی ویدئویی واقعی است."
+      }
+    },
+    {
+      "id": 6,
+      "start": 27.04,
+      "end": 29.58,
+      "text": "An event is an action, that causes something to happen.",
+      "translations": {
+        "fa": "یک واقعه عملی است که باعث می شود چیزی اتفاق بیفتد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 30.3,
+      "end": 34.54,
+      "text": "It's like when you click the button on a mouse and a webpage loads, that's an event.",
+      "translations": {
+        "fa": "مثل وقتی که شما دکمه موس را کلیک می کنید و یک صفحه بارگیری می شود، این یک واقعه است."
+      }
+    },
+    {
+      "id": 8,
+      "start": 34.58,
+      "end": 39.49,
+      "text": "When you touch your screen on a tablet to scroll, that's an event also.",
+      "translations": {
+        "fa": "وقتی صفحه نمایش خود را در تبلت لمس می کنید تا روی صفحه حرکت کنید، این هم یک واقعه است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 39.53,
+      "end": 44.29,
+      "text": "Events are a great way of letting the user direct your program, whenever they need or want to.",
+      "translations": {
+        "fa": "وقایع شیوه بسیار خوبی برای این است که به کاربر اجازه دهید برنامه شما را هروقت می خواهد یا نیاز دارد کنترل کند."
+      }
+    }
+  ]
+}

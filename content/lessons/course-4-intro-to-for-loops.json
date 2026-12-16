@@ -1,0 +1,99 @@
+{
+  "id": "course-4-intro-to-for-loops",
+  "youtubeId": "AIlCLjjm8M0",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B2",
+  "durationSec": 57,
+  "title": "Course 4: Intro to For Loops",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "course",
+    "intro",
+    "loops"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.4,
+      "end": 10.27,
+      "text": "When you use a repeat block to loop your code how does the computer know when it's repeated",
+      "translations": {
+        "fa": "وقتی شما از یک بلوک تکرارشونده برای تکرار حلقه خود استفاده می کنید، کامپیوتر چگونه می فهمد"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.31,
+      "end": 15.82,
+      "text": "enough times? The repeat block is actually hiding a more sophisticated piece of code",
+      "translations": {
+        "fa": "آن به تعداد کافی تکرار شده است؟ بلوک تکرارشونده درواقع قطعه کدی پیچیده تر"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.86,
+      "end": 21.55,
+      "text": "called a for loop which counts from a starting value up to an ending value by a specific",
+      "translations": {
+        "fa": "موسوم به حلقه برای (a for loop) را مخفی می کند که با توالی خاصی از یک مقدارشروع تا مقداری پایانی"
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.59,
+      "end": 30.59,
+      "text": "increment. For example, a repeat 3 block counts from 1 to 3 by 1. Every time it counts, it",
+      "translations": {
+        "fa": "را می شمارد. به عنوان مثال، یک بلوک تکرارشونده 3تایی از 1 تا 3 را با توالی 1 می شمرد. هربار که آن می شمرد،"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.63,
+      "end": 35.78,
+      "text": "runs the code inside the loop. The for loop knows how many times it has run by using a",
+      "translations": {
+        "fa": "کد داخل حلقه را اجرا می کند. حلقه برای با استفاده از یک متغیر شمارنده می داند چندبار اجرا شده است"
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.82,
+      "end": 39.98,
+      "text": "counter variable that is set to the starting value at the beginning of the loop and has",
+      "translations": {
+        "fa": "به این متغیردر ابتدای حلقه مقداری شروعی داده شده است"
+      }
+    },
+    {
+      "id": 7,
+      "start": 40.02,
+      "end": 44.27,
+      "text": "the increment added to it each time the loop is run. As soon as the counter variable is",
+      "translations": {
+        "fa": "و هربار که حلقه اجرا می شود، میزان افزایش به آن اضافه می شود. به مجرد اینکه متغیر شمارنده"
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.31,
+      "end": 51.32,
+      "text": "greater than the ending value the loop stops running. The benefit of using a real for loop",
+      "translations": {
+        "fa": "بزرگتر از مقدار پایانی شود، حلقه اجرا نمی شود. فایده استفاده از یک حلقه برای واقعی به جای"
+      }
+    },
+    {
+      "id": 9,
+      "start": 51.36,
+      "end": 56.31,
+      "text": "instead of the repeat block is that you can actually see the counter variable and use it in your loop.",
+      "translations": {
+        "fa": "بلوک تکرارشونده این است که شما می توانید درواقع متغیرشمارنده را ببینید ودرحلقه خود استفاده کنید."
+      }
+    }
+  ]
+}

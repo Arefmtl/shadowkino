@@ -1,0 +1,117 @@
+{
+  "id": "lesson-18-internet-unplugged-activity",
+  "youtubeId": "Zs26JgnWbTE",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 58,
+  "title": "Lesson 18 - Internet - unplugged activity",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "lesson",
+    "internet",
+    "unplugged"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.1,
+      "end": 10.36,
+      "text": "This activity explains, in a easy-to-understand way, how the internet works.",
+      "translations": {
+        "fa": "این فعالیت به روشی که فهم آن آسان است، نشان می‌دهد که اینترنت چگونه کار می‌کند."
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.4,
+      "end": 14.08,
+      "text": "We explain all the terminology you'll need in simple terms,",
+      "translations": {
+        "fa": "ما تمام اصطلاحاتی را که شما به آن ها نیاز پیدا خواهید کرد، به سادگی توضیح خواهیم داد"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.12,
+      "end": 17.88,
+      "text": "so that students can simulate transmitting messages, like an email.",
+      "translations": {
+        "fa": "به طوری که دانش آموزان می توانند انتقال پیام را، مانند یک ایمیل، شبیه سازی کنند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 17.92,
+      "end": 22.96,
+      "text": "Students will transmit messages while pretending to be one of three transmission methods:",
+      "translations": {
+        "fa": "دانش آموزان در حالی که یکی از سه روش انتقال را نمایش می دهند پیام ها را انتقال می دهند:"
+      }
+    },
+    {
+      "id": 5,
+      "start": 23,
+      "end": 26.22,
+      "text": "wireless internet (WIFI), DSL or fiber-optic.",
+      "translations": {
+        "fa": "اینترنت بی سیم (WIFI) یا DSL و یا فیبر نوری."
+      }
+    },
+    {
+      "id": 6,
+      "start": 26.4,
+      "end": 30.96,
+      "text": "The students who represent WIFI, will have to wear the message they're transmitting on their head,",
+      "translations": {
+        "fa": "دانش آموزانی که WIFI را نشان می دهند، باید پیام هایی را که فرستاده می شوند بر روی سر خود قرار دهند،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31,
+      "end": 34.66,
+      "text": "because WIFI is the most likely to drop some information.",
+      "translations": {
+        "fa": "چون WIFI احتمال بیشتری برای از دست دادن اطلاعات دارد."
+      }
+    },
+    {
+      "id": 8,
+      "start": 34.7,
+      "end": 39.76,
+      "text": "The students pretending to be DSL or cable will carry the message on the back to their hand",
+      "translations": {
+        "fa": "دانش آموزانی نقش DSL یا کابل را ایفا می کنند پیام را در پشت دست خود حمل می کنند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 39.8,
+      "end": 42.66,
+      "text": "where they're slightly less likely to drop information.",
+      "translations": {
+        "fa": "که احتمال کمتری برای از دست دادن اطلاعات وجود دارد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 42.7,
+      "end": 47.52,
+      "text": "And the students representing fiber-optic will get to carry them with both hands.",
+      "translations": {
+        "fa": "و دانش آموزانی که فیبر نوری هستند پیام ها را با استفاده از هر دو دست خود حمل می کنند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 48.5,
+      "end": 54.45,
+      "text": "This activity is a great way to understand something that many of us use every day.",
+      "translations": {
+        "fa": "این فعالیت روشی خوب است برای درک چیزهایی که بسیاری از ما به طور روزانه استفاده می کنیم."
+      }
+    }
+  ]
+}

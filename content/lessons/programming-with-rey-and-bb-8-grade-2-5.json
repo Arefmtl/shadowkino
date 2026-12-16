@@ -1,0 +1,90 @@
+{
+  "id": "programming-with-rey-and-bb-8-grade-2-5",
+  "youtubeId": "SJgje3OuTJY",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 45,
+  "title": "Programming with Rey and BB-8: Grade 2-5",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "programming",
+    "grade",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.8,
+      "end": 9.78,
+      "text": "Rey needs BB-8's help!",
+      "translations": {
+        "fa": "ری به کمک BB-8 نیاز دارد!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.82,
+      "end": 15.12,
+      "text": "In these puzzles you'll program BB-8 using the \"move\" and \"turn\" blocks from the toolbox.",
+      "translations": {
+        "fa": "در این پازلها، شما با استفاده از بلوکهای\"move\" و \"turn\" از جعبه ابزار BB-8 را برنامه نویسی می کنید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.16,
+      "end": 19.66,
+      "text": "BB-8 needs to pick up each piece of scrap metal to finish the puzzle.",
+      "translations": {
+        "fa": "BB-8 نیاز دارد که هر قطعه آهن قراضه را بردارد تا پازل را تکمیل کند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.7,
+      "end": 24.76,
+      "text": "First work to find a path for BB-8 that covers all the pieces of scrap metal.",
+      "translations": {
+        "fa": "اول تلاش کن مسیری برای BB-8 پیدا کنی که همه قطعات آهن قراضه را پوشش دهد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.8,
+      "end": 29.16,
+      "text": "Then write the program in your workspace to move BB-8 on that path.",
+      "translations": {
+        "fa": "سپس در فضای کاری خود برنامه ای بنویس که BB-8 را در آن مسیر حرکت دهد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.2,
+      "end": 32.4,
+      "text": "You don't need a special command to pick up scrap metal.",
+      "translations": {
+        "fa": "شما برای برداشتن آهن قراضه ها نیاز به دستور خاصی ندارید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 32.44,
+      "end": 35.4,
+      "text": "BB-8 will collect it just by moving over the top.",
+      "translations": {
+        "fa": "BB-8 با حرکت روی آنها آنها را جمع می کند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 35.44,
+      "end": 38.17,
+      "text": "Now let's get rolling!",
+      "translations": {
+        "fa": "حالا بیایید شروع کنیم!"
+      }
+    }
+  ]
+}

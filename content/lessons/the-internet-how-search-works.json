@@ -1,0 +1,126 @@
+{
+  "id": "the-internet-how-search-works",
+  "youtubeId": "LVV_93mBfSU",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 313,
+  "title": "The Internet: How Search Works",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "internet",
+    "search",
+    "works"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.07,
+      "end": 7.24,
+      "text": "Hi, my name's John.",
+      "translations": {
+        "fa": "سلام، من جان هستم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.51,
+      "end": 10.26,
+      "text": "I lead the search and machine learning teams at Google.",
+      "translations": {
+        "fa": "رهبری تیم‌های جستجو و یادگیری ماشینی در شرکت Google به عهده من است."
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.13,
+      "end": 19.12,
+      "text": "I think it's amazingly inspiring that people all over the world turn to search engines to ask trivial questions",
+      "translations": {
+        "fa": "فکر می‌کنم این کار فوق‌العاده الهام بخش است این که مردم در سراسر جهان هم سوال‌های پیش ‌و پا افتاده‌شان را از Google می‌پرسند"
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.16,
+      "end": 20.89,
+      "text": "and incredibly important questions.",
+      "translations": {
+        "fa": "و هم سوال‌های بسیار بسیار مهم را."
+      }
+    },
+    {
+      "id": 5,
+      "start": 20.93,
+      "end": 24.98,
+      "text": "So it's a huge responsibility to give them the best answers that we can.",
+      "translations": {
+        "fa": "بنابراین وظیفه بزرگ ما دادن بهترین جواب به آن‌ها است."
+      }
+    },
+    {
+      "id": 6,
+      "start": 26.71,
+      "end": 30.73,
+      "text": "Hi, my name's Akshaya and I work on the Bing search team.",
+      "translations": {
+        "fa": "سلام، اسم من آکشایا است. من در تیم موتور جستجوی Bing کار می‌کنم."
+      }
+    },
+    {
+      "id": 7,
+      "start": 30.91,
+      "end": 35.79,
+      "text": "There are many times where we will start looking into artificial intelligence and machine learning,",
+      "translations": {
+        "fa": "خیلی وقت‌ها شده که اقدام به بررسی هوش مصنوعی و یادگیری ماشینی کرده باشیم"
+      }
+    },
+    {
+      "id": 8,
+      "start": 35.83,
+      "end": 39.1,
+      "text": "but we have to address how are the users going to use this,",
+      "translations": {
+        "fa": "اما باید به اهمیت چگونگی استفاده کاربرها از آن هم اشاره کرد"
+      }
+    },
+    {
+      "id": 9,
+      "start": 39.14,
+      "end": 42.51,
+      "text": "because at the end of the day, we want to make an impact to society.",
+      "translations": {
+        "fa": "چرا که هدف اصلی ما تاثیرگذاری بر جامعه است."
+      }
+    },
+    {
+      "id": 10,
+      "start": 43.78,
+      "end": 45.52,
+      "text": "Let's ask a simple question.",
+      "translations": {
+        "fa": "بیایید با یک سوال ساده شروع کنیم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 45.82,
+      "end": 48.19,
+      "text": "How long does it take to travel to Mars?",
+      "translations": {
+        "fa": "سفر به مریخ چقدر طول می‌کشد؟"
+      }
+    },
+    {
+      "id": 12,
+      "start": 49.33,
+      "end": 54.22,
+      "text": "Where did these results come from and why was this listed before the other one?",
+      "translations": {
+        "fa": "این نتایج از کجا به دست آمدند؟ و چرا این یکی قبل از دیگری آمده است؟"
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "simon-sinek-leaders",
+  "youtubeId": "qp0HIF3SfI4",
+  "targetLang": "en",
+  "category": "career",
+  "level": "B2",
+  "durationSec": 1115,
+  "title": "Simon Sinek: How great leaders inspire action",
+  "channel": "TED",
+  "tags": [
+    "leadership",
+    "business",
+    "ted"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 16.9,
+      "end": 20.34,
+      "text": "How do you explain when things don't go as we assume?",
+      "translations": {
+        "fa": "وقتی کارها آنطور که انتظار داریم پیش نمی رود چه توضیحی برایش دارید؟"
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "things don't go as we assume",
+              "pos": "clause",
+              "meaning": "اوضاع آن‌طور که فرض می‌کنیم پیش نمی‌رود",
+              "usage": "«things go well / don't go as planned» ترکیبی بسیار رایج در مکالمه و محیط کار است."
+            }
+          ]
+        },
+        "en": {
+          "chunks": [
+            {
+              "phrase": "don't go as we assume",
+              "pos": "verb collocation",
+              "meaning": "turn out differently from expectations",
+              "usage": "'Go' is frequently used to describe how plans or events unfold."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "start": 20.51,
+      "end": 23.42,
+      "text": "Or better, how do you explain?",
+      "translations": {
+        "fa": "یا بالاتر از این، چرا دیگران می توانند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 23.46,
+      "end": 27.15,
+      "text": "When others are able to achieve things that seem to defy all of the assumptions.",
+      "translations": {
+        "fa": "به چیزهایی دست پیدا کنند که ظاهرا خلاف منطق است؟"
+      }
+    },
+    {
+      "id": 4,
+      "start": 27.19,
+      "end": 31.09,
+      "text": "For example: Why is Apple so innovative?",
+      "translations": {
+        "fa": "مثلا: چرا شرکت اپل اینقدر خلاق است؟"
+      }
+    },
+    {
+      "id": 5,
+      "start": 31.13,
+      "end": 34.07,
+      "text": "Year after year, after year, after year.",
+      "translations": {
+        "fa": "هر سالی که می گذرد،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 34.11,
+      "end": 36.8,
+      "text": "They're more innovative than all their competition.",
+      "translations": {
+        "fa": "این شرکت خلاق تر از همه رقبایش می شود."
+      }
+    },
+    {
+      "id": 7,
+      "start": 36.84,
+      "end": 38.93,
+      "text": "And yet, they're just a computer company.",
+      "translations": {
+        "fa": "تازه اپل فقط یک شرکت کامپیوتری است."
+      }
+    },
+    {
+      "id": 8,
+      "start": 38.97,
+      "end": 40.44,
+      "text": "They're just like everyone else.",
+      "translations": {
+        "fa": "و آدمهایی مثل بقیه دارد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 40.48,
+      "end": 42.49,
+      "text": "They have the same access to the same talent.",
+      "translations": {
+        "fa": "استعدادشان مثل همه است،"
+      }
+    },
+    {
+      "id": 10,
+      "start": 42.53,
+      "end": 43.91,
+      "text": "The same agencies.",
+      "translations": {
+        "fa": "به همان امکانات دسترسی دارند،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 43.95,
+      "end": 44.91,
+      "text": "The same consultants.",
+      "translations": {
+        "fa": "به همان مشاوران،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 44.95,
+      "end": 49.51,
+      "text": "The same media. Then why is it that they seem to have something different?",
+      "translations": {
+        "fa": "و به همان رسانه. پس چرا اینقدر متفاوتند؟"
+      }
+    }
+  ]
+}

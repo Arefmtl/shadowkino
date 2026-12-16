@@ -1,0 +1,143 @@
+{
+  "id": "will-stephen-tedx",
+  "youtubeId": "8S0FDjFBj8o",
+  "targetLang": "en",
+  "category": "career",
+  "level": "A2",
+  "durationSec": 356,
+  "title": "How to sound smart in your TEDx Talk | Will Stephen | TEDxNewYork",
+  "channel": "TEDx Talks",
+  "tags": [
+    "ted x",
+    "how-to (website category)",
+    "intellegent",
+    "ted talk"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 19.51,
+      "end": 24.15,
+      "text": "Hear that? That's nothing.",
+      "translations": {
+        "fa": "می‌شنوی؟ هیچی نیست."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "Hear that?",
+              "pos": "spoken question",
+              "meaning": "این صدا رو می‌شنوی؟",
+              "usage": "در گفتار محاوره‌ای کلمه «Do you» از ابتدای پرسش حذف می‌شود."
+            }
+          ],
+          "grammar": "حذف فاعل و فعل کمکی (Ellipsis) برای جلب توجه فوری مخاطب.",
+          "nuance": "شروع نمایشی و طنزآمیز در یک سخنرانی TEDx."
+        },
+        "en": {
+          "chunks": [
+            {
+              "phrase": "Hear that?",
+              "pos": "conversational ellipsis",
+              "meaning": "Do you hear that?",
+              "usage": "Spoken English often drops 'Do you' at the start of casual questions."
+            }
+          ],
+          "grammar": "Conversational ellipsis creates an immediate, punchy hook.",
+          "nuance": "Playful, theatrical opening."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "start": 24.74,
+      "end": 29.94,
+      "text": "Which is what I, as a speaker at today's conference, have for you all.",
+      "translations": {
+        "fa": "چیزی که به عنوان یک سخنران برای همه شما دارم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 30.22,
+      "end": 33.68,
+      "text": "I have nothing. Nada.",
+      "translations": {
+        "fa": "من هیچی ندارم. هیچی (اسپانیایی)."
+      }
+    },
+    {
+      "id": 4,
+      "start": 33.72,
+      "end": 37.53,
+      "text": "Zip. Zilch. Zippo.",
+      "translations": {
+        "fa": "هیچی (عامیانه). هیچی. هیچِ هیچ."
+      }
+    },
+    {
+      "id": 5,
+      "start": 37.98,
+      "end": 40.32,
+      "text": "Nothing smart. Nothing inspirational.",
+      "translations": {
+        "fa": "نه چیزی هوشمندانه. نه چیزی الهام‌بخش."
+      }
+    },
+    {
+      "id": 6,
+      "start": 40.36,
+      "end": 43.65,
+      "text": "Nothing even remotely researched at all.",
+      "translations": {
+        "fa": "نه حتی کوچک‌ترین نکته‌ای که رویش تحقیق شده باشد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 43.69,
+      "end": 47.11,
+      "text": "I have absolutely nothing to say whatsoever.",
+      "translations": {
+        "fa": "من مطلقاً هیچ حرفی برای گفتن ندارم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 47.15,
+      "end": 52.3,
+      "text": "And yet, through my manner of speaking, I will make it seem like I do.",
+      "translations": {
+        "fa": "اما از طریق شیوه حرف زدنم، طوری وانمود می‌کنم که انگار حرف مهمی دارم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 53.24,
+      "end": 55.84,
+      "text": "Like what I am saying is brilliant.",
+      "translations": {
+        "fa": "مثلاً چیزی که می‌گویم بی‌نظیر است."
+      }
+    },
+    {
+      "id": 10,
+      "start": 55.88,
+      "end": 61.89,
+      "text": "And maybe, just maybe, you will feel like you've learned something.",
+      "translations": {
+        "fa": "و شاید، فقط شاید، حس کنید چیز تازه‌ای یاد گرفته‌اید."
+      }
+    },
+    {
+      "id": 11,
+      "start": 62.79,
+      "end": 64.95,
+      "text": "Now, I'm going to get started with the opening.",
+      "translations": {
+        "fa": "حالا می‌خواهم با یک مقدمه شروع کنم."
+      }
+    }
+  ]
+}

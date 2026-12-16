@@ -1,0 +1,117 @@
+{
+  "id": "unplugged-getting-loopy",
+  "youtubeId": "JoKTqHCni0M",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 142,
+  "title": "Unplugged - Getting Loopy",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "getting",
+    "loopy"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.64,
+      "end": 9.04,
+      "text": "Hi! My name is Miral Kobt.",
+      "translations": {
+        "fa": "سلام! اسم من میرال کوبت است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.08,
+      "end": 12.64,
+      "text": "I'm the creator of iLuminate.",
+      "translations": {
+        "fa": "من خالق iLuminate هستم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.68,
+      "end": 20.16,
+      "text": "In my work there is something I use in both dances and in programming light suits. And that is... loops!",
+      "translations": {
+        "fa": "در کارم، چیزی هست که من هم در رقص و هم در برنامه نویسی لباسهای نوری استفاده می کنم، و آن ... حلقه هاست!"
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.2,
+      "end": 23.26,
+      "text": "Loops are repeating an action over and over.",
+      "translations": {
+        "fa": "حلقه تکرار کاری برای چندین بار است."
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.3,
+      "end": 28.28,
+      "text": "When you repeat something multiple times, like my actions to keep the hula hoop spinning,",
+      "translations": {
+        "fa": "وقتی چیزی را چندین بار تکرار می کنید، مثل اعمال من برای حفظ چرخش هولاهوپ"
+      }
+    },
+    {
+      "id": 6,
+      "start": 28.32,
+      "end": 39.44,
+      "text": "I'm performing a loop of that action This is a loop",
+      "translations": {
+        "fa": "من دارم چرخه ای از آن عمل را انجام می دهد این یک چرخه است"
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.26,
+      "end": 47.56,
+      "text": "Today we're going to have a dance party. We'll act out loops with a new dance: The Iteration.",
+      "translations": {
+        "fa": "امروز می خواهیم یک میهمانی رقص داشته باشیم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 47.6,
+      "end": 51.32,
+      "text": "We're going to learn about loops using a dance.",
+      "translations": {
+        "fa": "می خواهیم با استفاده از رقص درباره چرخه ها بیاموزیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 51.36,
+      "end": 56.58,
+      "text": "You'll learn a couple of easy steps and then repeat them over and over to complete the dance.",
+      "translations": {
+        "fa": "شما چند گام ساده یاد می گیرید و آنها را بارها و بارها تکرار می کنید تا رقص را کامل کنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.62,
+      "end": 64.06,
+      "text": "Here are the steps you'll need to learn: clap your hands, put your hands behind your head",
+      "translations": {
+        "fa": "اینها گامهایی است که نیازشما یاد بگیرید: دستانتان را به هم بزنید، دستان خود را پشت سرتان بگذارید"
+      }
+    },
+    {
+      "id": 11,
+      "start": 64.1,
+      "end": 72.92,
+      "text": "put your hands on your waist, lift your left hand up lift your right hand up Pretty simple, right?",
+      "translations": {
+        "fa": "دستان خود را روی کمرتان بگذارید دست چپتان را بالا بیاورید دست راستان را بالا بیاورید کاملا ساده، درسته؟"
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "app-lab-share-your-app",
+  "youtubeId": "EWWXjOI8MNE",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 105,
+  "title": "App Lab - Share Your App",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "share",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.26,
+      "end": 14.22,
+      "text": "Now that you've learned some of the basics of App Lab like adding buttons, sounds, images, text and new screens",
+      "translations": {
+        "fa": "حالا که برخی از اصول اولیه App Lab مثل اضافه کردن دکمه‌ها، صداها، تصاویر، متن و صفحه‌های جدید را یاد گرفتید،"
+      }
+    },
+    {
+      "id": 2,
+      "start": 14.26,
+      "end": 16.82,
+      "text": "you can make all sorts of apps.",
+      "translations": {
+        "fa": "می‌توانید برنامه‌های مختلف بسازید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 17.16,
+      "end": 20.66,
+      "text": "In the next level you'll find the app you just finished building.",
+      "translations": {
+        "fa": "در مرحله بعد، برنامه‌ای را می‌بینید که به تازگی ساختش را تمام کردید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.7,
+      "end": 25.42,
+      "text": "With a little creativity, you can turn this into a personality quiz for your friends,",
+      "translations": {
+        "fa": "با کمی خلاقیت می‌توانید آن را به یک آزمون شخصیت‌شناسی برای دوستانتان تبدیل کنید،"
+      }
+    },
+    {
+      "id": 5,
+      "start": 25.46,
+      "end": 31.14,
+      "text": "a greeting card that you can share with your family or a choose-your-own-adventure game.",
+      "translations": {
+        "fa": "یا یک کارت تبریک که می‌توانید آن را با خانوادتان به اشتراک بگذارید یا حتی بازیِ «ماجراجویی خودتان را انتخاب کنید»."
+      }
+    },
+    {
+      "id": 6,
+      "start": 31.18,
+      "end": 34.76,
+      "text": "All of these apps are just a combination of the skills you've already learned",
+      "translations": {
+        "fa": "همه این برنامه‌ها فقط ترکیبی از مهارت‌هایی هستند که قبلاً یاد گرفتید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.8,
+      "end": 37.68,
+      "text": "and I bet you can come up with even more.",
+      "translations": {
+        "fa": "و شرط می‌بندم که حتی می‌توانید چیزهای بیشتری هم درست کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 37.72,
+      "end": 42.66,
+      "text": "Once you're done with your app you can easily send it to your phone to see how it looks.",
+      "translations": {
+        "fa": "بعد از اتمام کار با برنامه‌تان، می‌توانید به راحتی آن را به گوشی‌ خود ارسال کنید تا ببینید چطور به نظر می‌رسد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 42.7,
+      "end": 46.58,
+      "text": "Just click \"Share\" and enter your phone number here.",
+      "translations": {
+        "fa": "روی «اشتراک گذاری» کلیک و شماره‌ خود را در اینجا وارد کنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 46.62,
+      "end": 50.5,
+      "text": "You'll receive a text message that'll let you open up your app instantly.",
+      "translations": {
+        "fa": "یک پیام متنی دریافت می‌کنید که به شما این امکان را می‌دهد که فوراً برنامه‌ خود را باز کنید."
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.44,
+      "end": 58.48,
+      "text": "You can also share a link to your app over social media",
+      "translations": {
+        "fa": "همچنین می‌توانید یک لینک به برنامه‌ خود را از طریق شبکه‌های اجتماعی به اشتراک بگذارید"
+      }
+    },
+    {
+      "id": 12,
+      "start": 58.52,
+      "end": 64.04,
+      "text": "or post it to the code.org public gallery for other people to play and share.",
+      "translations": {
+        "fa": "یا آن را به گالری عمومی code.org ارسال کنید تا بقیه بتوانند آن را بازی کنند یا به اشتراک بگذارند."
+      }
+    }
+  ]
+}

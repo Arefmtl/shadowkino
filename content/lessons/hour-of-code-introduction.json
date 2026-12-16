@@ -1,0 +1,126 @@
+{
+  "id": "hour-of-code-introduction",
+  "youtubeId": "bQilo5ecSX4",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 122,
+  "title": "Hour of Code - Introduction",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "hour",
+    "code",
+    "introduction"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.7,
+      "end": 5.66,
+      "text": "I was in 8th grade when I learned to program.",
+      "translations": {
+        "fa": "من کلاس هشتم بودم که یاد گرفتم برنامه نویسی کنم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.7,
+      "end": 10.62,
+      "text": "I first learned how to make a green circle and a red square appear on the screen.",
+      "translations": {
+        "fa": "اول یاد گرفتم چطور یک یک دایره سبز و یک مربع قرمز را روی صفحه ظاهر کنم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.7,
+      "end": 13.36,
+      "text": "You just learn these lessons, and there aren't that many of them,",
+      "translations": {
+        "fa": "شما فقط این درس ها را یاد می گیرید، که خیلی زیاد نیست"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.4,
+      "end": 16.52,
+      "text": "and you just eventually can get to the point where you can do almost anything that you want.",
+      "translations": {
+        "fa": "و شما نهایتا به نقطه ای می رسید که تقریبا هر کاری که می خواهید، می توانید انجام بدهید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 17.7,
+      "end": 22.29,
+      "text": "Computer science is just learning how a computer works and how it thinks,",
+      "translations": {
+        "fa": "علوم کامپیوتر یاد می دهد که یک کامپیوتر چگونه کار و فکر می کند"
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.33,
+      "end": 24.76,
+      "text": "so that you can teach it to do new things.",
+      "translations": {
+        "fa": "به طوری که می توانید بهش یاد بدهید کارهای جدید انجام دهد"
+      }
+    },
+    {
+      "id": 7,
+      "start": 24.8,
+      "end": 28.16,
+      "text": "These days what you can do in computer science is pretty much amazing.",
+      "translations": {
+        "fa": "این روزها، کارهایی که با کامپیوتر می توانید انجام دهید، بسیار شگفت انگیزه است"
+      }
+    },
+    {
+      "id": 8,
+      "start": 28.2,
+      "end": 31.26,
+      "text": "I think it's the closest thing we have to a super power.",
+      "translations": {
+        "fa": "من فکر می کنم نزدیک ترین چیز به یک قدرت فوق العاده است"
+      }
+    },
+    {
+      "id": 9,
+      "start": 31.3,
+      "end": 34.16,
+      "text": "In the next hour we're going to play a game",
+      "translations": {
+        "fa": "در ساعت بعدی می‌خواهیم یک بازی انجام دهیم"
+      }
+    },
+    {
+      "id": 10,
+      "start": 34.2,
+      "end": 35.96,
+      "text": "that will teach you the basic concepts of programming.",
+      "translations": {
+        "fa": "که به شما مفاهیم اولیه برنامه نویسی را آموزش میدهد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 36,
+      "end": 39.56,
+      "text": "Usually programming is all in text but we'll use Blockly,",
+      "translations": {
+        "fa": "معمولا برنامه نویسی کلا به صورت متن هست ولی ما از ابزار ''بلاکلی'' استفاده می کنیم"
+      }
+    },
+    {
+      "id": 12,
+      "start": 39.6,
+      "end": 43.16,
+      "text": "which uses visual blocks that you drag and drop to write programs.",
+      "translations": {
+        "fa": "که از بلوک های تصویری که می توانید بکشید و رها کنید برای برنامه نویسی استفاده می کند"
+      }
+    }
+  ]
+}

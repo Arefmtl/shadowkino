@@ -1,0 +1,126 @@
+{
+  "id": "app-lab-design-mode",
+  "youtubeId": "ILtK0xEsoPs",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 116,
+  "title": "App Lab - Design Mode",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "design",
+    "mode",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.08,
+      "end": 11.38,
+      "text": "To build your own apps you're going to need to start designing screens and elements from scratch.",
+      "translations": {
+        "fa": "برای ساختن اپلیکیشن‌های خود، باید طراحی صفحه نمایش و عناصر را از صفر شروع کنید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.42,
+      "end": 14.76,
+      "text": "App Lab makes this easy to do with Design Mode.",
+      "translations": {
+        "fa": "App Lab انجام این کار را به کمک حالت طراحی آسان می‌کند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.14,
+      "end": 19.54,
+      "text": "Use the switch on top of your app to go into design mode.",
+      "translations": {
+        "fa": "از سوئیچ بالای برنامه‌ برای رفتن به حالت طراحی استفاده کنید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.08,
+      "end": 24.14,
+      "text": "You can add new elements by dragging them onto the screen.",
+      "translations": {
+        "fa": "می‌توانید عناصر جدید را با کشیدن آن‌ها به صفحه، اضافه کنید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.18,
+      "end": 31.66,
+      "text": "You can move them around to different locations and change their size by dragging the bottom right corner.",
+      "translations": {
+        "fa": "می‌توانید آن‌ها را به مکان‌های مختلف منتقل کنید و با کشیدن گوشه سمت راست پایین، اندازه‌شان را تغییر دهید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 31.7,
+      "end": 36,
+      "text": "To change an element's properties use the controls on the right.",
+      "translations": {
+        "fa": "برای تغییر ویژگی‌های یک عنصر، از کنترل‌های سمت راست استفاده کنید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 36.04,
+      "end": 44.54,
+      "text": "For example, it's really easy to change this button's text, color,",
+      "translations": {
+        "fa": "مثلاً تغییر متن، رنگ و"
+      }
+    },
+    {
+      "id": 8,
+      "start": 46.3,
+      "end": 53.84,
+      "text": "and font size. When you add a new element to your screen it'll get a generic ID like button1.",
+      "translations": {
+        "fa": "اندازه فونت این دکمه واقعاً آسان است. وقتی یک عنصر جدید به صفحه‌تان اضافه می‌کنید، یک شناسه عمومی مثل «دکمه 1» دریافت می‌کند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 53.88,
+      "end": 58.94,
+      "text": "It's a good idea to change this button's ID to something more meaningful like \"rightButton\".",
+      "translations": {
+        "fa": "فکر بدی نیست اگر شناسه این دکمه را به یک چیز معنادارتر مثل «دکمه راست» تغییر دهید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 58.98,
+      "end": 62.7,
+      "text": "So that you'll know which one it is when you go to the program.",
+      "translations": {
+        "fa": "تا وقتی وارد برنامه می‌شوید متوجه شوید کدام یک است."
+      }
+    },
+    {
+      "id": 11,
+      "start": 63.04,
+      "end": 67.96,
+      "text": "If you add an element to your app by mistake, just drag it out or hit the delete.",
+      "translations": {
+        "fa": "اگر عنصری را به اشتباه به برنامه‌تان اضافه کردید، کافی است آن را بکشید یا «حذف» را بزنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 68,
+      "end": 72.3,
+      "text": "You can add entirely new screens to your app by dragging in a screen element",
+      "translations": {
+        "fa": "می‌توانید با کشیدن یک عنصر به صفحه نمایش، صفحه‌های کاملاً جدیدی را به برنامه‌ خود اضافه کنید."
+      }
+    }
+  ]
+}

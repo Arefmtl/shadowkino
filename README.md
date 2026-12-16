@@ -1,36 +1,167 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KinoType
+
+> **Type the scene. Own the language.**  
+> **با هر سکانس تایپ کن، زبان را مسلط شو.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](./LICENSE)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8)
+![Tests: Vitest](https://img.shields.io/badge/Tests-Vitest-6e9f18)
+
+**KinoType** is an open-source, 100% local-first web application for learning English through real audio-synced videos, bilingual Persian (`fa`) & English (`en`) subtitles, progressive typing & dictation drills, custom video + `.srt`/`.vtt` support, and optional BYOK / local AI explanations.
+
+---
+
+## Key Features
+
+### 1. Real Audio-Synced Catalog + On-Demand Loading
+- **68 curated bilingual lessons** across **7 categories** (`ted-talks`, `career`, `science`, `tech-coding`, `stories`, `daily-life`, `music`).
+- Color-coded CEFR difficulty badges (`A1`–`C2`) with localized difficulty labels across cards, pickers, workspaces, and progress dashboards.
+- Lightweight summary index (`content/lessons-index.json`) paired with on-demand segment loading via `GET /api/lessons/[id]`.
+- Smart YouTube player cueing that starts right at the first spoken line (skipping silent intros/title cards) and enforces segment boundaries cleanly.
+
+### 2. Bring Your Own Videos & Subtitles ("My Videos")
+Practice with any video or audio file you already own — zero server uploads:
+- **Local Media Playback (`Html5VideoPlayerAdapter`):** Open `MP4`, `WebM`, `MOV`, `MP3`, `M4A`, `WAV`, or `OGG` directly inside the browser via `URL.createObjectURL`.
+- **Custom YouTube Links:** Paste any YouTube URL (`watch?v=`, `youtu.be/`, `shorts/`, `embed/`, `live/`, or 11-character video ID).
+- **Client-Side `.srt` & `.vtt` Parser:** Automatically decodes `UTF-8` (with BOM removal) and legacy `Windows-1256` Persian subtitles, strips HTML/non-speech noise, merges natural sentence chunks, and aligns optional Persian translations line by line.
+- **Persistent Browser Storage (`IndexedDB v2`):** Custom lessons stay saved locally; local media files up to **150 MB** can be cached in `IndexedDB` (`mediaBlobs`), while larger files (e.g. full-length movies) prompt a one-click re-attach on return visits.
+- **Live Subtitle Sync Offset (`-0.25s` / `+0.25s` / Reset):** Fine-tune subtitle timing directly from the workspace toolbar anytime.
+
+### 3. Five Progressive Practice Modes
+- **Watch:** Continuous playback with auto-scrolling synchronized transcript and instant click-to-jump + `Explain` per line.
+- **Type:** Guided shadowing with blurred upcoming words, instant 3-color per-character feedback (clean teal, error coral, backspace-corrected orange), configurable word density (`100%`, `55%`, `35%`, `First letters`), and `Skip punctuation`.
+- **Fill:** Cloze-deletion blanks with progressive letter-by-letter `Hint` (`Ctrl+H`).
+- **Arrange:** Shuffled 1–2 word chunks with home-row single-letter hotkeys (`a, s, d, f, j, k, l...`), drag-and-drop, and chunk hints.
+- **Write:** Pure audio dictation masking all words while preserving punctuation.
+
+### 4. Four Persistent Display Layouts
+Switch layouts mid-lesson without reloading video playback:
+- **Wide Player** (default full-width player stacked above the practice canvas)
+- **Side-by-Side (Split)**
+- **Text Focus** (minimizes video visually while keeping audio & sync active)
+- **Cinema** (theater view with frosted-glass typing overlay)
+
+### 5. Draggable `AI Explain` & Web Speech TTS
+- Floating, draggable idiom, grammar, and nuance inspector (`AiExplainModal`, bottom sheet on mobile).
+- Built-in English word/sentence pronunciation via browser Web Speech API (`speechSynthesis`) with selectable voice in Settings.
+- Works out of the box with bundled explanations and optionally connects straight from your browser to free BYOK keys (**Google Gemini**, **Groq**, **OpenRouter**) or local **Ollama**.
+
+### 6. Ergonomics, Customization & Responsive UX
+- Automatic input focus whenever playback pauses or reaches a line boundary.
+- Bilingual UI (**Persian RTL** at `/fa` and **English LTR** at `/en`) with strict `LTR` isolation on the English practice canvas.
+- Light / Dark / System theme, **9 accent palettes**, built-in + custom **Google Fonts** loader, and synthesized Web Audio keyboard & error sound packs.
+- Mobile & tablet friendly: `16px` mobile inputs to avoid iOS auto-zoom, tappable `Space` button, horizontally scrollable touch toolbars, compact mobile player height, and paginated library/progress views.
+- 100% local privacy with `IndexedDB` (`Dexie.js`) and one-click JSON Backup Export/Import.
+
+---
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `Space` | Commit the active word & move to the next word |
+| `Tab` | Replay the active sentence |
+| `Shift + Tab` | Jump to the previous sentence |
+| `Ctrl + H` | Reveal the next letter hint (`Fill`, `Write`, `Arrange`) |
+| `Ctrl + Backspace` | Clear the active word for quick re-typing |
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| --- | --- |
+| Framework | Next.js 16 (App Router, Turbopack, Cache Components) |
+| Language | TypeScript 5 + React 19 |
+| Styling | Tailwind CSS v4 + `lucide-react` |
+| Internationalization | `next-intl` v4 (`/fa` RTL & `/en` LTR) |
+| Local Storage & State | `Dexie.js` v4 (IndexedDB) + `Zustand` v5 + `Zod` v4 |
+| Testing & Quality | Vitest v5, `fake-indexeddb`, `tsc --noEmit`, ESLint 10 |
+
+---
 
 ## Getting Started
 
-First, run the development server:
+Prerequisites: **Node.js 20+** and **pnpm 9+**.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
+- Persian (RTL): [http://localhost:3000/fa](http://localhost:3000/fa)
+- English (LTR): [http://localhost:3000/en](http://localhost:3000/en)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Verification Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+pnpm test       # Run Vitest unit & lesson integrity tests
+pnpm typecheck  # Strict TypeScript check (tsc --noEmit)
+pnpm lint       # ESLint & React Compiler rules
+pnpm build      # Production Next.js build
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+kinotype/
+├── content/
+│   ├── lessons/                 # Audio-synced lesson JSON payloads
+│   └── lessons-index.json       # Lightweight lesson summary catalog
+├── messages/
+│   ├── en.json                  # English UI & labels
+│   └── fa.json                  # Persian UI & translations
+├── scripts/
+│   ├── fetch-lesson.mjs         # Single YouTube/Amara caption extractor
+│   └── build-catalog.mjs        # Bulk catalog builder & index generator
+└── src/
+    ├── app/[locale]/            # App Router pages (Practice, Library, Progress, About)
+    ├── app/api/lessons/[id]/    # On-demand lesson API endpoint
+    ├── components/
+    │   ├── custom/              # ImportLessonModal (Local files + Custom YouTube + SRT/VTT)
+    │   ├── layout/              # Header, Footer, KinoTypeLogo
+    │   ├── library/             # LibraryBrowser (Categories, My Videos, Favorites, Search)
+    │   ├── player/              # useYouTubeSegmentPlayer (YouTube + HTML5 + Sync Offset)
+    │   ├── progress/            # ProgressDashboard (WPM, Accuracy, Mastery, History)
+    │   ├── settings/            # SettingsDrawer (Themes, Fonts, Sounds, TTS, BYOK AI, Backup)
+    │   ├── ui/                  # LessonThumbnail, LevelBadge
+    │   └── workspace/           # PracticeWorkspace, TypingCanvas, ArrangeCanvas, AiExplainModal
+    ├── core/
+    │   ├── audio/               # Web Audio keyboard & error sound synthesizer
+    │   ├── ai/                  # Client-side BYOK / Ollama explanation service
+    │   ├── languages/           # Target language typing profiles
+    │   ├── player/              # YouTubePlayerAdapter & Html5VideoPlayerAdapter
+    │   ├── subtitles/           # Client-side SRT/VTT decoder, cleaner & YouTube ID parser
+    │   ├── typing-engine/       # Pure state engine (Type, Fill, Arrange, Write, WPM)
+    │   └── types/               # Zod schemas (Lesson, Segment, CEFR, DisplayMode)
+    └── store/                   # Dexie v2 schema, Zustand preferences, JSON backup
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Adding or Expanding Curated Lessons
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Extract a single bilingual video from Amara or YouTube (`yt-dlp`):
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+node scripts/fetch-lesson.mjs --id <youtubeId> --slug <lesson-slug> --category <category> --level B1 --out content/lessons/<lesson-slug>.json
+```
+
+Expand the catalog (supports optional `AMARA_API_KEY` environment variable to avoid anonymous rate limits):
+
+```bash
+node scripts/build-catalog.mjs
+```
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on contributing lessons, UI locales, or new target languages.
+
+---
+
+## License
+
+Released under the [MIT License](./LICENSE).

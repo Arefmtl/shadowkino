@@ -1,0 +1,126 @@
+{
+  "id": "events-with-r2d2",
+  "youtubeId": "hS1xTfIbanA",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 98,
+  "title": "Events with R2D2",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "events",
+    "r2d2",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.03,
+      "end": 4.22,
+      "text": "Hello! My name is Charita Carter. I am a senior creative producer here at",
+      "translations": {
+        "fa": "سلام. من شاریتا کارتر هستم. تولیدکننده ارشد خلاق در تیم مهندسی خلاقیت Walt Disney من مسئول تیم‌های پیشرویی هستم که"
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.26,
+      "end": 8.09,
+      "text": "Walt Disney Imagineering. I am responsible for leading teams that",
+      "translations": {
+        "fa": "مهندسی خلاقیت Walt Disney من مسئول تیم‌های پیشرویی هستم که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 8.13,
+      "end": 13.01,
+      "text": "actually produce the attractions that our guests get to experience, so we are",
+      "translations": {
+        "fa": "در واقع جاذبه‌‌هایی را ایجاد می‌کند که مهمانان ما تجربه می‌کنند"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.05,
+      "end": 17.78,
+      "text": "always looking for ways that we can improve and make a better experience for",
+      "translations": {
+        "fa": "بنابراین ما همیشه به دنبال راهی برای ارتقا و بهتر کردن تجربه‌ی مهمانان خود هستیم"
+      }
+    },
+    {
+      "id": 5,
+      "start": 17.82,
+      "end": 21.8,
+      "text": "our guests, and technology is at the heart of that. Now that you've learned",
+      "translations": {
+        "fa": "بنابراین ما همیشه به دنبال راهی برای ارتقا و بهتر کردن تجربه‌ی مهمانان خود هستیم و تکنولوژی در بطن آن جا دارد. حالا که مبانی برنامه نویسی را یاد گرفتید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 21.84,
+      "end": 25.67,
+      "text": "the basics of programming, we're going to go back in time to build your own game,",
+      "translations": {
+        "fa": "حالا که مبانی برنامه نویسی را یاد گرفتید به گذشته برمی‌گردیم تا بازی خود را بسازیم"
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.71,
+      "end": 32.24,
+      "text": "Starring R2D2 and C3PO. To make a game we, need to learn about something that game",
+      "translations": {
+        "fa": "به گذشته برمی‌گردیم تا بازی خود را بسازیم با نقش آفرینی R2D2 و C3PO برای ساختن یک بازی، باید در مورد آن چیزی که برنامه‌نویسان بازی"
+      }
+    },
+    {
+      "id": 8,
+      "start": 32.28,
+      "end": 37.67,
+      "text": "programmers use every day. They're called events. Events tell your program to",
+      "translations": {
+        "fa": "برای ساختن یک بازی، باید در مورد آن چیزی که برنامه‌نویسان بازی هر روز از آن استفاده می‌کنند یاد بگیریم؛ رویدادها. رویدادها به برنامه شما می‌گویند که گوش کند،"
+      }
+    },
+    {
+      "id": 9,
+      "start": 37.71,
+      "end": 42.26,
+      "text": "listen, or wait for when something happens, and then when it does, it",
+      "translations": {
+        "fa": "هر روز از آن استفاده می‌کنند یاد بگیریم؛ رویدادها. رویدادها به برنامه شما می‌گویند که گوش کند، یا منتظر بماند تا اتفاقی رخ دهد، و زمانی که این اتفاق افتاد،"
+      }
+    },
+    {
+      "id": 10,
+      "start": 42.3,
+      "end": 46.82,
+      "text": "performs an action. Some examples of events are listening for a mouse click,",
+      "translations": {
+        "fa": "یا منتظر بماند تا اتفاقی رخ دهد، و زمانی که این اتفاق افتاد، عملی را انجام دهند. نمونه‌ای از رویدادها، گوش دادن به کلیک ماوس،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 46.86,
+      "end": 52.4,
+      "text": "an arrow button, or a tap on the screen. Here, we're going to make R2D2",
+      "translations": {
+        "fa": "عملی را انجام دهند. نمونه‌ای از رویدادها، گوش دادن به کلیک ماوس، یک دکمه پیکان یا ضربه‌ای روی صفحه نمایش است. در اینجا، می‌خواهیم R2D2 را"
+      }
+    },
+    {
+      "id": 12,
+      "start": 52.44,
+      "end": 56.63,
+      "text": "move up to deliver a message to a rebel pilot, and then move down to the other",
+      "translations": {
+        "fa": "یک دکمه پیکان یا ضربه‌ای روی صفحه نمایش است. در اینجا، می‌خواهیم R2D2 را به سمت بالا حرکت دهیم تا پیامی را به یک خلبان شورشی ارسال کرده"
+      }
+    }
+  ]
+}

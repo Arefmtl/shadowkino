@@ -1,0 +1,54 @@
+{
+  "id": "course-3-nested-loops-with-the-bee",
+  "youtubeId": "PuO6y8f1HGg",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 29,
+  "title": "Course 3 - Nested Loops with the Bee",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "course",
+    "nested",
+    "loops"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.78,
+      "end": 9.82,
+      "text": "Now we're going to use nested loops with the bee. We're given some starter code which tells",
+      "translations": {
+        "fa": "اکنون می خواهیم از حلقه های تو درتو با زنبور استفاده کنیم. برخی کدهای آغازگر به ما داده شده"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.86,
+      "end": 14.91,
+      "text": "the bee to move forward and get nectar three times and then turn right. Let's take that",
+      "translations": {
+        "fa": "که به زنبور می گوید پیش برود و سه بار شهد بگیرد و سپس به راست برود."
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.95,
+      "end": 23.74,
+      "text": "whole piece of code and nest it inside another repeat block and set to repeat three times.",
+      "translations": {
+        "fa": "بیایید این کد را را بگیریم و آن را داخل یک بلوک تکراری دیگر قرار دهیم تا سه بار تکرار شود"
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.78,
+      "end": 28.03,
+      "text": "Done!",
+      "translations": {
+        "fa": "تمام شد!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "frozen-hour-of-code-functions",
+  "youtubeId": "gm3GPfUq0Wg",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B2",
+  "durationSec": 101,
+  "title": "Frozen - Hour of Code: FUNCTIONS",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "frozen",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.27,
+      "end": 5.2,
+      "text": "One of the most important concepts in computer science is how to define new commands. How",
+      "translations": {
+        "fa": "یکی از مهم ترین مفاهيم علم کامپیوتر چگونگی تعریف دستورات جدید است.اين كه چطور"
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.24,
+      "end": 11.24,
+      "text": "to add your own words to a computer language. Most computer languages have only about 100",
+      "translations": {
+        "fa": "زبان خود را به زبان كامپيوتر اضافه كنيد. بيش تر زبان هاي برنامه نويسي تنها در حدود 100"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.28,
+      "end": 16.96,
+      "text": "words or commands. And really, the art and magic is in defining your own new words out",
+      "translations": {
+        "fa": "کلمه یا دستور دارند. و حقیقتا هنر و جادو در تعریف کلمات جدید خودتان"
+      }
+    },
+    {
+      "id": 4,
+      "start": 17,
+      "end": 22.86,
+      "text": "of these building blocks. We do this all the time in sports. For example, in basketball,",
+      "translations": {
+        "fa": "با استفاده از این بلوک های ساختاری است. این کاري كه همیشه در ورزش انجام می دهیم. برای مثال، در بسکتبال"
+      }
+    },
+    {
+      "id": 5,
+      "start": 22.9,
+      "end": 27.96,
+      "text": "you start by learning how to dribble, how to do a layup, how to rebound. Once you've",
+      "translations": {
+        "fa": "با يادگيري دريبل شروع مي كنيد و اين كه چگونه پرتاب كنيد يا توپ را از حلقه جمع كنيد. زماني كه شما"
+      }
+    },
+    {
+      "id": 6,
+      "start": 28,
+      "end": 31.94,
+      "text": "learned these really basic moves, you learn new moves and put together these building",
+      "translations": {
+        "fa": "این حرکات واقعا ابتدایی را یاد گرفتید، حرکات جدیدی را می آموزید و این بلوک های ساختاری را کنار هم می گذارید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.98,
+      "end": 36.36,
+      "text": "blocks like a \"pick and roll\" or a \"give and go.\" You can then go from there to do more",
+      "translations": {
+        "fa": "مانند \"برداشتن و چرخیدن\" یا \"پاس دادن و در رفتن\". سپس می توانید از این مرحله"
+      }
+    },
+    {
+      "id": 8,
+      "start": 36.4,
+      "end": 41.75,
+      "text": "complex plays. And once you learn that play and give it a name, everybody on the team",
+      "translations": {
+        "fa": "پيچيده تر بازي كنيد. و زمانی که شما آن بازی را بیاموزید و به آن یک نام بدهید، همه تیم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 41.79,
+      "end": 47.37,
+      "text": "knows how to do it. Similarly, once you've taught a computer how to do an action once",
+      "translations": {
+        "fa": "می دانند چگونه آن را انجام بدهند. به صورت مشابه، زمانی که انجام يك عمل را به كامپيوتر آموزش داديد"
+      }
+    },
+    {
+      "id": 10,
+      "start": 47.41,
+      "end": 52.68,
+      "text": "using this sequence of commands, you can make up your own name for that action so it's easy",
+      "translations": {
+        "fa": "چه عملی را اجرا کند، می توانید خودتان نامی برای آن عمل بسازید تا"
+      }
+    },
+    {
+      "id": 11,
+      "start": 52.72,
+      "end": 58.21,
+      "text": "to repeat it later. When you define your own command and give it a name, that's called",
+      "translations": {
+        "fa": "بعدا به سادگی آن را تکرار کنید. وقتی شما خودتان دستوری را تعریف می کنید و به آن یک نام می دهید، به آن"
+      }
+    },
+    {
+      "id": 12,
+      "start": 58.25,
+      "end": 63.36,
+      "text": "a function. When programming with blocks, you would use functions if there are a set",
+      "translations": {
+        "fa": "یک تابع گفته می شود. در زمان برنامه نویسی با بلوک ها، اگر یک سری از عملیات که می خواهید"
+      }
+    }
+  ]
+}

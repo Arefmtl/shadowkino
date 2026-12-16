@@ -1,0 +1,126 @@
+{
+  "id": "cs-fundamentals-intro-to-code-studio-course-c-f",
+  "youtubeId": "uBZpd6zGVFI",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 73,
+  "title": "CS Fundamentals: Intro to Code Studio (Course C-F)",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "fundamentals",
+    "intro",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.64,
+      "end": 9.56,
+      "text": "Today we're going to learn to program using a drag-and-drop language called",
+      "translations": {
+        "fa": "امروز قصد داریم برنامه نویسی با زبان کشیدن و انداختن موسوم به"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.6,
+      "end": 14.51,
+      "text": "Blockly. Blockly uses colorful instructions called blocks to build",
+      "translations": {
+        "fa": "بلوکلی را یاد بگیریم. بلوکلی از دستورالعملهای رنگی موسوم به بلوک برای ساخت"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.55,
+      "end": 18.74,
+      "text": "programs, that you can use to solve puzzles. Under the hood, you're still",
+      "translations": {
+        "fa": "برنامه استفاده می کند، که شما می توانید از آنها برای حل پازلها استفاده کنید. در زیر سطح"
+      }
+    },
+    {
+      "id": 4,
+      "start": 18.78,
+      "end": 23.99,
+      "text": "creating code. Each puzzle you'll solve with the code is split into four main",
+      "translations": {
+        "fa": "شما باز دارید کدنویسی می کنید. هر پازلی که با کد حل می کنید به چهار بخش تقسیم می شود."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.03,
+      "end": 30.17,
+      "text": "parts. On the left is the play area, where your program will run. In the center,",
+      "translations": {
+        "fa": "سمت چپ منطقه بازی است که در آن برنامه شما اجرا می شود. در وسط، منطقه جعبه ابزار است"
+      }
+    },
+    {
+      "id": 6,
+      "start": 30.21,
+      "end": 34.22,
+      "text": "you'll see the toolbox area that holds all the blocks that you will need for",
+      "translations": {
+        "fa": "که همه بلوکهایی را که شما برای"
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.26,
+      "end": 39.35,
+      "text": "each puzzle. To the right is your workspace, where you will drag blocks to",
+      "translations": {
+        "fa": "هر پازل نیاز دارید را در خود دارد. سمت راست، فضای کاری شماست که برای ساخت برنامه خود"
+      }
+    },
+    {
+      "id": 8,
+      "start": 39.39,
+      "end": 45.32,
+      "text": "build your program. Finally, above the workspace, you will see the specific",
+      "translations": {
+        "fa": "بلوکها را در آن قرار می دهید. در نهایت، در بالای فضای کاری، شاهد دستورالعملهای خاص"
+      }
+    },
+    {
+      "id": 9,
+      "start": 45.36,
+      "end": 51.2,
+      "text": "instructions for each puzzle. Don't worry if you accidentally drag out a block",
+      "translations": {
+        "fa": "برای هر پازل هستید. اگر اشتباهی یک بلوکی را که نیاز ندارید داخل کردید، نگران نباشید"
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.24,
+      "end": 55.79,
+      "text": "that you don't need. If you have an extra block, simply drag it back into the",
+      "translations": {
+        "fa": "اگر بلوک اضافی دارید، به راحتی آن را به جعبه ابزار کشیده و برگردانید"
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.83,
+      "end": 62.72,
+      "text": "toolbox to put it away. After you hit run you can always hit the reset button to",
+      "translations": {
+        "fa": "بعد از زدن دکمه run همیشه می توانید دکمه reset را بزنید"
+      }
+    },
+    {
+      "id": 12,
+      "start": 62.76,
+      "end": 72.74,
+      "text": "get your character back to the start so you can try again!",
+      "translations": {
+        "fa": "تا شخصیت را به نقطه شروع برگردانید تا بتوانید دوباره امتحان کنید!"
+      }
+    }
+  ]
+}

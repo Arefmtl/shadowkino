@@ -1,0 +1,126 @@
+{
+  "id": "app-lab-getting-started",
+  "youtubeId": "wAuYr1IntQs",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 168,
+  "title": "App Lab - Getting Started",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "getting",
+    "started",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.76,
+      "end": 12.68,
+      "text": "My name is Mei'lani. I'm an intern at code.org and I'm also a computer science student.",
+      "translations": {
+        "fa": "من مِیلانی هستم، دانشجوی علوم کامپیوتر و کارآموز در code.org"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.72,
+      "end": 15.98,
+      "text": "I like computer science because it's really creative.",
+      "translations": {
+        "fa": "من علوم کامپیوتر را دوست دارم چون واقعاً خلاقانه‌ است؛"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.02,
+      "end": 18.48,
+      "text": "I get to be the problem solver.",
+      "translations": {
+        "fa": "می‌توانم حلال مشکلات باشم"
+      }
+    },
+    {
+      "id": 4,
+      "start": 18.52,
+      "end": 21.46,
+      "text": "I get to make everything function how I want it to.",
+      "translations": {
+        "fa": "و کاری کنم که همه چیز آنطور که می‌خواهم عمل کند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 21.5,
+      "end": 27.56,
+      "text": "But I also get to be the designer. I get to be the artist and choose everything on the creative side of it.",
+      "translations": {
+        "fa": "علاوه بر این می‌توانم طراح باشم. می‌توانم یک هنرمند باشم و جنبه‌ خلاقانه همه چیز را انتخاب کنم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 28.84,
+      "end": 31.7,
+      "text": "Making your own apps is easy with App Lab!",
+      "translations": {
+        "fa": "ساختن برنامه‌های شخصی‌ با App Lab آسان است."
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.84,
+      "end": 34.52,
+      "text": "Whether you're new to coding or have some experience",
+      "translations": {
+        "fa": "فرقی نمی‌کند در حوزه برنامه‌نویسی تازه کار باشید یا کمی تجربه داشته باشید،"
+      }
+    },
+    {
+      "id": 8,
+      "start": 34.56,
+      "end": 38.96,
+      "text": "App Lab Apple is a great tool for building new apps and sharing them with your friends.",
+      "translations": {
+        "fa": "فرقی نمی‌کند در حوزه برنامه‌نویسی تازه کار باشید یا کمی تجربه داشته باشید، App Lab ابزاری عالی برای ساخت اپلیکیشن‌های جدید و به اشتراک گذاشتن‌شان با دوستان است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 41.7,
+      "end": 45.86,
+      "text": "This is a App Lab. On the left side is your app.",
+      "translations": {
+        "fa": "این App Lab است. در سمت چپ، برنامه‌تان قرار دارد و"
+      }
+    },
+    {
+      "id": 10,
+      "start": 45.9,
+      "end": 49.1,
+      "text": "On the right side is the code that will make it run.",
+      "translations": {
+        "fa": "در سمت راست هم کدی‌ که اجرایش می‌کند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 49.14,
+      "end": 53.08,
+      "text": "You build your program by dragging in blocks from the toolbox.",
+      "translations": {
+        "fa": "برنامه‌تان را با کشیدن بلوک ها از جعبه ابزار به فضای کار، می‌سازید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 53.12,
+      "end": 57.32,
+      "text": "To start you'll just have one block called \"setProperty\".",
+      "translations": {
+        "fa": "برای شروع فقط یک بلوک به اسم «setProperty» (تنظیم ویژگی) دارید."
+      }
+    }
+  ]
+}

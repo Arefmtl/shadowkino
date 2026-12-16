@@ -1,0 +1,63 @@
+{
+  "id": "nested-loops-with-the-artist-in-course-4",
+  "youtubeId": "zRwifFUFJC8",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 35,
+  "title": "Nested Loops with the artist in Course 4",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "nested",
+    "loops",
+    "artist"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.98,
+      "end": 11,
+      "text": "When you put a loop inside of another loop, we call that a nested loop. For example, here",
+      "translations": {
+        "fa": "وقتی که یک حلقه را درون حلقه دیگر قرار می دهید آن را حلقه تودرتو (nested loop) می نامیم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.04,
+      "end": 16.66,
+      "text": "we're given the code already to draw one triangle with sides of length 100 pixels using the",
+      "translations": {
+        "fa": "به عنوان مثال در اینجا، این کد را داده ایم که یک مثلث با طول هر ضلع 100پیکسل رسم کنیم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.7,
+      "end": 22.01,
+      "text": "repeat times block set to three, once for each side of a triangle. But we want to draw",
+      "translations": {
+        "fa": "برای این کار از بلوکهای تکرار شونده تنظیم شده برای 3 ، هریک برای یک ضلع مثلث استفاده می کنیم،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.05,
+      "end": 27.19,
+      "text": "six triangles. In order to do that, we're going to take that loop and place it inside",
+      "translations": {
+        "fa": "اما می خواهیم 6 تا مثلث رسم کنیم. برای این کار، آن حلقه را گرفته و داخل"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.23,
+      "end": 30.24,
+      "text": "of another repeat times block. Pretty cool!",
+      "translations": {
+        "fa": "بلوک تکرار شونده دیگر قرار می دهیم. خیلی ساده!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "loops-with-the-artist-in-course-2",
+  "youtubeId": "SRsuaRlsdl4",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B2",
+  "durationSec": 32,
+  "title": "Loops with the Artist in Course 2",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "loops",
+    "artist",
+    "course"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.08,
+      "end": 9.06,
+      "text": "Here we are going to use the repeat block to help us save steps when we are programming",
+      "translations": {
+        "fa": "در اینجا می خواهیم از بلوکهای تکرار شونده استفاده کنیم تا موقع برنامه دهی به هنرمندمان مراحل را کاهش دهد"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.1,
+      "end": 13.57,
+      "text": "our artist. We already have some blocks out on our stage but they are just there to get",
+      "translations": {
+        "fa": "ما همینک برخی بلوکها را در صفحه خود داریم اما اینها فقط برای شروع هستند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.61,
+      "end": 19.64,
+      "text": "us started. To loop those blocks four times to draw the whole square, we just drag out",
+      "translations": {
+        "fa": "برای چهار بار تکرار این بلوکها جهت رسم مربع کامل، این بلوکهای تکرارشونده"
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.68,
+      "end": 25.51,
+      "text": "the repeat block and put the moveforward and turn right blocks inside the repeat block.",
+      "translations": {
+        "fa": "را بیرون کشیدیم، و بلوکهای move forward و turn right را داخل آنها قرار دادیم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 25.55,
+      "end": 30.31,
+      "text": "When we hit run, the artist will repeat those steps four times to complete the square.",
+      "translations": {
+        "fa": "با زدن دکمه run، هنرمند این مراحل را چهاربار تکرار می کند تا مربع را کامل کند."
+      }
+    }
+  ]
+}

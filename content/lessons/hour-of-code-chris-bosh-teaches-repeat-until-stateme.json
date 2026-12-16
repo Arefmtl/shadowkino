@@ -1,0 +1,108 @@
+{
+  "id": "hour-of-code-chris-bosh-teaches-repeat-until-stateme",
+  "youtubeId": "G2hdlhDYICw",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 51,
+  "title": "Hour of Code - Chris Bosh teaches Repeat Until statements - audio fixed",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "hour",
+    "code",
+    "chris"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 2.96,
+      "text": "Every athlete knows that you get good by practicing,",
+      "translations": {
+        "fa": "هر ورزشکاری می داند که شما با تمرین کردن خوب می شوید"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3,
+      "end": 7.36,
+      "text": "by repeating the same moves until you get really good, or until you reach your goal.",
+      "translations": {
+        "fa": "با تکرار حرکات واحدی تا وقتی که واقعاً خوب شوید یا به هدف خودتان برسید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.4,
+      "end": 12.16,
+      "text": "When I was in high school, I wouldn't leave practice until I made 10 free throws in a row.",
+      "translations": {
+        "fa": "زمانی که من در دبیرستان بودم من تمرین را ترک نکردم تا وقتی که توانستم 10 پرتاب آزاد متوالی داشته باشم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 12.2,
+      "end": 16.46,
+      "text": "Similarly, when you get to a computer program and repeat a command",
+      "translations": {
+        "fa": "به همین ترتیب، وقتی شما به یک برنامه کامپیوتری می رسید و یک دستور را تکرار می کنید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.5,
+      "end": 20.96,
+      "text": "you can give it an exact number of times to repeat, or you can define a goal,",
+      "translations": {
+        "fa": "می توانید تعداد دقیقی به آن برای تکرار بدهید یا می توانید هدف نهایی را تعریف کنید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 21,
+      "end": 24.96,
+      "text": "and tell it to repeat the command until it reaches some goal.",
+      "translations": {
+        "fa": "و به آن بگویید تا رسیدن به هدفی آن دستور را تکرار کند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 25,
+      "end": 32.36,
+      "text": "In the next example, the \"repeat\" block is changed, instead of specifying how many times you want it to repeat",
+      "translations": {
+        "fa": "در مثال بعدی، بلوک تکرارشونده تغییر می کند به جای تعیین اینکه چندبار تکرار شود"
+      }
+    },
+    {
+      "id": 8,
+      "start": 32.4,
+      "end": 36.66,
+      "text": "you can use the \"repeat until\" block to tell the angry bird to do the same thing",
+      "translations": {
+        "fa": "می توانید از بلوک \"repeat until\" استفاده کنید تا به پرنده خشمکین بگوئید کار واحدی را"
+      }
+    },
+    {
+      "id": 9,
+      "start": 36.7,
+      "end": 40.02,
+      "text": "until it gets the pig or until it crashes into a wall.",
+      "translations": {
+        "fa": "تا رسیدن به خوک یا تا برخورد به یک دیوار انجام دهد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 40.06,
+      "end": 44.55,
+      "text": "And again, we can put multiple blocks inside the loop and repeat a series of actions.",
+      "translations": {
+        "fa": "و مجدداً، می توانیم چندین بلوک را داخل حلقه قراردهیم و یک سری کارها را تکرار کنیم."
+      }
+    }
+  ]
+}

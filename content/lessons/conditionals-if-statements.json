@@ -1,0 +1,54 @@
+{
+  "id": "conditionals-if-statements",
+  "youtubeId": "KpMTXwlU270",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 43,
+  "title": "Conditionals: If Statements",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "conditionals",
+    "statements",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.01,
+      "end": 13.67,
+      "text": "This is a conditional block. The code inside a conditional block runs if a",
+      "translations": {
+        "fa": "این یک بلوک شرطی است. کد داخل یک بلوک شرطی اجرا می شود اگر"
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.71,
+      "end": 22.1,
+      "text": "condition is true. In puzzles with conditionals, we might want to check a condition, like if path ahead.",
+      "translations": {
+        "fa": "شرط درست باشد. ممکن است بخواهیم در پازلهای شرطی یک شرط را، مثل وجود مسیر پیش رو، چک کنیم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 22.14,
+      "end": 26.62,
+      "text": "This code will only move forward if there is a path ahead.",
+      "translations": {
+        "fa": "این کد فقط به شرطی پیش می رود که مسیری پیش روی ما باشد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 26.66,
+      "end": 34.55,
+      "text": "You can use conditionals in lots of different ways like this, or this.",
+      "translations": {
+        "fa": "شما می توانید از شرطی ها به گونه های بسیار مختلفی استفاده کنید، مثل این یا این."
+      }
+    }
+  ]
+}

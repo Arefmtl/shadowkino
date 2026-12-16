@@ -1,0 +1,99 @@
+{
+  "id": "conditionals-if-and-if-else-statements",
+  "youtubeId": "sO4UYCbTxxo",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 72,
+  "title": "Conditionals: If and If/Else Statements",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "conditionals",
+    "else",
+    "statements"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.01,
+      "end": 15.04,
+      "text": "This is a conditional block. The code inside a conditional block runs if a condition is true.",
+      "translations": {
+        "fa": "این یک بلوک شرطی است. کد داخل یک بلوک شرطی اجرا می شود اگر شرط درست باشد."
+      }
+    },
+    {
+      "id": 2,
+      "start": 15.07,
+      "end": 18.98,
+      "text": "In puzzles with conditionals, we might want to check a",
+      "translations": {
+        "fa": "ممکن است بخواهیم در پازلهای شرطی یک شرط را،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.02,
+      "end": 25.28,
+      "text": "condition, like if path ahead. This code only, move forward if there is a path ahead.",
+      "translations": {
+        "fa": "مثل وجود مسیر پیش رو، چک کنیم. این کد فقط به شرطی پیش می رود که مسیری پیش روی ما باشد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 25.32,
+      "end": 34.64,
+      "text": "You can use conditionals in lots of different ways, like this, or this.",
+      "translations": {
+        "fa": "شما می توانید از شرطی ها به گونه های بسیار مختلفی استفاده کنید، مثل این یا این."
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.68,
+      "end": 38.65,
+      "text": "What if you want something else to happen if a condition is false?",
+      "translations": {
+        "fa": "اگر بخواهید در صورت نادرست بودن یک شرط اتفاق دیگری بیفتد چه؟"
+      }
+    },
+    {
+      "id": 6,
+      "start": 38.69,
+      "end": 45.05,
+      "text": "You can use an if-else block for that. This code will move forward if there is a",
+      "translations": {
+        "fa": "شما می توانید برای این منظور از یک بلوک اگر-درغیراین صورت استفاده کنید. این کد پیش می رود"
+      }
+    },
+    {
+      "id": 7,
+      "start": 45.09,
+      "end": 50.57,
+      "text": "path ahead. Otherwise, it will turn left. Your code will either move forward or",
+      "translations": {
+        "fa": "اگر مسیری پیش رو باشد. در غیراین صورت، به چپ می پیچد. کد شما یا پیش می رود یا"
+      }
+    },
+    {
+      "id": 8,
+      "start": 50.61,
+      "end": 58.16,
+      "text": "turn left, but never both. This is helpful if you want your code to make decisions based on certain conditions.",
+      "translations": {
+        "fa": "به چپ می پیچد، اما هرگز دو کار را نمی کند. اگر بخواهید کد شما مبتنی بر شرایط معینی تصمیم بگیرد، این کار مفید است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 58.2,
+      "end": 61.35,
+      "text": "Here are some more ways you can use conditionals in if-else blocks.",
+      "translations": {
+        "fa": "اینها برخی شیوه های بیشتری است که شما می توانید از بلوکهای اگر-درغیراین صورت استفاده کنید."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "frozen-hour-of-code-introduction-to-loops",
+  "youtubeId": "d7e48cYq7uc",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 77,
+  "title": "Frozen - Hour of Code Introduction to Loops",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "frozen",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 3.04,
+      "text": "Computers are really good at repeating actions.",
+      "translations": {
+        "fa": "کامپیوترها واقعا در تکرار عملیات خوب هستند. شما می توانید تا 10،20 یا 100 بشمارید. اما یک کامپیوتر"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3.32,
+      "end": 7.7,
+      "text": "You can count to ten, or twenty or one hundred...",
+      "translations": {
+        "fa": "کامپیوترها واقعا در تکرار عملیات خوب هستند. شما می توانید تا 10،20 یا 100 بشمارید. اما یک کامپیوتر"
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.74,
+      "end": 11.38,
+      "text": "But a computer can count to a billion or even a trillion.",
+      "translations": {
+        "fa": "کامپیوترها واقعا در تکرار عملیات خوب هستند. شما می توانید تا 10،20 یا 100 بشمارید. اما یک کامپیوتر می تواند تا یک میلیارد یا تیلیارد بشمارد.حوصله اش سر نمی رود و فقط چند ثانیه طول می کشد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 11.42,
+      "end": 14.91,
+      "text": "It won't get bored and it will only take a few seconds.",
+      "translations": {
+        "fa": "می تواند تا یک میلیارد یا تیلیارد بشمارد.حوصله اش سر نمی رود و فقط چند ثانیه طول می کشد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 15.62,
+      "end": 22.24,
+      "text": "Whether it's counting or drawing or anything, Computers can repeat things hundreds or even billions of times.",
+      "translations": {
+        "fa": "مهم نیست که میشمارد، یا نقاشی می کند، یا هرچیز-- کامپیوترها می توانند چیزها را صدها یا میلیارد ها بار تکرار کنند. در برنامه نویسی، ما به این یک حلقه می گوییم. یک حلقه به معنی تکرار دوباره و دوباره ی کدتان است."
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.28,
+      "end": 25.94,
+      "text": "In programming, we call this a loop.",
+      "translations": {
+        "fa": "در برنامه نویسی، ما به این یک حلقه می گوییم. یک حلقه به معنی تکرار دوباره و دوباره ی کدتان است."
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.98,
+      "end": 30.15,
+      "text": "A loop is how you repeat your code over and over again.",
+      "translations": {
+        "fa": "در برنامه نویسی، ما به این یک حلقه می گوییم. یک حلقه به معنی تکرار دوباره و دوباره ی کدتان است. برای پازل بعدی، هدف شما کمک به آنا برای ایجاد یک مربع با"
+      }
+    },
+    {
+      "id": 8,
+      "start": 30.19,
+      "end": 35.81,
+      "text": "For the next puzzle, your goal is to help Anna to create a square with the repeat block.",
+      "translations": {
+        "fa": "برای پازل بعدی، هدف شما کمک به آنا برای ایجاد یک مربع با"
+      }
+    },
+    {
+      "id": 9,
+      "start": 35.85,
+      "end": 42.94,
+      "text": "Any blocks of code you put inside a repeat block, will be repeated in sequence, as many times as you want.",
+      "translations": {
+        "fa": "بلوک \"Repeat\" است. هر بلوک کدی که شما داخل بلوک \"Repeat\" قرار می دهید به دفعاتی که می خواهید به ترتیب تکرار خواهد شد. برای کشیدن یک مربع، شما می توانید از بلوک\"Move Forward\" و \"Turn Right\""
+      }
+    },
+    {
+      "id": 10,
+      "start": 42.98,
+      "end": 48.24,
+      "text": "To draw a square, you can use the \"move forward\" and \"turn\" block 4 times.",
+      "translations": {
+        "fa": "به ترتیب تکرار خواهد شد. برای کشیدن یک مربع، شما می توانید از بلوک\"Move Forward\" و \"Turn Right\" 4 بار استفاده کنید.اما روش ساده تر این است که به کامپیوتریک بار بگویید \"Move Forward\" و \"Turn Right\""
+      }
+    },
+    {
+      "id": 11,
+      "start": 48.28,
+      "end": 58.65,
+      "text": "The easier way is to tell the computer to move forward and turn by 90 degrees once and then tell the computer to repeat these actions four times.",
+      "translations": {
+        "fa": "4 بار استفاده کنید.اما روش ساده تر این است که به کامپیوتریک بار بگویید \"Move Forward\" و \"Turn Right\" تا 90 درجه، و سپس به کامپیوتر بگویید این دوکار را 4 بار تکرار کن. برای انجام این کار"
+      }
+    },
+    {
+      "id": 12,
+      "start": 59.06,
+      "end": 64.37,
+      "text": "To do that, you need to place the move forward and turn right in a repeat block.",
+      "translations": {
+        "fa": "تا 90 درجه، و سپس به کامپیوتر بگویید این دوکار را 4 بار تکرار کن. برای انجام این کار شما نیاز دارید که بلوک های \"Move Forward\" و \"Turn Right\" را داخل یک بلوک \"Repeat\" بگذارید. به خاطر داشته باشید،"
+      }
+    }
+  ]
+}

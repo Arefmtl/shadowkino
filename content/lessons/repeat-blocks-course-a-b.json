@@ -1,0 +1,63 @@
+{
+  "id": "repeat-blocks-course-a-b",
+  "youtubeId": "DgL1-axtxmU",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 65,
+  "title": "Repeat Blocks: Course A-B",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "repeat",
+    "blocks",
+    "course"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.99,
+      "end": 15.19,
+      "text": "This is a repeat block. The code inside a repeat block will repeat, or \"loop\" as many times as you'd like.",
+      "translations": {
+        "fa": "این یک بلوک تکرارشونده است. کد داخل یک بلوک تکرارشونده به هر تعداد که می خواهید تکرار می شود یا حلقوی حرکت می کند."
+      }
+    },
+    {
+      "id": 2,
+      "start": 15.23,
+      "end": 21.79,
+      "text": "In puzzles with loops, code that looks like this, works exactly the same as code like this.",
+      "translations": {
+        "fa": "در پازلهای حلقوی، کدهای مشابه دقیقاً مثل هم عمل می کنند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 21.83,
+      "end": 27.45,
+      "text": "When you see the same blocks repeated over and over many times in a row, like this,",
+      "translations": {
+        "fa": "وقتی می بینید که بلوکهای مشابه ، مثل این، در یک ردیف بارها و بارها تکرار می شوند"
+      }
+    },
+    {
+      "id": 4,
+      "start": 27.49,
+      "end": 34.31,
+      "text": "that's a clue that you could make your code shorter by moving the repeated section into a repeat block.",
+      "translations": {
+        "fa": "این یک نشانه برای این است که شما می توانید با قراردادن بخش تکرار شونده در داخل یک بلوک تکرارشونده، کد خود را کوتاه تر کنید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.35,
+      "end": 36.27,
+      "text": "Now let's give it a try!",
+      "translations": {
+        "fa": "حالا بیایید امتحان کنیم!"
+      }
+    }
+  ]
+}

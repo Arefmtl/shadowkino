@@ -1,0 +1,165 @@
+{
+  "id": "optimistic-nihilism",
+  "youtubeId": "MBRqu0YOH14",
+  "targetLang": "en",
+  "category": "science",
+  "level": "B2",
+  "durationSec": 446,
+  "title": "Optimistic Nihilism",
+  "channel": "Kurzgesagt – In a Nutshell",
+  "tags": [
+    "optimism",
+    "existence",
+    "existential",
+    "meaning of life"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.52,
+      "end": 3.98,
+      "text": "Human existence is scary and confusing.",
+      "translations": {
+        "fa": "وجودیت بشر وحشت آور و گیج کننده است."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "Human existence",
+              "pos": "noun phrase",
+              "meaning": "هستی و وجود انسان",
+              "usage": "عبارتی فلسفی و رسمی برای اشاره به تجربه زنده بودن بشر."
+            }
+          ],
+          "grammar": "جمله ساده خبری با دو صفت هم‌پایه («scary and confusing»).",
+          "nuance": "شروع مستقیم و تامل‌برانگیز."
+        },
+        "en": {
+          "chunks": [
+            {
+              "phrase": "Human existence",
+              "pos": "noun phrase",
+              "meaning": "the state and experience of being alive as humans",
+              "usage": "Common opening phrase in philosophical or science narration."
+            }
+          ],
+          "grammar": "Simple present linking verb 'is' with two coordinated adjectives.",
+          "nuance": "Punchy, thought-provoking hook."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.02,
+      "end": 9.56,
+      "text": "A few hundred thousand years ago, we became conscious and found ourselves in a strange place.",
+      "translations": {
+        "fa": "چند صد هزار سال پیش، ما هوشیار (به خود و جهان اطراف) شدیم و خودمان را در جایی عجیب یافتیم."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "found ourselves in",
+              "baseForm": "find oneself in",
+              "pos": "idiomatic verb phrase",
+              "meaning": "ناگهان خود را در موقعیتی دیدن",
+              "usage": "برای بیان قرار گرفتن غیرمنتظره در یک وضعیت به کار می‌رود."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "start": 9.6,
+      "end": 14.78,
+      "text": "It was filled with other beings. We could eat some; some could eat us.",
+      "translations": {
+        "fa": "آنجا پُر از موجودات دیگر بود، ما میتوانستیم بعضی از آن ها را بخوریم، بعضی از آن ها می توانند ما را بخوردند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 14.82,
+      "end": 19.46,
+      "text": "There was liquid stuff we could drink; things we could use to make more things.",
+      "translations": {
+        "fa": "مایعاتی بود که میتوانستیم آن را بنوشیم؛ چیز هایی که میتوانستیم از آن ها استفاده کنیم تا چیز های بیشتری را بسازیم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 19.5,
+      "end": 22.86,
+      "text": "The daytime sky had a tiny yellow ball that warmed our skin.",
+      "translations": {
+        "fa": "آسمان روز یک توپ زرد کوچک داشت که ما را گرم می کرد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.9,
+      "end": 25.58,
+      "text": "The night sky was filled with beautiful lights.",
+      "translations": {
+        "fa": "آسمان شب با نور های زیبا روشن شده بود."
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.62,
+      "end": 28.06,
+      "text": "This place was obviously made for us.",
+      "translations": {
+        "fa": "اینجا قطعا برای ما بنا شده بود."
+      }
+    },
+    {
+      "id": 8,
+      "start": 28.1,
+      "end": 29.9,
+      "text": "Something was watching over us.",
+      "translations": {
+        "fa": "چیزی از ما محافظت می کرد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 29.94,
+      "end": 34.98,
+      "text": "We were home. This made everything much less scary and confusing.",
+      "translations": {
+        "fa": "ما در خانه بودیم. این موضوع به ما آرامش میداد و همه چیز را قابل درک تر می کرد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 35.02,
+      "end": 38.92,
+      "text": "But the older we got, the more we learned about the world and ourselves.",
+      "translations": {
+        "fa": "ولی هرچقدر بزرگتر میشدیم، بیشتر و بیشتر درباره جهان و خودمان یاد میگرفتیم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 38.96,
+      "end": 43.62,
+      "text": "We learned that the twinkling lights are not shining beautifully for us, they just are.",
+      "translations": {
+        "fa": "ما فهمیدیم که آن پرتو های زیبای نور آن گونه زیبا برای ما نمی درخشند، آن ها فقط میدرخشند."
+      }
+    },
+    {
+      "id": 12,
+      "start": 43.66,
+      "end": 46.8,
+      "text": "We learned that we're not at the center of what we now call the universe,",
+      "translations": {
+        "fa": "ما یاد گرفتیم که مرکز آن چیزی که امروزه آن را گیتی (جهان) ختاب میکنیم، ما نیستیم"
+      }
+    }
+  ]
+}

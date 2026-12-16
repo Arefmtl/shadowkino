@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-hour-of-code-hero-s-journey",
+  "youtubeId": "vD0cVvXEKdo",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "A2",
+  "durationSec": 172,
+  "title": "Minecraft Hour of Code - Hero's Journey",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "minecraft",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.43,
+      "end": 4.33,
+      "text": "Stampy, Lizzy, Preston - thank you for coming with me.",
+      "translations": {
+        "fa": "استمپی، لیزی، پرستون ممنون که با من آمدید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.37,
+      "end": 7.2,
+      "text": "What I want to show you is just over this mesa plateau.",
+      "translations": {
+        "fa": "چیزی که می خواهم به شما نشان دهم درست بالای این تپه است."
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.24,
+      "end": 9.03,
+      "text": "I think you're going to love it!",
+      "translations": {
+        "fa": "فکر کنم دوستش داشته باشید!"
+      }
+    },
+    {
+      "id": 4,
+      "start": 9.07,
+      "end": 16.62,
+      "text": "Wait a minute, there's a hole in the track! Is everyone okay?",
+      "translations": {
+        "fa": "یک دقیقه صبر کنید، یک سوراخ در مسیر هست! همه خوبند؟"
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.66,
+      "end": 18.37,
+      "text": "Ah, I see the problem.",
+      "translations": {
+        "fa": "استمپی: آه، مشکل را پیدا کردم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 18.41,
+      "end": 20.37,
+      "text": "Look! There was a hole in the track.",
+      "translations": {
+        "fa": "نگاه کن! سوراخی در مسیر بود."
+      }
+    },
+    {
+      "id": 7,
+      "start": 20.41,
+      "end": 22.15,
+      "text": "Really, Stampy?",
+      "translations": {
+        "fa": "واقعاً، استمپی؟"
+      }
+    },
+    {
+      "id": 8,
+      "start": 22.19,
+      "end": 24.83,
+      "text": "Maybe we should gather blocks to fix it.",
+      "translations": {
+        "fa": "شاید باید بلوکهایی برای تعمیر بیاوریم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 24.87,
+      "end": 26.23,
+      "text": "Let's make it a race.",
+      "translations": {
+        "fa": "بیایید با مسابقه انجام دهیم."
+      }
+    },
+    {
+      "id": 10,
+      "start": 26.27,
+      "end": 27.7,
+      "text": "First one back to the top wins.",
+      "translations": {
+        "fa": "هرکسی که اول به بالا برگردد می برد."
+      }
+    },
+    {
+      "id": 11,
+      "start": 27.74,
+      "end": 30.08,
+      "text": "Ok, on your mark, get set, GO!",
+      "translations": {
+        "fa": "خیلی خوب، آماده باشید، برید!"
+      }
+    },
+    {
+      "id": 12,
+      "start": 30.12,
+      "end": 34.28,
+      "text": "Ok, I'm just gonna gather some of this terracotta.",
+      "translations": {
+        "fa": "خوب، من فقط می خواهم مقداری از این سفال را جمع کنم."
+      }
+    }
+  ]
+}

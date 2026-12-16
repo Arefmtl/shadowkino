@@ -1,0 +1,148 @@
+{
+  "id": "ed-sheeran-perfect",
+  "youtubeId": "2Vv-BfVoq4g",
+  "targetLang": "en",
+  "category": "music",
+  "level": "A2",
+  "durationSec": 280,
+  "title": "Ed Sheeran - Perfect (Official Music Video)",
+  "channel": "Ed Sheeran",
+  "tags": [
+    "music",
+    "lyrics",
+    "pop"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 20.11,
+      "end": 22.13,
+      "text": "I found a love",
+      "translations": {
+        "fa": "عشقی پیدا کرده‌ام"
+      }
+    },
+    {
+      "id": 2,
+      "start": 23.36,
+      "end": 25.96,
+      "text": "For me",
+      "translations": {
+        "fa": "برای خودم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 27.68,
+      "end": 30.66,
+      "text": "Darling just dive right in",
+      "translations": {
+        "fa": "عزیزم فقط بی‌مهابا دل به دریا بزن"
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "dive right in",
+              "pos": "phrasal verb",
+              "meaning": "بی‌تردید و با اشتیاق وارد کاری شدن",
+              "usage": "اضافه کردن «right» قبل از «in» حس فوری بودن و شجاعت را تقویت می‌کند."
+            }
+          ],
+          "nuance": "عبارتی عاشقانه و تشویق‌کننده."
+        },
+        "en": {
+          "chunks": [
+            {
+              "phrase": "dive right in",
+              "pos": "phrasal verb",
+              "meaning": "jump straight into an experience without hesitation",
+              "usage": "'Right' emphasizes immediacy and wholeheartedness."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "start": 31.36,
+      "end": 33.56,
+      "text": "And follow my lead",
+      "translations": {
+        "fa": "و به دنبال من بیا (هدایتم را دنبال کن)"
+      }
+    },
+    {
+      "id": 5,
+      "start": 35.25,
+      "end": 37.35,
+      "text": "Well I found a girl",
+      "translations": {
+        "fa": "خب، دختری را پیدا کرده‌ام"
+      }
+    },
+    {
+      "id": 6,
+      "start": 38.97,
+      "end": 41.96,
+      "text": "Beautiful and sweet",
+      "translations": {
+        "fa": "زیبا و دوست‌داشتنی"
+      }
+    },
+    {
+      "id": 7,
+      "start": 42.85,
+      "end": 49.38,
+      "text": "I never knew you were the someone waiting for me",
+      "translations": {
+        "fa": "هرگز نمی‌دانستم تو همان کسی هستی که منتظر من بود"
+      }
+    },
+    {
+      "id": 8,
+      "start": 49.38,
+      "end": 54.11,
+      "text": "'Cause we were just kids when we fell in love",
+      "translations": {
+        "fa": "چون وقتی عاشق شدیم فقط بچه بودیم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 54.35,
+      "end": 57.96,
+      "text": "Not knowing what it was",
+      "translations": {
+        "fa": "و نمی‌دانستیم عشق واقعاً چیست"
+      }
+    },
+    {
+      "id": 10,
+      "start": 58.09,
+      "end": 65.34,
+      "text": "I will not give you up this time",
+      "translations": {
+        "fa": "این بار تو را از دست نخواهم داد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 65.38,
+      "end": 69.07,
+      "text": "But darling, just kiss me slow",
+      "translations": {
+        "fa": "اما عزیزم، فقط آرام مرا ببوس"
+      }
+    },
+    {
+      "id": 12,
+      "start": 69.37,
+      "end": 72.85,
+      "text": "Your heart is all I own",
+      "translations": {
+        "fa": "قلبت تمام دارایی من است"
+      }
+    }
+  ]
+}

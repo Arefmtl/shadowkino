@@ -1,0 +1,117 @@
+{
+  "id": "unplugged-relay-programming",
+  "youtubeId": "l5MKkXbzOsk",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 111,
+  "title": "Unplugged - Relay Programming",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "relay",
+    "programming"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.54,
+      "end": 12.07,
+      "text": "Hi, I'm Anna! Today we're going to do relay programming.",
+      "translations": {
+        "fa": "سلام من آنا هستم. امروز قصد داریم برنامه نویسی رله انجام دهیم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.11,
+      "end": 16.43,
+      "text": "It's all about programming under pressure and debugging the mistakes that sometimes",
+      "translations": {
+        "fa": "موضوع مهم، برنامه‌نویسی تحت فشار و رفع باگ است که معمولا زمانی که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.47,
+      "end": 22.39,
+      "text": "happen when you work really quickly or in teams. We'll use graph paper programming to",
+      "translations": {
+        "fa": "واقعاً عجله داریم یا در تیم کار می‌کنیم اتفاق میفتد. ما از برنامه نویسی کاغذ گراف برای"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.43,
+      "end": 29.55,
+      "text": "simulate coding, and use relay races to simulate having a deadline. In relay programming, teams",
+      "translations": {
+        "fa": "شبیه‌سازی کردن کدنویسی و از مسابقات رله برای شبیه‌سازی ددلاین استفاده خواهیم کرد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 32.25,
+      "end": 37.62,
+      "text": "will be racing to finish a graph paper program. You have to check your teammate's work, or",
+      "translations": {
+        "fa": "در برنامه نویسی رله، تیم‌ها با هم مسابقه می‌دهند تا یک کاغذ گراف را تمام کنند. شما باید کار هم‌تیمی خود را بررسی یا باگ‌زدایی کنید و اگر اشتباهی رخ داده آن را برطرف کنید،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 37.66,
+      "end": 44.78,
+      "text": "debug it, fix it if there's a mistake, add your arrow, and run back and tag your teammate.",
+      "translations": {
+        "fa": "شما باید کار هم‌تیمی خود را بررسی یا باگ‌زدایی کنید و اگر اشتباهی رخ داده آن را برطرف کنید، فلش خود را اضافه کنید و برگردید و هم‌تیمی خود را تگ کنید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 45.08,
+      "end": 52.2,
+      "text": "Programmers use debugging a lot to find and fix problems in their algorithms or code.",
+      "translations": {
+        "fa": "برنامه‌نویسان برای پیدا کردن مشکل در الگوریتم‌ یا کدهای خود و حل آنها، از باگ‌زدایی استفاده می‌کنند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 56.71,
+      "end": 61.79,
+      "text": "There are lots of ways to debug problems. One of the easiest is to move step by step",
+      "translations": {
+        "fa": "راه‌های زیادی برای رفع باگ مسائل وجود دارد. یکی از آنها حرکت قدم به قدم است"
+      }
+    },
+    {
+      "id": 9,
+      "start": 61.83,
+      "end": 68.11,
+      "text": "until you find where something goes wrong, then fix it. Here, I'm trying to do a back",
+      "translations": {
+        "fa": "تا جایی که بفهمید کجا اشتباه کرده‌اید و آن را تصحیح کنید. من دارم سعی می‌کنم روی دستهایم معلق بزنم اما زمین می‎‌خورم."
+      }
+    },
+    {
+      "id": 10,
+      "start": 68.15,
+      "end": 75.27,
+      "text": "handspring, but I keep falling off. I walk through each part, step by step, and realize",
+      "translations": {
+        "fa": "من دارم سعی می‌کنم روی دستهایم معلق بزنم اما زمین می‎‌خورم. پس قدم به قدم از هر قسمت عبور می‌کنم و متوجه می‌شوم که اشتباهم کجا است."
+      }
+    },
+    {
+      "id": 11,
+      "start": 75.48,
+      "end": 82.6,
+      "text": "where my mistake was. My coach showed me I wasn't putting my hands on the beam correctly.",
+      "translations": {
+        "fa": "پس قدم به قدم از هر قسمت عبور می‌کنم و متوجه می‌شوم که اشتباهم کجا است. مربی نشانم داد که دستانم را به درستی روی دستک قرار نمی‌دهم."
+      }
+    }
+  ]
+}

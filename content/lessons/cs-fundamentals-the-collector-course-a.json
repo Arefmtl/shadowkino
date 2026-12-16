@@ -1,0 +1,99 @@
+{
+  "id": "cs-fundamentals-the-collector-course-a",
+  "youtubeId": "oBiYuD1dDDI",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 54,
+  "title": "CS Fundamentals: The Collector (Course A)",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "fundamentals",
+    "collector",
+    "course"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.86,
+      "end": 9.42,
+      "text": "You're about to get the chance to play with a new type of puzzle, called the",
+      "translations": {
+        "fa": "شما قراره فرصت بازی با نوع جدیدی از پازلها را داشته باشید که"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.46,
+      "end": 15.03,
+      "text": "collector. These puzzles are a lot like ones you've already seen except for a",
+      "translations": {
+        "fa": "جمع کننده نامیده می شود. این پازلها بسیار شبیه مواردی است که قبلا دیده اید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.07,
+      "end": 19.89,
+      "text": "few important changes. In each puzzle, the collector will look for items to grab.",
+      "translations": {
+        "fa": "فقط چند تفاوت مهم دارد. در هر پازل، جمع کننده دنبال اشیائی برای جمع کردن است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.93,
+      "end": 23.94,
+      "text": "When she gets to them, she won't be able to simply run over the items to pick",
+      "translations": {
+        "fa": "وقتی به آنها می رسد، به سادگی قادر نیست بالای آنها حرکت کند تا آنها را بردارد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.98,
+      "end": 29.91,
+      "text": "them up. Instead you will need to use the collect block to grab each pile. Be",
+      "translations": {
+        "fa": "بلکه شما باید از بلوک جمع آوری استفاده کنید تا آن توده را بگیرد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.95,
+      "end": 34.28,
+      "text": "careful! The number of items that need to be collected to pass a level will change.",
+      "translations": {
+        "fa": "مواظب باش! تعداد اشیائی که لازم است جمع شوند تا از یک مرحله بگذرید تغییر خواهد کرد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.32,
+      "end": 39.15,
+      "text": "Sometimes you only need to collect one pile, and other puzzles, plan to collect",
+      "translations": {
+        "fa": "گاهی نیاز است فقط یک توده را بگیرید و سایر پازلها برنامه ریزی می کنند که"
+      }
+    },
+    {
+      "id": 8,
+      "start": 39.19,
+      "end": 43.62,
+      "text": "everything. Make sure you pay attention to the instructions to find out what the",
+      "translations": {
+        "fa": "همه چیز را جمع کنند. دقت کنید که قبل از شروع به دستورالعملها برای شناخت"
+      }
+    },
+    {
+      "id": 9,
+      "start": 43.66,
+      "end": 52.09,
+      "text": "rules are before you start!",
+      "translations": {
+        "fa": "قوانین دقت می کنید!"
+      }
+    }
+  ]
+}

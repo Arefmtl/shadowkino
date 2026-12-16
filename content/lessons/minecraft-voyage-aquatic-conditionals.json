@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-voyage-aquatic-conditionals",
+  "youtubeId": "j8TWTqBNV7g",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "A2",
+  "durationSec": 94,
+  "title": "Minecraft: Voyage Aquatic Conditionals",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "minecraft",
+    "voyage",
+    "aquatic"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.84,
+      "end": 2.98,
+      "text": "Wow! Another three puzzles solved!",
+      "translations": {
+        "fa": "او! سه پازل دیگر حل شد!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3.02,
+      "end": 5.86,
+      "text": "And we've caught...a salmon.",
+      "translations": {
+        "fa": "و ما یک ... ماهی قزل آلا گرفتیم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 5.9,
+      "end": 10.54,
+      "text": "Not quite as exciting as piles of gold, but we'll take what we can get.",
+      "translations": {
+        "fa": "به اندازه انبوه طلا هیجان انگیز نیست، اما آنچه را که می توانیم به دست آوریم، خواهیم گرفت."
+      }
+    },
+    {
+      "id": 4,
+      "start": 10.58,
+      "end": 14.39,
+      "text": "And I have a feeling that nautilus shell will come in handy later.",
+      "translations": {
+        "fa": "و من این احساس را دارم که پوسته ناتیلوس بعداً مفید خواهد بود."
+      }
+    },
+    {
+      "id": 5,
+      "start": 14.43,
+      "end": 17.41,
+      "text": "I wonder what lurks in these ruins.",
+      "translations": {
+        "fa": "نمی دانم چه چیزی در این خرابه ها نهفته است."
+      }
+    },
+    {
+      "id": 6,
+      "start": 17.45,
+      "end": 18.8,
+      "text": "Perhaps another hint!",
+      "translations": {
+        "fa": "شاید اشاره ای دیگر!"
+      }
+    },
+    {
+      "id": 7,
+      "start": 18.84,
+      "end": 21.47,
+      "text": "Let’s take a look inside.",
+      "translations": {
+        "fa": "بیایید نگاهی به داخل بیاندازیم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 21.51,
+      "end": 24.72,
+      "text": "My name is Netty and welcome to my ruins.",
+      "translations": {
+        "fa": "نام من نتی است و به خرابه های من خوش آمدید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 24.76,
+      "end": 28.46,
+      "text": "We make decisions all the time based on conditions.",
+      "translations": {
+        "fa": "ما همیشه بر اساس شرایط تصمیم می گیریم."
+      }
+    },
+    {
+      "id": 10,
+      "start": 28.5,
+      "end": 31.5,
+      "text": "If it looks like rain, then we’ll grab an umbrella.",
+      "translations": {
+        "fa": "اگر هوا به نظر بارانی بیاید، پس ما یک چتر برمی داریم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 31.54,
+      "end": 34.12,
+      "text": "If we’re hungry, then we'll eat a snack.",
+      "translations": {
+        "fa": "اگر گرسنه باشیم، یک میان وعده می خوریم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 34.16,
+      "end": 38.41,
+      "text": "If we see a creeper, then we run in the opposite direction.",
+      "translations": {
+        "fa": "اگر یک خزنده ببینیم، در جهت مخالف می دویم."
+      }
+    }
+  ]
+}

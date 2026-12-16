@@ -1,0 +1,126 @@
+{
+  "id": "artist-intro-video-presented-by-jr-hildebrand",
+  "youtubeId": "MUavAHn-QUg",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B2",
+  "durationSec": 84,
+  "title": "Artist Intro video - presented by JR Hildebrand",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "artist",
+    "intro",
+    "video"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.96,
+      "end": 9.78,
+      "text": "You wouldn't even qualify for the race if you don't have people that are proficient in",
+      "translations": {
+        "fa": "اگر تعداد افراد ماهر در علوم کامپیوتری نداشته باشید نمی توانید حتی در مسابقه شرکت کنید"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.82,
+      "end": 15.24,
+      "text": "computer science because of how much data the cars collect and the necessity to be able",
+      "translations": {
+        "fa": "به خاطر حجم عظیم داده هایی که ماشینها جمع می کنند و لزوم داشتن افرادی که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.28,
+      "end": 20.38,
+      "text": "to have people that can write programs to figure out how you continue to figure out",
+      "translations": {
+        "fa": "بتوانند برنامه بنویسند تا مشخص کنند شما چطور می توانید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.42,
+      "end": 24.48,
+      "text": "how to build performance. In these puzzles, you'll be an artist that uses a pencil to",
+      "translations": {
+        "fa": "عملکرد خود را بهبود بخشید. در این پازلها، شما هنرمندی خواهید بود که از یک مداد استفاده می کند"
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.52,
+      "end": 29.49,
+      "text": "draw different shapes. Wherever your artist goes, it will draw a line behind you. To move",
+      "translations": {
+        "fa": "تا اشکال مختلفی بکشد. هرجا هنرمند شما می رود، خطی پشت شما می کشد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.53,
+      "end": 34.56,
+      "text": "around the canvas, you'll use the move forward block. Here the move forward block says move",
+      "translations": {
+        "fa": "برای حرکت دادن بوم نقاشی خود، از بلوک move forward استفاده خواهید کرد که"
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.6,
+      "end": 41.4,
+      "text": "forward by 100 pixels. When we hit run, what happens? The artist moves forward a certain",
+      "translations": {
+        "fa": "در اینجا به شما می گوید 100 پیکسل پیش بروید. با زدن دکمه run چه اتفاقی می افتد؟ هنرمند میزان"
+      }
+    },
+    {
+      "id": 8,
+      "start": 41.44,
+      "end": 47.04,
+      "text": "amount and that amount is 100 pixels. Pixels are basically very tiny squares on your computer",
+      "translations": {
+        "fa": "معینی که 100 پیکسل است پیش می رود. پیکسلها مربعهای بسیار کوچکی روی صفحه نمایش شما هستند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 47.08,
+      "end": 55.3,
+      "text": "screen. The other block we have in this puzzle says turn right by 90 degrees. And when we",
+      "translations": {
+        "fa": "بلوک دیگری که در این پازل داریم می گوید 90 درجه به راست بچرخ. و زمانی که ما این"
+      }
+    },
+    {
+      "id": 10,
+      "start": 55.34,
+      "end": 59.95,
+      "text": "drag that out that makes our artist turn a certain amount. So you can play around with",
+      "translations": {
+        "fa": "این بلوک را بیرون می آوریم باعث می شود که هنرمند ما به میزان معینی بچرخد. بنابراین شما"
+      }
+    },
+    {
+      "id": 11,
+      "start": 59.99,
+      "end": 67.35,
+      "text": "how far you want the artist to turn. This is a 90 degree turn. And this is a 120 degree",
+      "translations": {
+        "fa": "می توانید با میزانی که می خواهید هنرمند بچرخد بازی کنید. این یک چرخش 90 درجه، و این یک"
+      }
+    },
+    {
+      "id": 12,
+      "start": 67.39,
+      "end": 72.68,
+      "text": "turn. And remember, you can change these values by clicking the arrows next to the numbers",
+      "translations": {
+        "fa": "چرخش 120 درجه است. و به یاد داشته باشید که می توانید با کلیک بر علامتهای نزدیک اعداد پیکسل"
+      }
+    }
+  ]
+}

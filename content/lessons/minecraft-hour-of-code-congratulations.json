@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-hour-of-code-congratulations",
+  "youtubeId": "asOQzfBC0Yk",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "A2",
+  "durationSec": 75,
+  "title": "Minecraft Hour of Code - Congratulations!",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "minecraft",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 1.38,
+      "text": "Congratulations!",
+      "translations": {
+        "fa": "تبریک!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 1.42,
+      "end": 3.68,
+      "text": "Congratulations!",
+      "translations": {
+        "fa": "تبریک!"
+      }
+    },
+    {
+      "id": 3,
+      "start": 3.72,
+      "end": 5.78,
+      "text": "Congratulations, you did it!",
+      "translations": {
+        "fa": "تبریک، توانستید انجام بدید!"
+      }
+    },
+    {
+      "id": 4,
+      "start": 5.82,
+      "end": 10.55,
+      "text": "Congratulations guys, you totally rocked that!",
+      "translations": {
+        "fa": "تبریک بچه ها، خیلی عالی انجام دادید!"
+      }
+    },
+    {
+      "id": 5,
+      "start": 10.59,
+      "end": 15.95,
+      "text": "And now that you've completed the Hour of Code, you can start coding in Minecraft.",
+      "translations": {
+        "fa": "و حالا که ساعت کدنویسی را تمام کردید می توانید کدنویسی در ماینکرافت را شروع کنید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 15.99,
+      "end": 20.04,
+      "text": "You've learned about loops, functions, and what a software Agent does.",
+      "translations": {
+        "fa": "شما درباره حلقه ها، توابع و کاری که عامل نرم افزار انجام می دهد آموختید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 20.08,
+      "end": 23.47,
+      "text": "Now, it's time for the free play level, where you are the developer.",
+      "translations": {
+        "fa": "حالا وقت سطح بازی آزاد است جایی که شما برنامه نویس هستید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 23.51,
+      "end": 28.14,
+      "text": "Use any remaining time to write your own functions to explore, mine, and build.",
+      "translations": {
+        "fa": "از وقت باقی مانده استفاده کنید تا توابع خود را برای کاوش، استخراج و ساختن بنویسید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 28.18,
+      "end": 33.1,
+      "text": "You can take the code that you write in this level into your Minecraft world on Minecraft: Education Edition.",
+      "translations": {
+        "fa": "شما می توانید کدی را که در این سطح می نویسید وارد جهان ماینکرافت در نسخه آموزشی ماینکرافت کنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 33.14,
+      "end": 36.59,
+      "text": "Just click \"Finish\" and follow the instructions for getting the link to use in your world",
+      "translations": {
+        "fa": "فقط روی \"پایان\" کلیک کنید و دستورالعمل های دریافت پیوند را برای استفاده در دنیای خود دنبال کنید"
+      }
+    },
+    {
+      "id": 11,
+      "start": 36.63,
+      "end": 38.51,
+      "text": "to continue coding with the Agent.",
+      "translations": {
+        "fa": "تا بتوانید با عامل به کدنویسی ادامه دهید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 38.55,
+      "end": 40.87,
+      "text": "Have fun, and good job!",
+      "translations": {
+        "fa": "خوش بگذره، کارتان را خوب انجام دهید!"
+      }
+    }
+  ]
+}

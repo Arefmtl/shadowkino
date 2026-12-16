@@ -1,0 +1,126 @@
+{
+  "id": "how-computers-work-hardware-and-software",
+  "youtubeId": "xnyFYiK2rSY",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 323,
+  "title": "How Computers Work: Hardware and Software",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "computers",
+    "work",
+    "hardware"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.36,
+      "end": 12.22,
+      "text": "Hi, my name is Erica Gomez and I'm an engineering manager at Amazon.com.",
+      "translations": {
+        "fa": "سلام، من اریکا گومز هستم، مدیر مهندسی سایت Amazon.com."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.88,
+      "end": 19.41,
+      "text": "One of the best things about working in tech, and at Amazon in particular, is that I get to bring my dog with me to work every day.",
+      "translations": {
+        "fa": "از خوبی‌های کار کردن در زمینه تکنولوژی به ویژه در Amazon این است که هر روز با سگم به محل کار می‌آیم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.45,
+      "end": 26.88,
+      "text": "My job is to help make sure software gets out the door and her job is to nap under my desk and snore very loudly.",
+      "translations": {
+        "fa": "کار من این است که به انتشار نرم افزار کمک کنم و کار او هم این است که زیر پای من بخوابد و با صدای خیلی بلند خرخر کند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 28.5,
+      "end": 34.78,
+      "text": "My name is Jerome Holman, and I'm a Program Manager on Team Xbox and I have a really fun job:",
+      "translations": {
+        "fa": "اسم من ژروم هولمن است. من مدیر برنامه Team Xbox هستم و کار خیلی جالبی دارم:"
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.92,
+      "end": 42.44,
+      "text": "Basically bringing the hardware and the software together to give you all the games that you love on your Xbox.",
+      "translations": {
+        "fa": "اساسا کار من این است که برای ارائه‌ی بازی‌های مورد علاقه شما در Xbox، سخت افزار و نرم افزار را کنار هم قرار دهم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 45.06,
+      "end": 50.54,
+      "text": "When you look inside a computing device you see a bunch of circuits, chips, wires,",
+      "translations": {
+        "fa": "اگر به داخل یک ابزار محسابه کننده نگاه کنید تعدادی مدار، چیپ، سیم،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 50.58,
+      "end": 54.1,
+      "text": "speakers, plugs, and all sorts of other stuff.",
+      "translations": {
+        "fa": "بلندگو، دوشاخه و چیزهای دیگر می‌بینید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 54.46,
+      "end": 56.34,
+      "text": "This is the hardware.",
+      "translations": {
+        "fa": "اسم این مجموعه، سخت افزار است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 56.56,
+      "end": 59.44,
+      "text": "But what you don't see is the software.",
+      "translations": {
+        "fa": "اما آن چیزی که با چشم دیده نمی‌شود، نرم‌افزار است."
+      }
+    },
+    {
+      "id": 10,
+      "start": 59.48,
+      "end": 64.28,
+      "text": "Software is all of the computer programs, or code, running on this machine.",
+      "translations": {
+        "fa": "نرم افزار به تمام برنامه‌های کامپیوتری یا کد گفته می‌شود که روی این ماشین اجرا می‌شود."
+      }
+    },
+    {
+      "id": 11,
+      "start": 64.32,
+      "end": 67.82,
+      "text": "The software can be anything from apps and games",
+      "translations": {
+        "fa": "نرم افزار می‌تواند هرگونه اپلیکیشن، بازی کامپیوتری،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 67.86,
+      "end": 73.02,
+      "text": "to webpages and the data science software that me and my teams use at Amazon to understand how customers behave.",
+      "translations": {
+        "fa": "یا صفحات وب و حتی نرم افزار مربوط به علوم داده باشد که من و گروه‌هایم در آمازون برای درک رفتار مشتریان از آن استفاده می‌کنیم."
+      }
+    }
+  ]
+}

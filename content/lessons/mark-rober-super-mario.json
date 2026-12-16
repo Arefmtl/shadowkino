@@ -1,0 +1,137 @@
+{
+  "id": "mark-rober-super-mario",
+  "youtubeId": "9vJRopau0g0",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 909,
+  "title": "The Super Mario Effect: tricking your brain into learning more | Mark Rober | TEDxPenn",
+  "channel": "TEDx Talks",
+  "tags": [
+    "gaming",
+    "psychology",
+    "tedx"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 19.64,
+      "end": 22.93,
+      "text": "About a year ago, I asked my YouTube followers to play",
+      "translations": {
+        "fa": "حدود یک سال پیش از دنبال‌کنندگان یوتیوبم خواستم که"
+      }
+    },
+    {
+      "id": 2,
+      "start": 22.97,
+      "end": 26.45,
+      "text": "a simple computer programming puzzle that I made with a buddy.",
+      "translations": {
+        "fa": "یک پازل ساده برنامه‌نویسی کامپیوتری را که با یکی از دوستانم ساخته بودم بازی کنند."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "a buddy",
+              "pos": "noun (informal)",
+              "meaning": "یک رفیق / دوست صمیمی",
+              "usage": "معادل خودمانی و صمیمی‌تر «friend» در انگلیسی محاوره‌ای."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "start": 26.49,
+      "end": 31.99,
+      "text": "The object of the puzzle was to get your car across the maze by arranging these code blocks",
+      "translations": {
+        "fa": "هدف این پازل این بود که با چیدن این بلوک‌های کد، ماشینتان را از هزارتو عبور دهید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 32.03,
+      "end": 37.47,
+      "text": "that represent typical computer programming operations, such as if-else statements and while loops.",
+      "translations": {
+        "fa": "که نمایانگر دستورات معمول برنامه‌نویسی مثل شرط‌های if-else و حلقه‌های while بودند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 37.96,
+      "end": 40.55,
+      "text": "Once you thought you had a good code, you would hit Run,",
+      "translations": {
+        "fa": "وقتی فکر می‌کردید کد خوبی نوشته‌اید، دکمه اجرا (Run) را می‌زدید،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 40.59,
+      "end": 44.63,
+      "text": "and your car would move based on the commands you had in the program.",
+      "translations": {
+        "fa": "و ماشینتان بر اساس دستوراتی که در برنامه گذاشته بودید حرکت می‌کرد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 44.67,
+      "end": 48.51,
+      "text": "I asked my YouTube followers to play it because I said I wanted to prove",
+      "translations": {
+        "fa": "از دنبال‌کنندگانم خواستم آن را بازی کنند چون گفتم می‌خواهم ثابت کنم"
+      }
+    },
+    {
+      "id": 8,
+      "start": 48.55,
+      "end": 51.41,
+      "text": "that anyone from any background could learn to code.",
+      "translations": {
+        "fa": "که هر کسی با هر پیشینه‌ای می‌تواند برنامه‌نویسی یاد بگیرد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 51.99,
+      "end": 56.1,
+      "text": "Fifty thousand of them took the challenge and attempted the puzzle.",
+      "translations": {
+        "fa": "پنجاه هزار نفر از آن‌ها این چالش را پذیرفتند و پازل را امتحان کردند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.44,
+      "end": 61.7,
+      "text": "But the truth was that I didn't actually care about proving that anyone could learn to code.",
+      "translations": {
+        "fa": "اما حقیقت این بود که واقعاً دنبال اثبات این نبودم که هر کسی می‌تواند کدنویسی یاد بگیرد."
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.74,
+      "end": 67.99,
+      "text": "What they didn't know is that we actually randomly served up two slightly different versions of the puzzle.",
+      "translations": {
+        "fa": "چیزی که آن‌ها نمی‌دانستند این بود که ما به‌صورت تصادفی دو نسخه کمی متفاوت از پازل را به آن‌ها نمایش دادیم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 68.03,
+      "end": 74.18,
+      "text": "In one version, if you hit Run and you weren't successful, you didn't lose any of your starting 200 points.",
+      "translations": {
+        "fa": "در یک نسخه، اگر دکمه اجرا را می‌زدید و موفق نمی‌شدید، هیچ‌کدام از ۲۰۰ امتیاز اولیه‌تان را از دست نمی‌دادید."
+      }
+    }
+  ]
+}

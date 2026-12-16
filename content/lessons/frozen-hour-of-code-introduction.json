@@ -1,0 +1,126 @@
+{
+  "id": "frozen-hour-of-code-introduction",
+  "youtubeId": "H1-paxNG4kw",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B1",
+  "durationSec": 181,
+  "title": "Frozen - Hour of Code Introduction",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "frozen",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 10.24,
+      "end": 12.38,
+      "text": "I was in the eight grade when I learned to program.",
+      "translations": {
+        "fa": "خب کلاس چندم هستید؟کلاس دوم.کلاس دهم.کلاس اول. من وقتی برنامه نویسی یاد کرفتم کلاس هشتم بودم.. من اولین کامپیوترم را وقتی کلاس ششم بودم گرفتم. چیزی که من را هیجان زده می کند"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.42,
+      "end": 15.33,
+      "text": "I got my first computer when I was in the sixth grade.",
+      "translations": {
+        "fa": "هشتم بودم.. من اولین کامپیوترم را وقتی کلاس ششم بودم گرفتم. چیزی که من را هیجان زده می کند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.76,
+      "end": 20.22,
+      "text": "What gets me excited is being able to fix peoples problems.",
+      "translations": {
+        "fa": "هشتم بودم.. من اولین کامپیوترم را وقتی کلاس ششم بودم گرفتم. چیزی که من را هیجان زده می کند توانایی حل مشکلات مردم است. شما می توانید خودتان را مطرح کنید. شما می توانید از یک ایده"
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.31,
+      "end": 23.66,
+      "text": "You can express yourself; you can build things from an idea.",
+      "translations": {
+        "fa": "توانایی حل مشکلات مردم است. شما می توانید خودتان را مطرح کنید. شما می توانید از یک ایده چیزهایی بسازید. علوم کامپیوتر پایه ی بسیاری از چیزهایی است که دانشجویان"
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.49,
+      "end": 27.04,
+      "text": "Computer science is the basis for a lot of the things",
+      "translations": {
+        "fa": "چیزهایی بسازید. علوم کامپیوتر پایه ی بسیاری از چیزهایی است که دانشجویان"
+      }
+    },
+    {
+      "id": 6,
+      "start": 27.08,
+      "end": 31.11,
+      "text": "that students and proffesionals will do for the next 20 or 30 years.",
+      "translations": {
+        "fa": "چیزهایی بسازید. علوم کامپیوتر پایه ی بسیاری از چیزهایی است که دانشجویان و حرفه ای ها برای 20 یا 30 سال آینده انجام خواهند داد. من برنامه نویسی را دوست دارم زیرا من"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.15,
+      "end": 34.18,
+      "text": "I like programming because I like helping people.",
+      "translations": {
+        "fa": "و حرفه ای ها برای 20 یا 30 سال آینده انجام خواهند داد. من برنامه نویسی را دوست دارم زیرا من کمک کردن به مردم را دوست دارم. من فرصت این را پیدا میکنم که چیزی بسازم که زندگی مردم را"
+      }
+    },
+    {
+      "id": 8,
+      "start": 34.22,
+      "end": 39.28,
+      "text": "I get the opportunity to build something that's gonna make people's life easier.",
+      "translations": {
+        "fa": "کمک کردن به مردم را دوست دارم. من فرصت این را پیدا میکنم که چیزی بسازم که زندگی مردم را ساده تر می کند. من فکر میکنم این شبیه ترین چیز به داشتن یک ابر قدرت است. مهم ترین قسمت"
+      }
+    },
+    {
+      "id": 9,
+      "start": 39.32,
+      "end": 41.57,
+      "text": "I think this is the closest thing we have to superpower.",
+      "translations": {
+        "fa": "ساده تر می کند. من فکر میکنم این شبیه ترین چیز به داشتن یک ابر قدرت است. مهم ترین قسمت"
+      }
+    },
+    {
+      "id": 10,
+      "start": 41.61,
+      "end": 43.83,
+      "text": "Getting started is the most important part.",
+      "translations": {
+        "fa": "ساده تر می کند. من فکر میکنم این شبیه ترین چیز به داشتن یک ابر قدرت است. مهم ترین قسمت شروع کردن است. من خودم مبتدی هستم، و می خواهم شما همراه من یاد بگیرید. سلام اسم من"
+      }
+    },
+    {
+      "id": 11,
+      "start": 43.87,
+      "end": 48.06,
+      "text": "I'm a beginner myself and I want you to learn with me.",
+      "translations": {
+        "fa": "شروع کردن است. من خودم مبتدی هستم، و می خواهم شما همراه من یاد بگیرید. سلام اسم من"
+      }
+    },
+    {
+      "id": 12,
+      "start": 48.1,
+      "end": 53.03,
+      "text": "Hi, my name is Lyndsey, I majored in theater in college, but I also majored in computer science.",
+      "translations": {
+        "fa": "شروع کردن است. من خودم مبتدی هستم، و می خواهم شما همراه من یاد بگیرید. سلام اسم من لیندزی است. رشته من در دانشگاه تئاتر بود، اما علوم کامپیوتر هم رشته ی من بود. و"
+      }
+    }
+  ]
+}

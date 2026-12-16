@@ -1,0 +1,116 @@
+{
+  "id": "the-harvester",
+  "youtubeId": "Ns8GMU6Y_C8",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 69,
+  "title": "The Harvester",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "harvester",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.18,
+      "end": 9.88,
+      "text": "This is the Harvester.",
+      "translations": {
+        "fa": "این یک ماشین برداشت است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.92,
+      "end": 16.24,
+      "text": "She runs a big farm and needs your help to pick the crops that are ready to be harvested.",
+      "translations": {
+        "fa": "آن یک مزرعه بزرگ را اداره می کند و برای برداشت محصولات به کمک شما نیاز دارد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.28,
+      "end": 21.8,
+      "text": "Use the \"move\" and \"turn\" blocks to get the harvester from crop to crop.",
+      "translations": {
+        "fa": "از بلوکهای \"move\" و\"turn\" استفاده کنید تا ماشین برداشت را از محصولی به محصول دیگر ببرید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.16,
+      "end": 28.48,
+      "text": "Then use the pick blocks to collect all of the corn, lettuce and pumpkins.",
+      "translations": {
+        "fa": "سپس از بلوکهای برداشت استفاده کنید تا همه ذرتها، کاهوها و کدو تنبلها را جمع کنید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 29.2,
+      "end": 33.26,
+      "text": "The bottom right corner will show you how many are available at that spot.",
+      "translations": {
+        "fa": "گوشه سمت راست پایین به شما نشان می دهد که چه تعداد در آن نقطه در دسترس هستند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 34.72,
+      "end": 41,
+      "text": "If you see more than one you'll need to pick the crops multiple times in the same square.",
+      "translations": {
+        "fa": "اگر بیش از یک مورد می بینید شما باید چندین بار در یک مربع محصولات را بچینید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.04,
+      "end": 43.06,
+      "text": "Keep an eye out for sprouts!",
+      "translations": {
+        "fa": "مراقب جوانه ها باشید!"
+      }
+    },
+    {
+      "id": 8,
+      "start": 43.1,
+      "end": 48.64,
+      "text": "You won't know what crop those are or how many there are until the program is run.",
+      "translations": {
+        "fa": "شما نمی دانید آنها چه محصولی هستند یا چه تعدادی هستند تا وقتی که برنامه اجرا شود."
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.68,
+      "end": 53.66,
+      "text": "So your code may need to check what kind of crop is there before picking it.",
+      "translations": {
+        "fa": "بنابراین ممکن است نیاز باشد کد شما بررسی کند که چه نوع محصولی وجود دارد قبل از اینکه آنها را بردارد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.2,
+      "end": 58.72,
+      "text": "The sun is shining and it's time to harvest!",
+      "translations": {
+        "fa": "خورشید دارد می تابد و زمان برداشت است!"
+      }
+    },
+    {
+      "id": 11,
+      "start": 58.76,
+      "end": 60.91,
+      "text": "\"Lettuce\" get started.",
+      "translations": {
+        "fa": "بیا شروع کنیم."
+      }
+    }
+  ]
+}

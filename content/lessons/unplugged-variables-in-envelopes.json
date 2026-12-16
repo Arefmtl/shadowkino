@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-variables-in-envelopes",
+  "youtubeId": "DI7DprN4FtE",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 103,
+  "title": "Unplugged - Variables in Envelopes",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "variables",
+    "envelopes"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 22.64,
+      "end": 25.62,
+      "text": "This lesson is called variables in envelopes.",
+      "translations": {
+        "fa": "اسم این درس متغیرها در پاکت است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 26,
+      "end": 29.74,
+      "text": "We're going to learn how we can build sentences when we're still missing pieces of information.",
+      "translations": {
+        "fa": "می خواهیم یاد بگیریم چطور می توانیم زمانی که هنوز بخشهایی از اطلاعات را نداریم جمله بسازیم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 30.46,
+      "end": 34.14,
+      "text": "Most of us are already familiar with the idea of filling in a blank.",
+      "translations": {
+        "fa": "بیشتر ما با پرکردن یک فرم خالی آشنا هستیم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 34.48,
+      "end": 36.96,
+      "text": "We do it when we're putting our name on our homework.",
+      "translations": {
+        "fa": "ما این کار را زمانی انجام می دهیم که می خواهیم نام خود را روی تکلیف درسی بنویسیم"
+      }
+    },
+    {
+      "id": 5,
+      "start": 37.42,
+      "end": 41.14,
+      "text": "Sometimes, there's more than one blank that needs to be filled out, and in that case,",
+      "translations": {
+        "fa": "گاهی بیشتر از یک فرم خالی برای پرکردن وجود دارد و دراین حالت"
+      }
+    },
+    {
+      "id": 6,
+      "start": 41.76,
+      "end": 46.48,
+      "text": "we give the blank a label so that we know which piece of information goes where.",
+      "translations": {
+        "fa": "به آن فرم خالی برچسبی می دهیم تا بدانیم هر بخشی از اطلاعات به کجا می رود."
+      }
+    },
+    {
+      "id": 7,
+      "start": 47.48,
+      "end": 50.86,
+      "text": "Variables are placeholders for pieces of information that can change.",
+      "translations": {
+        "fa": "متغیرها مکان نگهدار برای بخشهایی از اطلاعات است که می تواند تغییر کند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 51.44,
+      "end": 55.86,
+      "text": "By using a variable for the missing information, we can continue working on whatever we were doing,",
+      "translations": {
+        "fa": "با استفاده از یک متغیر برای یک اطلاعات ناموجود، می توانیم به کار خود ادامه دهیم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 56.3,
+      "end": 59.64,
+      "text": "and let someone else fill in information later.",
+      "translations": {
+        "fa": "و بگذاریم کسی دیگر بعدا آن اطلاعات را وارد کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 59.92,
+      "end": 62.04,
+      "text": "In software, we use variables a lot.",
+      "translations": {
+        "fa": "در نرم افزارها، ما از متغیرها زیاد استفاده می کنیم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 62.52,
+      "end": 66.82,
+      "text": "We use variables as placeholders for name, email address, and even username.",
+      "translations": {
+        "fa": "از متغیرها به عنوان مکان نگهدار برای نام، آدرس ایمیل و حتی پسورد استفاده می کنیم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 66.86,
+      "end": 72.36,
+      "text": "That way, we can let the program know where those details will appear after the user fills them in.",
+      "translations": {
+        "fa": "به این صورت، برنامه تشخیص می دهد که این جزئیات کجا ظاهر خواهند شد بعد از اینکه کاربر آنها را وارد می کند."
+      }
+    }
+  ]
+}

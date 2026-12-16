@@ -1,0 +1,126 @@
+{
+  "id": "if-else-with-the-bee-in-code-studio",
+  "youtubeId": "8BaTjib4UEM",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B2",
+  "durationSec": 78,
+  "title": "If/Else with the Bee in Code Studio",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "else",
+    "code",
+    "studio"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.14,
+      "end": 10.5,
+      "text": "We have a new block that's called the if/else block. It's a conditional statement just like",
+      "translations": {
+        "fa": "ما بلوک جدیدی داریم موسوم به بلوک اگر/درغیراین صورت (if/else block) که یک گزاره ای شرطی است مثل"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.54,
+      "end": 15.68,
+      "text": "the if block you've used in the puzzles before. But now there's a new part at the bottom that",
+      "translations": {
+        "fa": "بلوک شرطی که قبلا در پازلها استفاده کردید. اما اکنون بخش جدیدی در آن هست که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.72,
+      "end": 22.92,
+      "text": "says else. The if/else block lets the bee make a decision between two sets of actions.",
+      "translations": {
+        "fa": "می گوید در غیراین صورت. بلوک اگر/درغیراین صورت به زنبور اجازه می دهد بین دو مجموعه کار تصمیم بگیرد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.96,
+      "end": 27.58,
+      "text": "If the bee is at a flower, the bee will do the set of actions you put in the first part",
+      "translations": {
+        "fa": "اگر زنبور روی یک گل است، مجموعه کارهایی را که شما در بخش اول قرار داده اید انجام می دهد"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.62,
+      "end": 33.83,
+      "text": "where it says do. If the bee is not at a flower, the bee will do the set of actions you put",
+      "translations": {
+        "fa": "که می گوید انجام بده. اگر زنبور روی گل نیست، مجموعه کارهایی را انجام می دهد که شما در قسمت دیگر"
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.87,
+      "end": 41.87,
+      "text": "in the slot where it says else. If statements are how computers are able to make decisions.",
+      "translations": {
+        "fa": "قرار داده اید که می گوید درغیراین صورت. گزاره های شرطی تصمیم گیری کامپیوترها را توضیح می دهند"
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.91,
+      "end": 46.77,
+      "text": "Humans set up conditions for the computer that say if the computer is presented with",
+      "translations": {
+        "fa": "انسانها شرایطی برای کامپیوتر وضع می کنند که می گوید اگر کامپیوتر"
+      }
+    },
+    {
+      "id": 8,
+      "start": 46.81,
+      "end": 55.38,
+      "text": "a certain situation do this. Else, which just means otherwise, do that. The top of our if/else",
+      "translations": {
+        "fa": "با موقعیت خاصی مواجه شود این کار را بکند. والّا به معنای در غیراین صورت، آن کار را بکند. گزاره بالایی"
+      }
+    },
+    {
+      "id": 9,
+      "start": 55.42,
+      "end": 61.58,
+      "text": "block says if at flower. But the top of our block could say other things, like if nectar",
+      "translations": {
+        "fa": "بلوک اگر/درغیراین صورت ما می گوید اگر روی گل است، اما می تواند چیزهای دیگر بگوید، مثلا اگر شهد"
+      }
+    },
+    {
+      "id": 10,
+      "start": 61.62,
+      "end": 68.44,
+      "text": "equals 2 or if there's a path ahead, our block will behave in the same way. That if the statement",
+      "translations": {
+        "fa": "برابر 2 است یا مسیری جلو وجود دارد، بلوک ما به همین ترتیب رفتار خواهد کرد. اگر گزاره"
+      }
+    },
+    {
+      "id": 11,
+      "start": 68.48,
+      "end": 73.41,
+      "text": "at the top is true it will do the first set of actions. But if the statement at the top",
+      "translations": {
+        "fa": "بالایی درست است مجموعه اول کارها را انجام خواهد داد. اما اگر گزاره بالایی"
+      }
+    },
+    {
+      "id": 12,
+      "start": 73.45,
+      "end": 76.58,
+      "text": "is false, it will do the second set of actions.",
+      "translations": {
+        "fa": "اشتباه است، مجموعه دوم کارها را انجام خواهد داد."
+      }
+    }
+  ]
+}

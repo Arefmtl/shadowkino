@@ -1,0 +1,147 @@
+{
+  "id": "josh-kaufman-first-20-hours",
+  "youtubeId": "5MgBikgcWnY",
+  "targetLang": "en",
+  "category": "ted-talks",
+  "level": "B1",
+  "durationSec": 1167,
+  "title": "The First 20 Hours - How to Learn Anything: Josh Kaufman at TEDxCSU",
+  "channel": "TEDx Talks",
+  "tags": [
+    "learning",
+    "skills",
+    "tedx"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 9,
+      "end": 16.59,
+      "text": "Hi everyone. Two year ago, my life changed forever.",
+      "translations": {
+        "fa": "سلام به همه دو سال پیش، زندگی من برای همیشه تغییر کرد."
+      }
+    },
+    {
+      "id": 2,
+      "start": 16.63,
+      "end": 22.99,
+      "text": "My wife Kelsey and I welcomed our daughter Lela into the world.",
+      "translations": {
+        "fa": "همسرم کِلسی و من دخترمون لیلا رو به دنیا آوردیم."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "welcomed ... into the world",
+              "pos": "idiomatic phrase",
+              "meaning": "به دنیا آمدن فرزند را جشن گرفتن / پذیرای نوزاد در دنیا شدن",
+              "usage": "عبارتی گرم و احساسی برای خبر دادن تولد نوزاد."
+            }
+          ]
+        },
+        "en": {
+          "chunks": [
+            {
+              "phrase": "welcomed ... into the world",
+              "pos": "idiom",
+              "meaning": "had a baby born into the family",
+              "usage": "Warm storytelling phrase for announcing a birth."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "start": 23.03,
+      "end": 27.42,
+      "text": "Now, becoming a parent is an amazing experience.",
+      "translations": {
+        "fa": "راستش، پدر یا مادر شدن یه تجربهی واقعا شگفتانگیزه."
+      }
+    },
+    {
+      "id": 4,
+      "start": 27.46,
+      "end": 30.66,
+      "text": "Your whole world changes over night.",
+      "translations": {
+        "fa": "همه دنیات عوض میشه، طی یک شب."
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.7,
+      "end": 33.24,
+      "text": "And all of your priorities change immediately.",
+      "translations": {
+        "fa": "و همهی اولویتهات یکدفعه تغییر میکنه."
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.28,
+      "end": 39.25,
+      "text": "So fast that it makes it really difficult to process sometimes.",
+      "translations": {
+        "fa": "اینقدر سریع، که بعضی وقتا پذیرفتن این تغییرات رو سخت میکنه."
+      }
+    },
+    {
+      "id": 7,
+      "start": 39.29,
+      "end": 46.94,
+      "text": "Now, you also have to learn a tremendous amount about being a parent like, for example, how to dress your child.",
+      "translations": {
+        "fa": "بعد، تازه باید کلی چیز در مورد پدر یا مادر بودن یاد بگیری. مثلا، چطور بچهات رو لباس بپوشونی."
+      }
+    },
+    {
+      "id": 8,
+      "start": 47.95,
+      "end": 50.05,
+      "text": "This was new to me.",
+      "translations": {
+        "fa": "این برای من یه چیز جدید بود."
+      }
+    },
+    {
+      "id": 9,
+      "start": 50.09,
+      "end": 53.8,
+      "text": "This is an actual outfit, I thought this was a good idea.",
+      "translations": {
+        "fa": "من، من، واقعا این لباسا رو بهش پوشوندم، فکر میکردم اینجوری خوب میشه."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.84,
+      "end": 59.52,
+      "text": "And even Lela knows that it's not a good idea.",
+      "translations": {
+        "fa": "و، حتی لیلا میدونه که اصلا خوب نیست. (خنده حضار)"
+      }
+    },
+    {
+      "id": 11,
+      "start": 59.56,
+      "end": 64.37,
+      "text": "So there is so much to learn and so much craziness all at once.",
+      "translations": {
+        "fa": "پس کُلی چیز هست که باید یاد گرفت و مشکلات خیلی زیادی که با هم ممکن هست پیش بیاد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 64.41,
+      "end": 71.18,
+      "text": "And to add to the craziness, Kelsey and I both work from home, we're entrepreneurs, we run our own businesses.",
+      "translations": {
+        "fa": "و اگه بخوام به مشکلات اضافه کنم، کِلسی و من هر دومون از خونه کار میکنیم. ما کارآفرینیم، کسب و کار خودمون رو اداره میکنیم."
+      }
+    }
+  ]
+}

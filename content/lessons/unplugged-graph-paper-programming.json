@@ -1,0 +1,117 @@
+{
+  "id": "unplugged-graph-paper-programming",
+  "youtubeId": "Y_paSrH2ffw",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 90,
+  "title": "Unplugged - Graph Paper Programming",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "graph",
+    "paper"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.7,
+      "end": 10.06,
+      "text": "This lesson is called \"Graph Paper Programming\"",
+      "translations": {
+        "fa": "اسم این برنامه «برنامه نویسی کاغذ گراف» است"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.1,
+      "end": 14.31,
+      "text": "and it's all about algorithms. Today we're going to learn how to write programs that",
+      "translations": {
+        "fa": "و تماما درباره الگوریتمهاست. امروز می خواهیم یاد بگیریم چگونه برنامه هایی بنویسیم که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.35,
+      "end": 21.47,
+      "text": "show each other how to recreate simple black and white images, using only hand drawn arrows.",
+      "translations": {
+        "fa": "نشان می دهد چگونه با استفاده از فلشهای دست نویس تصاویرساده سفید و سیاه درست کنیم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 27.63,
+      "end": 34.37,
+      "text": "An algorithm is a list of instructions for completing a task. We'll follow this set of",
+      "translations": {
+        "fa": "الگوریتم فهرستی از دستورالعملها برای تکمیل یک وظیفه است. ما از این مجموعه از"
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.41,
+      "end": 41.36,
+      "text": "instructions to make the bowl. Algorithms are really helpful when you need someone else",
+      "translations": {
+        "fa": "دستورالعملها برای ساختن یک کاسه استفاده می کنیم. الگوریتمها واقعا زمانی که شما می خواهید کسی دیگر"
+      }
+    },
+    {
+      "id": 6,
+      "start": 41.4,
+      "end": 47.91,
+      "text": "to understand how to do something. If you're writing an algorithm for a computer, you have",
+      "translations": {
+        "fa": "بفهمد چطور کاری را انجام دهد مفید هستند. اگر دارید الگوریتمی برای یک کامپیوتر می نویسید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 47.95,
+      "end": 53.1,
+      "text": "to break it down to little tiny steps. So finish this row and go to the next, then the",
+      "translations": {
+        "fa": "باید آن را به گامهای کوچک بشکنید. بنابراین این ردیف را تمام کن و به ردیف بعدی برو،"
+      }
+    },
+    {
+      "id": 8,
+      "start": 53.14,
+      "end": 60.26,
+      "text": "next one, and you'll be done. I use algorithms in my work. If I write down all of the steps",
+      "translations": {
+        "fa": "و سپس ردیف بعدی، و تمام. من در کار خودم از الگوریتمها استفاده می کنم. اگر همه گامها را"
+      }
+    },
+    {
+      "id": 9,
+      "start": 63.1,
+      "end": 70.22,
+      "text": "I can recreate that same piece again, or I can teach someone else to do it. Put the glass",
+      "translations": {
+        "fa": "بنویسم، می توانم دوباره همان قطعه را ایجاد کنم یا می توانم به کس دیگری یاد بدهم آن را انجام دهد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 72.16,
+      "end": 79.28,
+      "text": "in the kiln, fuse it together, follow the rest of the instructions to make the bowl.",
+      "translations": {
+        "fa": "شیشه را در کوره بگذارید، آن را با هم ترکیب کنید، بقیه دستورالعمل ها را برای ساخت کاسه دنبال کنید."
+      }
+    },
+    {
+      "id": 11,
+      "start": 79.84,
+      "end": 84.27,
+      "text": "Algorithms give you a road map for getting something done.",
+      "translations": {
+        "fa": "الگوریتم ها به شما یک نقشه راه برای انجام کاری می دهند."
+      }
+    }
+  ]
+}

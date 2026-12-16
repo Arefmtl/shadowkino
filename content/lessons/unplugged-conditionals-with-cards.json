@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-conditionals-with-cards",
+  "youtubeId": "UymN4lTL50s",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 105,
+  "title": "Unplugged - Conditionals with Cards",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "conditionals",
+    "cards"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.03,
+      "end": 12.31,
+      "text": "This lesson is called conditionals with cards. Every day you make decisions based on what",
+      "translations": {
+        "fa": "اسم این درس شرطی های با کارت است. هر روز شما بر اساس آنچه می بینید و می شنوید"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.35,
+      "end": 19.39,
+      "text": "you see and hear. I want to walk to the park but first I have to decide if I should",
+      "translations": {
+        "fa": "تصمیم می گیرید. من می خواهم پیاده به پارک بروم اما اول باید تصمیم بگیرم که آیا باید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.43,
+      "end": 24.51,
+      "text": "bring an umbrella or not. So I look out the window. If it's cloudy, I'm going to take",
+      "translations": {
+        "fa": "با خود چتر ببرم یا خیر. بنابراین به بیرون نگاه می کنم. اگر ابری باشد چترم را با خود می برم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.55,
+      "end": 30.28,
+      "text": "my umbrella. Else, I'll take some sunglasses. I think I'd better take the umbrella. What",
+      "translations": {
+        "fa": "در غیراین صورت، عینک آفتابی با خود برمی دارم. فکر می کنم بهتر است با خود چتر بردارم ."
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.32,
+      "end": 36.94,
+      "text": "I see and hear determines what I take to the park. Conditionals are used in games too.",
+      "translations": {
+        "fa": "آنچه می بینم و می شنوم تعیین می کند چه چیزی با خود به پارک ببرم. شرطی ها در بازی هم استفاده می شوند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 36.98,
+      "end": 40.95,
+      "text": "Today we're going to practice using conditionals with a card game. In this game, the card that",
+      "translations": {
+        "fa": "امروز می خواهیم استفاده از شرطی ها را با بازی کارتی تمرین کنیم. در این بازی، کارتی که"
+      }
+    },
+    {
+      "id": 7,
+      "start": 40.99,
+      "end": 50.39,
+      "text": "I draw determines what my friends are going to do. If I draw a seven, everyone claps.",
+      "translations": {
+        "fa": "من بیرون می کشم تعیین می کند دوستان من چکار قرار است بکنند. اگرعدد 7 را بکشم، همه دست می زنند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 50.43,
+      "end": 63.24,
+      "text": "Else, everyone says \"awww.\" Let's try it! I bet you can make up games",
+      "translations": {
+        "fa": "و الاّ، همه می گویند \"awww\". بیایید امتحان کنیم! من شرط می بندم که شما می توانید با شرطی ها"
+      }
+    },
+    {
+      "id": 9,
+      "start": 63.28,
+      "end": 68.49,
+      "text": "that are even more fun with conditionals. Give it a try! Conditionals are what make",
+      "translations": {
+        "fa": "بازی های جالب تری بسازید. امتحان کنید! شرطی ها چیزهایی هستند که باعث می شود"
+      }
+    },
+    {
+      "id": 10,
+      "start": 68.53,
+      "end": 74.75,
+      "text": "computers seem smart. A computer program that includes conditionals can react to the user",
+      "translations": {
+        "fa": "کامپیوترها باهوش به نظر برسند. یک برنامه کامپیوتری که شامل شرطی ها است می تواند به کاربر واکنش نشان دهد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 74.79,
+      "end": 80.14,
+      "text": "and change its course of action. Think about your favorite video game. Do you earn more",
+      "translations": {
+        "fa": "و مسیر عمل وی را تغییر دهد. به بازی ویدوئی محبوب خود فکر کنید، آیا برای بازی که"
+      }
+    },
+    {
+      "id": 12,
+      "start": 80.18,
+      "end": 86.08,
+      "text": "points for some actions than you do for others? This occurs because the computer is using",
+      "translations": {
+        "fa": "برای دیگران انجام می دهید امتیاز بیشتری می گیرید؟ این به این دلیل اتفاق می افتد که کامپیوتر دارد از"
+      }
+    }
+  ]
+}

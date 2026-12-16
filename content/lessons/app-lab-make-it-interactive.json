@@ -1,0 +1,126 @@
+{
+  "id": "app-lab-make-it-interactive",
+  "youtubeId": "fypSGGZZfzM",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 137,
+  "title": "App Lab - Make It Interactive",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "make",
+    "interactive",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.96,
+      "end": 9.78,
+      "text": "Apps are really cool because it's kind of like starting your own business",
+      "translations": {
+        "fa": "اپ‌ها واقعاً جالب هستند، یک جورهایی شبیه راه‌اندازی کسب و کار شخصی."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.82,
+      "end": 15.04,
+      "text": "I mean, you get to design everything from the ground up, you get to manage everything,",
+      "translations": {
+        "fa": "منظورم این است که می‌توانید همه چیز را از پایه طراحی کنید، همه چیز را مدیریت کنید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.08,
+      "end": 19.32,
+      "text": "and you're the owner of this piece of work that you just created with code.",
+      "translations": {
+        "fa": "و صاحب محصولی هستید که با کد ایجاد کرده‌اید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.9,
+      "end": 27.68,
+      "text": "Now that you can change the look of your app let's make it interactive by responding to events!",
+      "translations": {
+        "fa": "حالا که می‌توانید ظاهر برنامه خودتان را تغییر بدهید، بیاید با پاسخ دادن به رویدادها، آن را تعاملی کنیم!"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.72,
+      "end": 35.32,
+      "text": "Events are user actions like clicking a button, scrolling through a menu, or hovering over a picture.",
+      "translations": {
+        "fa": "رویدادها اقدامات کاربر، مثل کلیک کردن روی یک دکمه، پیمایش در یک منو یا نگه داشتن ماوس روی یک تصویر هستند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.36,
+      "end": 38.36,
+      "text": "Interactive apps need ways to respond to events.",
+      "translations": {
+        "fa": "برنامه‌های تعاملی به راه‌هایی برای پاسخ دادن به رویدادها نیاز دارند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 38.4,
+      "end": 41.06,
+      "text": "Like playing a sound when I click this button.",
+      "translations": {
+        "fa": "مثلاً پخش صدا وقتی روی این دکمه کلیک می کنم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 41.1,
+      "end": 46.52,
+      "text": "To do this in App Lab you need to use a new block called onEvent.",
+      "translations": {
+        "fa": "برای انجام این کار در App Lab باید از یک بلوک جدید به اسم «onEvent» استفاده کنید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 46.76,
+      "end": 49.02,
+      "text": "This program sets the screen to blue.",
+      "translations": {
+        "fa": "این برنامه، صفحه نمایش را آبی می‌کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 49.06,
+      "end": 52.28,
+      "text": "I want the screen to turn green when I click this button.",
+      "translations": {
+        "fa": "من می‌خواهم با کلیک روی این دکمه، صفحه سبز شود."
+      }
+    },
+    {
+      "id": 11,
+      "start": 52.32,
+      "end": 56.32,
+      "text": "First I'll need to drag in an onEvent block.",
+      "translations": {
+        "fa": "اول باید یک بلوک onEvent را به داخل بکشم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 56.36,
+      "end": 62.58,
+      "text": "By hovering I know the button's ID is \"bigButton\" so I'll select that in the first drop-down.",
+      "translations": {
+        "fa": "با نگه داشتن ماوس می‌دانم که شناسه دکمه «bigButton» (دکمه بزرگ) است، بنابراین آن را در اولین منوی کشویی انتخاب می‌کنم."
+      }
+    }
+  ]
+}

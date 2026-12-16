@@ -1,0 +1,160 @@
+{
+  "id": "steve-jobs-stanford",
+  "youtubeId": "UF8uR6Z6KLc",
+  "targetLang": "en",
+  "category": "stories",
+  "level": "B2",
+  "durationSec": 905,
+  "title": "Steve Jobs' 2005 Stanford Commencement Address",
+  "channel": "Stanford",
+  "tags": [
+    "biography",
+    "stanford",
+    "inspiration"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 21.53,
+      "end": 22.96,
+      "text": "Thank you.",
+      "translations": {
+        "fa": "ممنونم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 27.03,
+      "end": 32.25,
+      "text": "I'm honored to be with you today for your commencement from one of the finest universities in the world.",
+      "translations": {
+        "fa": "باعث افتخار من است که امروز در جشن فارغ‌التحصیلی شما از یکی از برترین دانشگاه‌های جهان کنار شما هستم."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "I'm honored to",
+              "pos": "fixed expression",
+              "meaning": "باعث افتخار من است که...",
+              "usage": "عبارت رسمی و محترمانه در ابتدای سخنرانی‌ها."
+            },
+            {
+              "phrase": "commencement",
+              "pos": "noun",
+              "meaning": "جشن فارغ‌التحصیلی دانشگاه",
+              "usage": "در انگلیسی آمریکایی معادل رسمی Graduation ceremony است."
+            }
+          ],
+          "grammar": "«one of the + صفت عالی (finest) + اسم جمع (universities)».",
+          "nuance": "لحن رسمی، صمیمی و الهام‌بخش."
+        },
+        "en": {
+          "chunks": [
+            {
+              "phrase": "commencement",
+              "pos": "noun",
+              "meaning": "university graduation ceremony",
+              "usage": "Formal US term symbolizing the beginning of life after college."
+            }
+          ],
+          "grammar": "'one of the + superlative + plural noun' ('one of the finest universities').",
+          "nuance": "Warm ceremonial register."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "start": 35.69,
+      "end": 45.69,
+      "text": "Truth be told, I never graduated from college and this is the closest I've ever gotten to a college graduation.",
+      "translations": {
+        "fa": "راستش را بخواهید، من هرگز از دانشگاه فارغ‌التحصیل نشدم و این نزدیک‌ترین تجربه‌ای است که تا به حال به یک جشن فارغ‌التحصیلی داشته‌ام."
+      },
+      "explain": {
+        "fa": {
+          "chunks": [
+            {
+              "phrase": "Truth be told",
+              "pos": "idiom",
+              "meaning": "راستش را بخواهید / حقیقتش را بگویم",
+              "usage": "برای اعتراف صریح یا گفتن یک حقیقت غیرمنتظره در ابتدای جمله می‌آید."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "start": 47.95,
+      "end": 54.39,
+      "text": "Today, I want to tell you three stories from my life. That's it: no big deal, just three stories.",
+      "translations": {
+        "fa": "امروز می‌خواهم سه داستان از زندگی‌ام را برایتان تعریف کنم. همین؛ چیز عجیب‌وغریبی نیست، فقط سه داستان."
+      }
+    },
+    {
+      "id": 5,
+      "start": 55.48,
+      "end": 59.16,
+      "text": "The first story is about connecting the dots.",
+      "translations": {
+        "fa": "داستان اول درباره به هم وصل کردن نقطه‌هاست."
+      }
+    },
+    {
+      "id": 6,
+      "start": 60.71,
+      "end": 68.32,
+      "text": "I dropped out of Reed College after the first 6 months, but then stayed around as a drop-in for another 18 months or so before I really quit.",
+      "translations": {
+        "fa": "بعد از ۶ ماه اول از کالج رید انصراف دادم، اما پیش از آنکه واقعاً ترک کنم، حدود ۱۸ ماه دیگر به‌عنوان دانشجوی مستمع آزاد آنجا ماندم."
+      }
+    },
+    {
+      "id": 7,
+      "start": 69.09,
+      "end": 70.95,
+      "text": "So why did I drop out?",
+      "translations": {
+        "fa": "پس چرا ترک تحصیل کردم؟"
+      }
+    },
+    {
+      "id": 8,
+      "start": 72.18,
+      "end": 74.07,
+      "text": "It started before I was born.",
+      "translations": {
+        "fa": "همه‌چیز از قبل از تولد من شروع شد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 75.1,
+      "end": 81.39,
+      "text": "My biological mother was a young, unwed graduate student, and she decided to put me up for adoption.",
+      "translations": {
+        "fa": "مادر تنی من یک دانشجوی جوان و مجرد مقطع تحصیلات تکمیلی بود و تصمیم گرفت مرا به فرزندخواندگی بسپارد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 82.09,
+      "end": 85.95,
+      "text": "She felt very strongly that I should be adopted by college graduates,",
+      "translations": {
+        "fa": "او قویاً معتقد بود که باید توسط زوجی تحصیل‌کرده و فارغ‌التحصیل دانشگاه به فرزندی پذیرفته شوم،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 85.99,
+      "end": 90.79,
+      "text": "so everything was all set for me to be adopted at birth by a lawyer and his wife.",
+      "translations": {
+        "fa": "بنابراین همه‌چیز آماده بود که هنگام تولد توسط یک وکیل و همسرش به فرزندی پذیرفته شوم."
+      }
+    }
+  ]
+}

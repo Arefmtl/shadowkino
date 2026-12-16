@@ -1,0 +1,81 @@
+{
+  "id": "course-1-unplugged-activity-move-it-move-it",
+  "youtubeId": "VGi2bnRFqzM",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 49,
+  "title": "Course 1 - Unplugged activity - Move It, Move it",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "course",
+    "unplugged",
+    "activity"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.5,
+      "end": 11.66,
+      "text": "This lesson is called move it, move it. Together",
+      "translations": {
+        "fa": "اسم این درس آن را حرکت بده، حرکت بده."
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.7,
+      "end": 15.36,
+      "text": "we're going to write a program to get our friends from the starting spot with the compass",
+      "translations": {
+        "fa": "با هم برنامه ای خواهیم نوشت تا دوستانمان را از نقطه شروع با استفاده از قطب نما"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.4,
+      "end": 26.66,
+      "text": "rose to the smiley face goal. But the smiley is face down and only one person knows how",
+      "translations": {
+        "fa": "به هدف چهره خندان برسانیم. اما چهره خندان رو به پایین است و فقط یک نفر می داند چگونه"
+      }
+    },
+    {
+      "id": 4,
+      "start": 26.7,
+      "end": 32.94,
+      "text": "to get there. Let's get this program started. A program is an algorithm that has been coded",
+      "translations": {
+        "fa": "به آن برسیم. بیایید این برنامه را شروع کنیم. یک برنامه آلگوریتمی است که در چیزی"
+      }
+    },
+    {
+      "id": 5,
+      "start": 32.98,
+      "end": 38.1,
+      "text": "into something that can be run by a machine. Most of us think of a program as something",
+      "translations": {
+        "fa": "کدنویسی شده است که می تواند توسط یک ماشین اجرا شود. بیشتر ما فکر می کنیم"
+      }
+    },
+    {
+      "id": 6,
+      "start": 38.14,
+      "end": 42.58,
+      "text": "that we write for a computer. Programs are really good for that but they're also helpful",
+      "translations": {
+        "fa": "برنامه چیزی است که ما برای یک کامپیوترمی نویسیم. برنامه ها واقعا برای این منظور خوبند اما برای اهداف"
+      }
+    },
+    {
+      "id": 7,
+      "start": 42.62,
+      "end": 47.53,
+      "text": "in other places. You can make your own game or even program a robot to do things for you.",
+      "translations": {
+        "fa": "دیگر نیز خوبند. شما می توانید بازی خود را بسازید یا حتی به ربات خود برنامه بدهید تا کارهای شما را انجام دهد."
+      }
+    }
+  ]
+}

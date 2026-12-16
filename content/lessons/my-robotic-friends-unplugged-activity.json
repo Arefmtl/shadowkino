@@ -1,0 +1,99 @@
+{
+  "id": "my-robotic-friends-unplugged-activity",
+  "youtubeId": "xaW3PAzHxCU",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 70,
+  "title": "My Robotic Friends - unplugged activity",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "robotic",
+    "friends",
+    "unplugged"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.39,
+      "end": 10.16,
+      "text": "This is a fantastic lesson called my robotic friends.",
+      "translations": {
+        "fa": "این یک درس فوق العاده به نام دوست رباتیک من است"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.2,
+      "end": 11.28,
+      "text": "It's a lot of fun.",
+      "translations": {
+        "fa": "آموزش برنامه نویسی بدون استفاده از کامپیوتر بسیار سرگرم کننده است"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.32,
+      "end": 14.22,
+      "text": "We teach programming without using computers.",
+      "translations": {
+        "fa": "آموزش برنامه نویسی بدون استفاده از کامپیوتر بسیار سرگرم کننده است"
+      }
+    },
+    {
+      "id": 4,
+      "start": 14.8,
+      "end": 23.08,
+      "text": "So, we get groups together, where people program their robotic friends to stack cups in a certain configuration",
+      "translations": {
+        "fa": "بنابراین ما با هم گروه تشکیل می دهیم تا افراد دوستان رباتیک خود را برنامه نویسی کنند تا لیوانها را در یک ترکیب خاص"
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.12,
+      "end": 25.72,
+      "text": "just by drawing arrows on paper.",
+      "translations": {
+        "fa": "فقط با رسم علامت روی کاغذ با هم ترکیب کنند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.98,
+      "end": 33.6,
+      "text": "So right now, we are implementing the activity that they've been working on.",
+      "translations": {
+        "fa": "اکنون ما داریم فعالیتی را که آنها روی آن کار کرده اند را اجرا می کنیم"
+      }
+    },
+    {
+      "id": 7,
+      "start": 33.64,
+      "end": 42.25,
+      "text": "We had a programmer who wrote down this program with arrows, and we have a robot who is reading the arrows",
+      "translations": {
+        "fa": "ما یک برنامه نویس داشتیم که این برنامه را با استفاده از علامتها نوشته است ما رباتی داریم که علامتها را می خواند تا تلاش کند و بفهمد"
+      }
+    },
+    {
+      "id": 8,
+      "start": 42.29,
+      "end": 46.79,
+      "text": "trying to figure out what they need to stack using the cups.",
+      "translations": {
+        "fa": "ما رباتی داریم که علامتها را می خواند تا تلاش کند و بفهمد با استفاده از این لیوانها باید چه چیزی بسازد"
+      }
+    },
+    {
+      "id": 9,
+      "start": 47.16,
+      "end": 53.38,
+      "text": "So she'll translate the arrows into specific movements to try and make one of these stacks.",
+      "translations": {
+        "fa": "این علامتها به حرکات خاصی ترجمه می شود تا تلاش شود یکی از این ترکیبها ساخته شود"
+      }
+    }
+  ]
+}

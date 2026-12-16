@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-for-loop-fun",
+  "youtubeId": "mX857v5B4gE",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 183,
+  "title": "Unplugged: For Loop Fun",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "loop",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 19.68,
+      "end": 25.08,
+      "text": "This lesson is called For Loop Fun. In this lesson, we'll use a number line to play a dice game.",
+      "translations": {
+        "fa": "اسم این درس سرگرمی برای حلقه است. در این درس از یک خط عدد برای بازی تاس استفاده می کنیم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 26.66,
+      "end": 32.52,
+      "text": "Each player will roll three times to assign a starting value, a stopping value, and our interval.",
+      "translations": {
+        "fa": "هر بازیکنی سه بار تاس می اندازد تا یک مقدار اولیه یک مقدار نهایی، و یک فاصله را تعیین کند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 33.88,
+      "end": 37.68,
+      "text": "During each turn, we circle our starting value, and every value that is",
+      "translations": {
+        "fa": "در هر نوبت، ما دور مقدار اولیه خود دایره می کشیم و هر مقداری را که"
+      }
+    },
+    {
+      "id": 4,
+      "start": 37.72,
+      "end": 40.62,
+      "text": "the same number of steps forward as our interval value.",
+      "translations": {
+        "fa": "برابر تعداد گامهای روبه جلوست را به عنوان مقدار فاصله می گیریم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 41.5,
+      "end": 43.62,
+      "text": "We stop circling when we get to our stopping value.",
+      "translations": {
+        "fa": "زمانی که به مقدار نهایی خود می رسیم دیگر دایره نمی کشیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 45,
+      "end": 47.02,
+      "text": "The person with the highest score wins!",
+      "translations": {
+        "fa": "فردی که بالاترین امتیاز را دارد برنده است!"
+      }
+    },
+    {
+      "id": 7,
+      "start": 47.82,
+      "end": 50.26,
+      "text": "For loops can come in handy in a lot of places.",
+      "translations": {
+        "fa": "برای حلقه ها می توانند در بسیاری جاها مفید باشند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 51.44,
+      "end": 54.52,
+      "text": "If you were a meteorologist, you would use for loops all the time.",
+      "translations": {
+        "fa": "اگر یک هواشناس باشید همیشه از برای حلقه ها استفاده می کنید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 63.42,
+      "end": 70.8,
+      "text": "Hi, I'm Becky. I work at Able Driller Renewables as a wind meteorologist.",
+      "translations": {
+        "fa": "سلام، من بکی هستم. من در Able Driller Renewables به عنوان هواشناس باد کار می کنم."
+      }
+    },
+    {
+      "id": 10,
+      "start": 72.22,
+      "end": 78.74,
+      "text": "I forecast wind speeds for the Columbia River Gorge area, where the company owns wind farms.",
+      "translations": {
+        "fa": "من سرعت باد را برای منطقه دره رودخانه کلمبیا، جایی که شرکت مالک مزارع بادی است، پیش بینی می کنم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 79.96,
+      "end": 83.36,
+      "text": "We're trying to understand how much wind is going to be there,",
+      "translations": {
+        "fa": "ما سعی می کنیم بفهمیم چقدر باد آنجا خواهد آمد،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 83.9,
+      "end": 86.7,
+      "text": "so that we know how much power is going to be outputted.",
+      "translations": {
+        "fa": "تا بدانیم چه مقدار برق می توان تولید کرد."
+      }
+    }
+  ]
+}

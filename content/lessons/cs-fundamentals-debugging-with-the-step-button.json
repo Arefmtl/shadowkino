@@ -1,0 +1,126 @@
+{
+  "id": "cs-fundamentals-debugging-with-the-step-button",
+  "youtubeId": "RUZTRNakV9c",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 110,
+  "title": "CS Fundamentals: Debugging with the Step Button",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "fundamentals",
+    "debugging",
+    "step"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 20.15,
+      "end": 26.98,
+      "text": "All computer scientists, no matter how experienced they are, run into errors or something they need to fix.",
+      "translations": {
+        "fa": "همه دانشمندان علوم کامپیوتری، هر قدر هم که با تجربه باشند اشتباهات یا کارهایی می کنند که باید اصلاح کنند."
+      }
+    },
+    {
+      "id": 2,
+      "start": 27.02,
+      "end": 30.74,
+      "text": "This is where debugging comes in. Debugging is just a",
+      "translations": {
+        "fa": "اینجاست که رفع اشکال (debugging) مطرح می شود. رفع اشکال به معنای"
+      }
+    },
+    {
+      "id": 3,
+      "start": 30.78,
+      "end": 35.06,
+      "text": "word that means finding and fixing errors in a program and the first step towards fixing",
+      "translations": {
+        "fa": "یافتن و اصلاح خطاها در برنامه است. اولین گام برای اصلاح خطا"
+      }
+    },
+    {
+      "id": 4,
+      "start": 35.1,
+      "end": 40.82,
+      "text": "errors is to find them. Most puzzles have a step button below the play space that",
+      "translations": {
+        "fa": "یافتن آنهاست. بیشتر پازلها یک دکمه step زیر فضای بازی دارند"
+      }
+    },
+    {
+      "id": 5,
+      "start": 40.86,
+      "end": 45.8,
+      "text": "you can use to hunt for problems. If your program doesn't work, press the \"step\"",
+      "translations": {
+        "fa": "که می توانید از آن برای یافتن مشکلات استفاده کنید. اگر برنامه شما کار نمی کند"
+      }
+    },
+    {
+      "id": 6,
+      "start": 45.84,
+      "end": 51.34,
+      "text": "button, and see what happens. Does the character take action in the right way?",
+      "translations": {
+        "fa": "دکمه step را بزنید و ببینید چه اتفاقی می افتد. آیا شخصیت به گونه درستی عمل می کند؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 51.38,
+      "end": 55.49,
+      "text": "If everything looks good with the first block of code, press the step button",
+      "translations": {
+        "fa": "اگر همه چیز با بلوک اول کدها خوب به نظر می رسد، دوباره"
+      }
+    },
+    {
+      "id": 8,
+      "start": 55.53,
+      "end": 60.83,
+      "text": "again. How does everything look? Is it still running right? Keep going through",
+      "translations": {
+        "fa": "دکمه step را بزنید. چه اتفاقی می افتد؟ آیا هنوز درست کار می کند؟"
+      }
+    },
+    {
+      "id": 9,
+      "start": 60.87,
+      "end": 64.61,
+      "text": "your code, line by line, until you find the first place where things go wrong.",
+      "translations": {
+        "fa": "خط به خط بین کدهای خود حرکت کنید تا اولین جایی که اشتباه رخ می دهد را پیدا کنید"
+      }
+    },
+    {
+      "id": 10,
+      "start": 64.65,
+      "end": 67.85,
+      "text": "What happened? What was supposed to happen?",
+      "translations": {
+        "fa": "چه اتفاقی افتاد؟ قرار بود چه اتفاقی بیفتد؟"
+      }
+    },
+    {
+      "id": 11,
+      "start": 67.89,
+      "end": 73.4,
+      "text": "What does that tell you? In this puzzle I get to the last line of code and don't reach",
+      "translations": {
+        "fa": "این اتفاق چه چیزی به شما می گوید؟ در این پازل بدون رسیدن به هدف"
+      }
+    },
+    {
+      "id": 12,
+      "start": 73.44,
+      "end": 78.49,
+      "text": "the goal. What happened? I got to the end of my code without solving the puzzle.",
+      "translations": {
+        "fa": "به سطرآخر کدها می رسم. چه اتفاقی افتاد؟ به انتهای کدهای خود رسیدم بدون اینکه پازل را حل کنم."
+      }
+    }
+  ]
+}

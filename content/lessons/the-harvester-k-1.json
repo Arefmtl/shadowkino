@@ -1,0 +1,71 @@
+{
+  "id": "the-harvester-k-1",
+  "youtubeId": "k74wMtOEUWo",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 48,
+  "title": "The Harvester K-1",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "harvester",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.56,
+      "end": 9.44,
+      "text": "This is the Harvester.",
+      "translations": {
+        "fa": "این یک ماشین برداشت است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.48,
+      "end": 16.24,
+      "text": "She runs a big farm and needs your help to pick the crops that are ready to be harvested.",
+      "translations": {
+        "fa": "آن یک مزرعه بزرگ را اداره می کند و برای برداشت محصولات به کمک شما نیاز دارد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.28,
+      "end": 21.8,
+      "text": "Use the \"move\" and \"turn\" blocks to get the harvester from crop to crop.",
+      "translations": {
+        "fa": "از بلوکهای \"move\" و\"turn\" استفاده کنید تا ماشین برداشت را از محصولی به محصول دیگر ببرید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 22,
+      "end": 28.48,
+      "text": "Then use the pick blocks to collect all of the crops that are ready to be harvested.",
+      "translations": {
+        "fa": "سپس از بلوکهای برداشت استفاده کنید تا همه محصولات آماده برداشت را جمع کنید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 35.64,
+      "end": 38.1,
+      "text": "The sun is shining and it's time to harvest!",
+      "translations": {
+        "fa": "خورشید دارد می تابد و زمان برداشت است!"
+      }
+    },
+    {
+      "id": 6,
+      "start": 38.14,
+      "end": 40.47,
+      "text": "Lettuce get started.",
+      "translations": {
+        "fa": "بیایید شروع کنیم."
+      }
+    }
+  ]
+}
