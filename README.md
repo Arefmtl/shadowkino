@@ -57,6 +57,7 @@ Switch layouts mid-lesson without reloading video playback:
 - Mobile-first navigation: an app-style **fixed bottom tab bar** (safe-area aware) on phones, a responsive multi-column footer, single-column lesson grids that never overflow, `16px` mobile inputs to avoid iOS auto-zoom, tappable `Space` button, horizontally scrollable touch toolbars, compact mobile player height, and paginated library/progress views.
 - **First-visit guided tour** (`driver.js`, loaded lazily) that spotlights the player, practice modes, layouts, video picker, AI Explain, settings, and navigation in Persian or English. It runs once and can be replayed from Settings or the About page.
 - 100% local privacy with `IndexedDB` (`Dexie.js`) and one-click JSON Backup Export/Import.
+- Anonymous, cookie-free page-view stats via Vercel Web Analytics (no accounts, no personal data; your practice data never leaves the browser).
 
 ---
 
