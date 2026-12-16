@@ -18,7 +18,7 @@
 ## Key Features
 
 ### 1. Real Audio-Synced Catalog + On-Demand Loading
-- **68 curated bilingual lessons** across **7 categories** (`ted-talks`, `career`, `science`, `tech-coding`, `stories`, `daily-life`, `music`).
+- **68 curated bilingual lessons** across **7 categories** (`ted-talks`, `career`, `science`, `tech-coding`, `stories`, `daily-life`, `music`). The catalog is currently weighted toward `tech-coding` (46) and `stories` (12), and covers CEFR levels **A2–B2** — more categories and levels are welcome contributions.
 - Color-coded CEFR difficulty badges (`A1`–`C2`) with localized difficulty labels across cards, pickers, workspaces, and progress dashboards.
 - Lightweight summary index (`content/lessons-index.json`) paired with on-demand segment loading via `GET /api/lessons/[id]`.
 - Smart YouTube player cueing that starts right at the first spoken line (skipping silent intros/title cards) and enforces segment boundaries cleanly.
@@ -54,7 +54,7 @@ Switch layouts mid-lesson without reloading video playback:
 - Automatic input focus whenever playback pauses or reaches a line boundary.
 - Bilingual UI (**Persian RTL** at `/fa` and **English LTR** at `/en`) with strict `LTR` isolation on the English practice canvas.
 - Light / Dark / System theme, **9 accent palettes**, built-in + custom **Google Fonts** loader, and synthesized Web Audio keyboard & error sound packs.
-- Mobile & tablet friendly: `16px` mobile inputs to avoid iOS auto-zoom, tappable `Space` button, horizontally scrollable touch toolbars, compact mobile player height, and paginated library/progress views.
+- Mobile-first navigation: an app-style **fixed bottom tab bar** (safe-area aware) on phones, a responsive multi-column footer, single-column lesson grids that never overflow, `16px` mobile inputs to avoid iOS auto-zoom, tappable `Space` button, horizontally scrollable touch toolbars, compact mobile player height, and paginated library/progress views.
 - 100% local privacy with `IndexedDB` (`Dexie.js`) and one-click JSON Backup Export/Import.
 
 ---
@@ -97,7 +97,7 @@ Open:
 - Persian (RTL): [http://localhost:3000/fa](http://localhost:3000/fa)
 - English (LTR): [http://localhost:3000/en](http://localhost:3000/en)
 
-When self-hosting or deploying to production, set `NEXT_PUBLIC_SITE_URL` (e.g. `https://kinotype.example.com`) so OpenGraph cards, canonical URLs, `robots.txt`, and `sitemap.xml` resolve to your domain automatically.
+Copy `.env.example` to `.env.local` to configure optional variables. When self-hosting or deploying to production, set `NEXT_PUBLIC_SITE_URL` (e.g. `https://kinotype.example.com`) so OpenGraph cards, canonical URLs, `robots.txt`, and `sitemap.xml` resolve to your domain automatically.
 
 ### Verification Commands
 
@@ -124,7 +124,7 @@ kinotype/
 │   ├── fetch-lesson.mjs         # Single YouTube/Amara caption extractor
 │   └── build-catalog.mjs        # Bulk catalog builder & index generator
 └── src/
-    ├── app/[locale]/            # App Router pages (Practice, Library, Progress, About)
+    ├── app/[locale]/            # App Router pages (Practice, Library, Progress, About, Developer)
     ├── app/api/lessons/[id]/    # On-demand lesson API endpoint
     ├── components/
     │   ├── custom/              # ImportLessonModal (Local files + Custom YouTube + SRT/VTT)
@@ -163,6 +163,18 @@ node scripts/build-catalog.mjs
 ```
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on contributing lessons, UI locales, or new target languages.
+
+---
+
+## Content Notice
+
+Lesson JSON files contain verbatim timed captions from publicly available videos (credited to their channels) plus original Persian translations, bundled for educational, non-commercial practice. Videos are streamed from YouTube and are never re-hosted. If you are a rights holder and want a lesson removed, please open an issue and it will be taken down promptly.
+
+---
+
+## Author
+
+Designed and built by **Abolfazl Javadinia** — frontend engineer focused on Next.js, TypeScript, and AI-powered interfaces. See the in-app Developer page (`/en/developer`, `/fa/developer`), [GitHub](https://github.com/MrJs6781), or [LinkedIn](https://www.linkedin.com/in/abolfazl-javadineya).
 
 ---
 

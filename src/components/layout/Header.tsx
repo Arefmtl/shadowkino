@@ -114,30 +114,42 @@ export function Header() {
             </button>
           </div>
         </div>
+      </header>
 
-        {/* Mobile Nav Bar */}
-        <nav className="no-scrollbar flex items-center justify-around gap-1 overflow-x-auto border-t border-border px-2 py-1.5 md:hidden">
+      {/* Mobile bottom tab bar (app-like navigation) */}
+      <nav
+        aria-label={t("mobileNav")}
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
+      >
+        <ul className="mx-auto grid max-w-md grid-cols-4">
           {navLinks.map(({ href, label, icon: Icon }) => {
             const active =
               href === "/" ? pathname === "/" : pathname.startsWith(href);
             return (
-              <Link
-                key={href}
-                href={href}
-                className={cn(
-                  "inline-flex min-h-[36px] shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-medium",
-                  active
-                    ? "bg-accent-soft text-accent"
-                    : "text-secondary hover:text-primary"
-                )}
-              >
-                <Icon className="h-3.5 w-3.5 shrink-0" />
-                <span className="whitespace-nowrap">{label}</span>
-              </Link>
+              <li key={href}>
+                <Link
+                  href={href}
+                  aria-current={active ? "page" : undefined}
+                  className={cn(
+                    "flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[11px] font-medium transition-colors",
+                    active ? "text-accent" : "text-muted hover:text-primary"
+                  )}
+                >
+                  <span
+                    className={cn(
+                      "inline-flex h-7 w-12 items-center justify-center rounded-full transition-colors",
+                      active && "bg-accent-soft"
+                    )}
+                  >
+                    <Icon className="h-[18px] w-[18px]" />
+                  </span>
+                  <span className="max-w-full truncate">{label}</span>
+                </Link>
+              </li>
             );
           })}
-        </nav>
-      </header>
+        </ul>
+      </nav>
 
       <SettingsDrawer
         open={settingsOpen}

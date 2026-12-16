@@ -1245,7 +1245,7 @@ export function PracticeWorkspace({
               "relative",
               displayMode === "expand" && "bg-black",
               displayMode === "wide" && "space-y-4 p-4 sm:p-5",
-              displayMode === "split" && "grid gap-6 p-5 lg:grid-cols-12",
+              displayMode === "split" && "grid grid-cols-1 gap-6 p-5 lg:grid-cols-12",
               displayMode === "text-focus" && "p-5"
             )}
           >
@@ -1646,7 +1646,7 @@ export function PracticeWorkspace({
             </Link>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[...customSummaries, ...summaries].slice(0, 6).map((lesson) => {
               const isActive = lesson.id === activeLesson.id;
               return (
@@ -1654,7 +1654,7 @@ export function PracticeWorkspace({
                   key={lesson.id}
                   href={`/?lesson=${lesson.id}`}
                   className={cn(
-                    "group flex items-center gap-3 rounded-2xl border p-3 transition-all",
+                    "group flex min-w-0 items-center gap-3 rounded-2xl border p-3 transition-all",
                     isActive
                       ? "border-accent bg-accent-soft/50 shadow-sm"
                       : "border-border bg-surface hover:border-border-strong"

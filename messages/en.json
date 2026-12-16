@@ -11,11 +11,11 @@
     "about": "About",
     "settings": "Settings",
     "switchLanguage": "Switch language",
-    "toggleTheme": "Toggle theme"
+    "toggleTheme": "Toggle theme",
+    "developer": "Developer",
+    "mobileNav": "Main navigation"
   },
   "home": {
-    "phaseBadge": "Phase 1 — Foundation & Workspace Preview",
-    "phaseNotice": "Live YouTube playback and the interactive typing engine arrive in Phase 2. Right now you can browse lesson segments, inspect paired Persian/English notes, and bookmark favorites locally.",
     "segmentLabel": "Line {current} of {total}",
     "prevSegment": "Previous line",
     "nextSegment": "Next line",
@@ -23,8 +23,6 @@
     "translationLabel": "Persian Translation",
     "showTranslation": "Show Persian translation",
     "hideTranslation": "Hide translation",
-    "explainPreview": "Idioms & Grammar Breakdown (AI Explain Preview)",
-    "noExplainForSegment": "No explanation notes attached to this segment yet.",
     "grammarLabel": "Grammar pattern",
     "nuanceLabel": "Nuance & register",
     "starterLessons": "Starter Curated Lessons",
@@ -44,9 +42,7 @@
     "arrange": "Arrange",
     "arrangeDesc": "Rebuild sentences using keyboard-badged chunks",
     "write": "Write",
-    "writeDesc": "Blind audio dictation from pure listening",
-    "comingPhase2": "Activates in Phase 3",
-    "comingPhase3Notice": "Fill, Arrange, and Write modes activate in Phase 3. Watch and Type modes are live right now!"
+    "writeDesc": "Blind audio dictation from pure listening"
   },
   "library": {
     "title": "English Lesson Library",
@@ -104,7 +100,10 @@
     "shortcutHint": "Reveal next letter hint (Fill & Write modes)",
     "shortcutClear": "Clear active word for fast correction",
     "openSourceTitle": "Open Source for Learners & Builders",
-    "openSourceDesc": "KinoType is released under the MIT License. Use it freely, self-host it, contribute new audio-synced lessons, or extend it for any language pair."
+    "openSourceDesc": "KinoType is released under the MIT License. Use it freely, self-host it, contribute new audio-synced lessons, or extend it for any language pair.",
+    "developerTitle": "Built by an independent developer",
+    "developerDesc": "KinoType is designed, built, and maintained by Abolfazl Javadinia, a frontend engineer focused on Next.js, TypeScript, and AI-powered interfaces.",
+    "developerCta": "Meet the developer"
   },
   "settings": {
     "title": "Settings",
@@ -156,7 +155,10 @@
   },
   "footer": {
     "openSource": "Open-source under the MIT License — your data stays in your browser.",
-    "version": "v1.0 (Open Source)"
+    "version": "v1.0 (Open Source)",
+    "exploreTitle": "Explore",
+    "projectTitle": "Project",
+    "builtBy": "Designed & built by"
   },
   "categories": {
     "ted-talks": "TED Talks",
@@ -339,5 +341,194 @@
     "loading": "Loading...",
     "minutesSeconds": "{mins}:{secs}",
     "close": "Close"
+  },
+  "developer": {
+    "metaTitle": "About the Developer — Abolfazl Javadinia",
+    "badge": "Developer & Maker of KinoType",
+    "name": "Abolfazl Javadinia",
+    "role": "Frontend Engineer for AI Products",
+    "stackLine": "Next.js · TypeScript · React",
+    "location": "Neyshabur, Iran · Open to remote work",
+    "summary": "Frontend engineer with 5+ years shipping production Next.js apps, including high-traffic international platforms, and 2+ years building interfaces on top of ML/AI engines. I turn AI output into usable products: real-time dashboards, interactive reports, and design systems that scale. I also ship end to end with Node.js and NestJS, and review and test AI-assisted code before it reaches production.",
+    "contactTitle": "Get in touch",
+    "contactEmail": "Email",
+    "contactGithub": "GitHub",
+    "contactLinkedin": "LinkedIn",
+    "contactX": "X (Twitter)",
+    "contactMedium": "Medium",
+    "kinotypeTitle": "About this project",
+    "kinotypeDesc": "KinoType is a personal open-source project built end to end with the same stack I use professionally: Next.js App Router with Cache Components, strict TypeScript, Tailwind CSS v4, Zustand, Zod, and a Vitest suite. It runs fully in the browser (IndexedDB, Web Audio, Web Speech) with no backend, no sign-in, and optional bring-your-own-key AI explanations.",
+    "kinotypeRepo": "View source on GitHub",
+    "strengthsTitle": "Core strengths",
+    "strengths": [
+      {
+        "title": "AI & data interfaces",
+        "desc": "Real-time dashboards, ML output visualization, and state management around AI responses."
+      },
+      {
+        "title": "Design systems",
+        "desc": "ShadCN UI, Radix UI, Storybook, and reusable component architecture."
+      },
+      {
+        "title": "Web performance",
+        "desc": "Next.js SSR/hybrid rendering, accessibility, and SEO on high-traffic sites."
+      }
+    ],
+    "skillsTitle": "Technical skills",
+    "skills": [
+      {
+        "group": "Frontend",
+        "items": "React, Next.js (App Router, SSR, SSG, Server Components), TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS"
+      },
+      {
+        "group": "UI & Styling",
+        "items": "Tailwind CSS, ShadCN UI, Radix UI, Material UI, Framer Motion, Storybook, Chart.js"
+      },
+      {
+        "group": "State & Data",
+        "items": "React Query, Zustand, Context API, React Hook Form, Zod, REST, GraphQL, Firebase"
+      },
+      {
+        "group": "Backend",
+        "items": "Node.js, Express.js, NestJS, JWT Authentication, PostgreSQL, MongoDB"
+      },
+      {
+        "group": "Quality",
+        "items": "Jest, React Testing Library, Lighthouse, Chrome DevTools, React Profiler"
+      },
+      {
+        "group": "Workflow",
+        "items": "Git/GitHub, CI/CD, Docker (basic), Vite, Webpack, Vercel, Postman, Agile/Scrum, AI-assisted development (Claude Code)"
+      }
+    ],
+    "experienceTitle": "Experience",
+    "experience": [
+      {
+        "role": "Full Stack Developer",
+        "company": "Capital Chain",
+        "period": "Feb 2026 – Sep 2026",
+        "where": "Remote",
+        "bullets": [
+          "Built features end to end in Next.js: UI, API routes, server-side logic, and data flow.",
+          "Created a reusable TypeScript + Tailwind component library shared across the product.",
+          "Owned features from implementation through deployment, with focus on performance and maintainability."
+        ],
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "API Routes"
+        ]
+      },
+      {
+        "role": "Frontend Developer",
+        "company": "World Government Summit",
+        "period": "Sep 2024 – Sep 2025",
+        "where": "Remote",
+        "bullets": [
+          "Built and maintained the full frontend of worldgovernmentsummit.org, a high-traffic international platform, with Next.js, TypeScript, and Tailwind CSS.",
+          "Integrated with a .NET / Sitefinity CMS backend to deliver dynamic, CMS-driven pages and editorial workflows.",
+          "Built a ShadCN UI-based design system for consistent, scalable UI across the site.",
+          "Improved responsiveness, accessibility, performance, and SEO following modern best practices.",
+          "Worked with backend and design teams to deliver pixel-faithful implementation."
+        ],
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "ShadCN UI",
+          "Sitefinity CMS (.NET)"
+        ]
+      },
+      {
+        "role": "Senior Frontend Developer",
+        "company": "Digbri (AI Data Analytics Platform)",
+        "period": "Mar 2022 – Sep 2024",
+        "where": "Remote",
+        "bullets": [
+          "Designed and built the modular Next.js + TypeScript UI that connects directly to an AI analytics engine.",
+          "Built interactive dashboards and visual reports with Chart.js over ML-processed and real-time data.",
+          "Managed complex client state between user actions and AI responses with Zustand.",
+          "Implemented authentication, database access, and real-time data handling with Firebase.",
+          "Worked with data scientists to define how ML model outputs are presented to users, including loading and error states."
+        ],
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "ShadCN UI",
+          "Zustand",
+          "Firebase",
+          "Chart.js",
+          "Jest"
+        ]
+      },
+      {
+        "role": "Senior Frontend Developer",
+        "company": "Pouyamachine Technology Development Co.",
+        "period": "Feb 2022 – Sep 2024",
+        "where": "Remote · Tehran, Iran",
+        "bullets": [
+          "Designed a scalable component system with React, Next.js, TypeScript, and Tailwind CSS, documented in Storybook.",
+          "Migrated parts of the app to Next.js 13, improving client–server communication with a focus on SSR.",
+          "Led technical decisions for internal tooling: restructured the codebase, defined lint rules, and set up CI/CD to improve developer experience.",
+          "Translated business requirements from product owners into production features."
+        ],
+        "tags": [
+          "React",
+          "Next.js 13",
+          "TypeScript",
+          "Tailwind CSS",
+          "Storybook",
+          "CI/CD"
+        ]
+      },
+      {
+        "role": "Frontend Developer",
+        "company": "Azad Gostar Isfahan",
+        "period": "Jan 2021 – Feb 2022",
+        "where": "Remote · Isfahan, Iran",
+        "bullets": [
+          "Built responsive, reusable, mobile-friendly UI components with React, Next.js, TypeScript, and Tailwind CSS.",
+          "Migrated pages and components to a newer Next.js version and refactored legacy code, improving code quality, SEO, and performance."
+        ],
+        "tags": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ]
+      }
+    ],
+    "projectsTitle": "Selected projects",
+    "projects": [
+      {
+        "name": "KinoType",
+        "desc": "This app: an open-source, local-first English typing platform with synced bilingual subtitles, five practice modes, and optional BYOK AI explanations.",
+        "href": "https://github.com/MrJs6781/kinotype",
+        "meta": "Next.js 16 · TypeScript · Tailwind v4"
+      },
+      {
+        "name": "Cloudius Cloud Admin Panel",
+        "desc": "Lead developer of a cloud management dashboard.",
+        "meta": "React · Vite · TypeScript · Tailwind CSS"
+      },
+      {
+        "name": "Next.js ShadCN Dashboard",
+        "desc": "Open-source responsive dashboard template.",
+        "href": "https://github.com/MrJs6781/next-js-shadcn-dashboard",
+        "meta": "Open source"
+      },
+      {
+        "name": "Neshan Map Playground",
+        "desc": "Open-source (15★ on GitHub) interactive guide to the Neshan Maps SDK. Solved SSR issues with lazy loading and dynamic imports.",
+        "meta": "Next.js 14 · TypeScript · ShadCN UI · Framer Motion"
+      }
+    ],
+    "viewProject": "View project",
+    "educationTitle": "Education & languages",
+    "degree": "B.Sc. Computer Engineering",
+    "university": "Hakim Sabzevari University, Sabzevar, Iran",
+    "degreeStatus": "In progress",
+    "languagesLine": "Persian (Native) · English (Professional working proficiency; strong in technical reading and writing)"
   }
 }

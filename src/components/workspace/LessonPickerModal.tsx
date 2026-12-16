@@ -217,7 +217,7 @@ export function LessonPickerModal({
               {tLib("emptySearch")}
             </p>
           ) : (
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {filtered.map((lesson) => {
                 const isSelected = lesson.id === activeLessonId;
                 const isFav = favoriteIds.has(lesson.id);

@@ -133,7 +133,7 @@ export function ProgressDashboard({ lessons }: ProgressDashboardProps) {
       </div>
 
       {/* Summary Stats */}
-      <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <div className="rounded-2xl border border-border bg-surface p-5">
           <div className="flex items-center gap-2 text-xs font-medium text-muted">
             <Flame className="h-4 w-4 text-accent" />
@@ -188,7 +188,7 @@ export function ProgressDashboard({ lessons }: ProgressDashboardProps) {
             })}
           </span>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {orderedLessons.slice(0, visibleMasteryCount).map((lesson) => {
             const prog = progressByLesson.get(lesson.id);
             const completedCount = prog?.completedSegments.length ?? 0;

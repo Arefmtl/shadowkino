@@ -5,6 +5,15 @@ export const SITE_NAME = "KinoType";
 export const GITHUB_REPO_URL = "https://github.com/MrJs6781/kinotype";
 export const OG_IMAGE_PATH = "/og-image.png";
 
+export const DEVELOPER = {
+  name: "Abolfazl Javadinia",
+  github: "https://github.com/MrJs6781",
+  linkedin: "https://www.linkedin.com/in/abolfazl-javadineya",
+  x: "https://x.com/mrjs6781",
+  medium: "https://medium.com/@mr.js.programmer",
+  email: "mr.js.programmer@gmail.com",
+} as const;
+
 /**
  * Resolves the canonical public base URL for OpenGraph, sitemap, and robots
  * without failing when deployed on Vercel, custom domains, or local dev.
@@ -43,7 +52,7 @@ export function buildPageMetadata({
   description,
 }: {
   locale: AppLocale;
-  routePath: "" | "/library" | "/progress" | "/about";
+  routePath: "" | "/library" | "/progress" | "/about" | "/developer";
   title: string;
   description: string;
 }): Metadata {

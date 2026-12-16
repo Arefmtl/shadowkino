@@ -415,7 +415,7 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
                 </button>
               </div>
 
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {items.slice(0, GROUPED_PREVIEW_LIMIT).map((lesson) => (
                   <LessonCard
                     key={lesson.id}
@@ -452,7 +452,7 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
               })}
             </span>
           </div>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {filteredLessons.slice(0, effectiveVisibleCount).map((lesson) => (
               <LessonCard
                 key={lesson.id}

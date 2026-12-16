@@ -10,7 +10,7 @@ To keep audio and text 100% synchronized, never write approximate timestamps man
 node scripts/fetch-lesson.mjs \
   --id <YOUTUBE_VIDEO_ID> \
   --slug <kebab-case-slug> \
-  --category <ted-talks|career|science|stories|daily-life|music> \
+  --category <ted-talks|career|science|tech-coding|stories|daily-life|music> \
   --level <A1|A2|B1|B2|C1|C2> \
   --max 14 \
   --out content/lessons/<kebab-case-slug>.json
@@ -19,7 +19,7 @@ node scripts/fetch-lesson.mjs \
 Then:
 1. Review `content/lessons/<slug>.json` and ensure every segment has a natural Persian translation in `translations.fa`.
 2. Optionally add `explain.fa` / `explain.en` lexical chunks on key lines.
-3. Import and register the JSON in `src/lib/lessons.ts`.
+3. Add a summary entry for it to `content/lessons-index.json` (or regenerate the index with `node scripts/build-catalog.mjs`). `src/lib/lessons.ts` loads lessons by ID from `content/lessons/` — no code registration is needed.
 4. Run `pnpm test` — `src/lib/__tests__/lessons.test.ts` automatically validates every lesson against `LessonSchema`.
 
 ## 2. Adding a New UI Language

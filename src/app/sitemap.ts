@@ -5,6 +5,7 @@ const ROUTE_CONFIG = [
   { path: "", priority: 1, changeFrequency: "weekly" as const },
   { path: "/library", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
+  { path: "/developer", priority: 0.5, changeFrequency: "monthly" as const },
   { path: "/progress", priority: 0.6, changeFrequency: "monthly" as const },
 ];
 

@@ -2,6 +2,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Code2,
   Film,
   Keyboard,
   Languages,
@@ -123,7 +124,7 @@ export default async function AboutPage({
           </Link>
         </div>
 
-        <div className="grid gap-3 border-t border-border pt-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 border-t border-border pt-5 sm:grid-cols-2 lg:grid-cols-4">
           {stats.map(({ label, icon: Icon }) => (
             <div
               key={label}
@@ -143,7 +144,7 @@ export default async function AboutPage({
         <h2 className="text-lg font-bold text-primary sm:text-xl">
           {t("howItWorksTitle")}
         </h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           {steps.map(({ title, desc }) => (
             <div
               key={title}
@@ -161,7 +162,7 @@ export default async function AboutPage({
         <h2 className="text-lg font-bold text-primary sm:text-xl">
           {t("featuresTitle")}
         </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {features.map(({ title, desc, icon: Icon }) => (
             <div
               key={title}
@@ -178,7 +179,7 @@ export default async function AboutPage({
       </section>
 
       {/* Keyboard Shortcuts & Open Source Closing Grid */}
-      <div className="grid gap-6 lg:grid-cols-12">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         <section className="space-y-4 rounded-2xl border border-border bg-surface p-5 sm:p-6 lg:col-span-7">
           <h2 className="inline-flex items-center gap-2 text-base font-bold text-primary sm:text-lg">
             <Keyboard className="h-5 w-5 text-accent" />
@@ -212,6 +213,7 @@ export default async function AboutPage({
             </p>
           </div>
 
+          <div className="flex flex-col gap-2">
           <Link
             href="/"
             className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2 text-xs font-semibold text-accent-foreground transition-opacity hover:opacity-90"
@@ -223,8 +225,37 @@ export default async function AboutPage({
               <ArrowRight className="h-4 w-4" />
             )}
           </Link>
+          </div>
         </section>
       </div>
+
+      {/* Developer card */}
+      <section className="flex flex-col gap-4 rounded-2xl border border-border bg-surface p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <div className="flex items-start gap-3">
+          <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent">
+            <Code2 className="h-5 w-5" />
+          </span>
+          <div className="space-y-1">
+            <h2 className="text-base font-bold text-primary sm:text-lg">
+              {t("developerTitle")}
+            </h2>
+            <p className="text-xs leading-relaxed text-secondary sm:text-sm">
+              {t("developerDesc")}
+            </p>
+          </div>
+        </div>
+        <Link
+          href="/developer"
+          className="inline-flex min-h-[40px] shrink-0 items-center justify-center gap-2 rounded-xl border border-border-strong bg-page px-4 py-2 text-xs font-semibold text-primary transition-colors hover:border-accent hover:text-accent"
+        >
+          <span>{t("developerCta")}</span>
+          {isRtl ? (
+            <ArrowLeft className="h-4 w-4" />
+          ) : (
+            <ArrowRight className="h-4 w-4" />
+          )}
+        </Link>
+      </section>
     </div>
   );
 }

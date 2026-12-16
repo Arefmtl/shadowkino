@@ -11,11 +11,11 @@
     "about": "درباره پروژه",
     "settings": "تنظیمات",
     "switchLanguage": "تغییر زبان",
-    "toggleTheme": "تغییر پوسته"
+    "toggleTheme": "تغییر پوسته",
+    "developer": "توسعه‌دهنده",
+    "mobileNav": "ناوبری اصلی"
   },
   "home": {
-    "phaseBadge": "فاز ۱ — پیش‌نمایش محیط تمرین و زیرساخت",
-    "phaseNotice": "پخش زنده یوتیوب و موتور تعاملی تایپ در فاز ۲ فعال می‌شوند؛ هم‌اکنون می‌توانید بین جملات درس جابه‌جا شوید، ترجمه فارسی و نکات هوشمند را ببینید و علاقه‌مندی‌ها را ذخیره کنید.",
     "segmentLabel": "جمله {current} از {total}",
     "prevSegment": "جمله قبلی",
     "nextSegment": "جمله بعدی",
@@ -23,8 +23,6 @@
     "translationLabel": "ترجمه فارسی",
     "showTranslation": "نمایش ترجمه فارسی",
     "hideTranslation": "مخفی کردن ترجمه",
-    "explainPreview": "تحلیل اصطلاحات و گرامر (پیش‌نمایش AI Explain)",
-    "noExplainForSegment": "برای این جمله یادداشتی ثبت نشده است.",
     "grammarLabel": "نکته دستوری",
     "nuanceLabel": "لحن و کاربرد",
     "starterLessons": "سایر درس‌های آماده",
@@ -44,9 +42,7 @@
     "arrange": "چیدمان",
     "arrangeDesc": "ساخت جمله با تکه‌ها و کلیدهای میانبر",
     "write": "دیکته",
-    "writeDesc": "تایپ کامل جمله فقط از روی شنیدار",
-    "comingPhase2": "در فاز ۳ فعال می‌شود",
-    "comingPhase3Notice": "حالت‌های جای‌خالی، چیدمان و دیکته در فاز ۳ فعال می‌شوند؛ هم‌اکنون می‌توانید از حالت‌های تماشا و تایپ استفاده کنید."
+    "writeDesc": "تایپ کامل جمله فقط از روی شنیدار"
   },
   "library": {
     "title": "کتابخانه درس‌های انگلیسی",
@@ -104,7 +100,10 @@
     "shortcutHint": "نمایش راهنمای حرف بعدی (در حالت Fill و Write)",
     "shortcutClear": "پاک کردن کلمه فعال برای اصلاح سریع",
     "openSourceTitle": "متن‌باز برای جامعه یادگیرندگان و توسعه‌دهندگان",
-    "openSourceDesc": "کد منبع KinoType تحت مجوز MIT منتشر شده است. می‌توانید بدون محدودیت از آن استفاده کنید، بومی‌سازی کنید، درس جدید اضافه کنید یا روی سرور خودتان میزبانی نمایید."
+    "openSourceDesc": "کد منبع KinoType تحت مجوز MIT منتشر شده است. می‌توانید بدون محدودیت از آن استفاده کنید، بومی‌سازی کنید، درس جدید اضافه کنید یا روی سرور خودتان میزبانی نمایید.",
+    "developerTitle": "ساخته‌شده توسط یک توسعه‌دهنده مستقل",
+    "developerDesc": "کینوتایپ را ابوالفضل جوادی‌نیا طراحی، توسعه و نگهداری می‌کند؛ مهندس فرانت‌اند با تمرکز بر Next.js، TypeScript و رابط‌های کاربری محصولات هوش مصنوعی.",
+    "developerCta": "آشنایی با توسعه‌دهنده"
   },
   "settings": {
     "title": "تنظیمات",
@@ -156,7 +155,10 @@
   },
   "footer": {
     "openSource": "متن‌باز تحت مجوز MIT — داده‌ها کاملاً در مرورگر شما می‌مانند.",
-    "version": "نسخه ۱.۰ (متن‌باز)"
+    "version": "نسخه ۱.۰ (متن‌باز)",
+    "exploreTitle": "کاوش",
+    "projectTitle": "پروژه",
+    "builtBy": "طراحی و توسعه توسط"
   },
   "categories": {
     "ted-talks": "سخنرانی‌های TED",
@@ -339,5 +341,194 @@
     "loading": "در حال بارگذاری...",
     "minutesSeconds": "{mins}:{secs}",
     "close": "بستن"
+  },
+  "developer": {
+    "metaTitle": "درباره توسعه‌دهنده — ابوالفضل جوادی‌نیا",
+    "badge": "توسعه‌دهنده و سازنده کینوتایپ",
+    "name": "ابوالفضل جوادی‌نیا",
+    "role": "مهندس فرانت‌اند برای محصولات هوش مصنوعی",
+    "stackLine": "Next.js · TypeScript · React",
+    "location": "نیشابور، ایران · آماده همکاری دورکاری",
+    "summary": "مهندس فرانت‌اند با بیش از ۵ سال تجربه در توسعه اپلیکیشن‌های Next.js در محیط واقعی، از جمله پلتفرم‌های بین‌المللی پرترافیک، و بیش از ۲ سال ساخت رابط کاربری روی موتورهای یادگیری ماشین و هوش مصنوعی. خروجی هوش مصنوعی را به محصولی قابل‌استفاده تبدیل می‌کنم: داشبوردهای بلادرنگ، گزارش‌های تعاملی و سیستم‌های طراحی مقیاس‌پذیر. همچنین با Node.js و NestJS پروژه‌ها را end-to-end پیاده می‌کنم و کدِ تولیدشده با کمک هوش مصنوعی را پیش از رسیدن به محیط پروداکشن بازبینی و تست می‌کنم.",
+    "contactTitle": "ارتباط با من",
+    "contactEmail": "ایمیل",
+    "contactGithub": "گیت‌هاب",
+    "contactLinkedin": "لینکدین",
+    "contactX": "ایکس (توییتر)",
+    "contactMedium": "مدیوم",
+    "kinotypeTitle": "درباره این پروژه",
+    "kinotypeDesc": "کینوتایپ یک پروژه متن‌باز شخصی است که کامل و با همان استکی ساخته شده که در کار حرفه‌ای استفاده می‌کنم: Next.js App Router با Cache Components، TypeScript سخت‌گیرانه، Tailwind CSS نسخه ۴، Zustand، Zod و مجموعه تست Vitest. تمام برنامه در مرورگر اجرا می‌شود (IndexedDB، Web Audio، Web Speech) و نه بک‌اند دارد، نه ثبت‌نام، و توضیحات هوش مصنوعی را با کلید شخصی خود شما (BYOK) می‌دهد.",
+    "kinotypeRepo": "مشاهده سورس در گیت‌هاب",
+    "strengthsTitle": "نقاط قوت",
+    "strengths": [
+      {
+        "title": "رابط‌های داده و هوش مصنوعی",
+        "desc": "داشبوردهای بلادرنگ، نمایش بصری خروجی مدل‌های ML و مدیریت state پیرامون پاسخ‌های هوش مصنوعی."
+      },
+      {
+        "title": "سیستم‌های طراحی",
+        "desc": "ShadCN UI، Radix UI، Storybook و معماری کامپوننت‌های قابل‌استفاده‌مجدد."
+      },
+      {
+        "title": "عملکرد وب",
+        "desc": "رندرینگ SSR/هیبریدی در Next.js، دسترس‌پذیری و سئو در سایت‌های پرترافیک."
+      }
+    ],
+    "skillsTitle": "مهارت‌های فنی",
+    "skills": [
+      {
+        "group": "فرانت‌اند",
+        "items": "React, Next.js (App Router, SSR, SSG, Server Components), TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS"
+      },
+      {
+        "group": "رابط و استایل",
+        "items": "Tailwind CSS, ShadCN UI, Radix UI, Material UI, Framer Motion, Storybook, Chart.js"
+      },
+      {
+        "group": "State و داده",
+        "items": "React Query, Zustand, Context API, React Hook Form, Zod, REST, GraphQL, Firebase"
+      },
+      {
+        "group": "بک‌اند",
+        "items": "Node.js, Express.js, NestJS, JWT Authentication, PostgreSQL, MongoDB"
+      },
+      {
+        "group": "کیفیت",
+        "items": "Jest, React Testing Library, Lighthouse, Chrome DevTools, React Profiler"
+      },
+      {
+        "group": "ورک‌فلو",
+        "items": "Git/GitHub, CI/CD, Docker (basic), Vite, Webpack, Vercel, Postman, Agile/Scrum, AI-assisted development (Claude Code)"
+      }
+    ],
+    "experienceTitle": "سوابق کاری",
+    "experience": [
+      {
+        "role": "توسعه‌دهنده فول‌استک",
+        "company": "Capital Chain",
+        "period": "Feb 2026 – Sep 2026",
+        "where": "دورکار",
+        "bullets": [
+          "پیاده‌سازی end-to-end قابلیت‌ها در Next.js: رابط کاربری، API Route ها، منطق سمت سرور و جریان داده.",
+          "ساخت یک کتابخانه کامپوننت قابل‌استفاده‌مجدد با TypeScript و Tailwind که در کل محصول به‌اشتراک گذاشته می‌شد.",
+          "مالکیت کامل قابلیت‌ها از پیاده‌سازی تا استقرار، با تمرکز بر عملکرد و قابلیت نگهداری."
+        ],
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "API Routes"
+        ]
+      },
+      {
+        "role": "توسعه‌دهنده فرانت‌اند",
+        "company": "World Government Summit",
+        "period": "Sep 2024 – Sep 2025",
+        "where": "دورکار",
+        "bullets": [
+          "ساخت و نگهداری کامل فرانت‌اند worldgovernmentsummit.org، یک پلتفرم بین‌المللی پرترافیک، با Next.js، TypeScript و Tailwind CSS.",
+          "یکپارچه‌سازی با بک‌اند .NET / Sitefinity CMS برای صفحات پویای مبتنی بر CMS و گردش‌کار تحریریه.",
+          "ساخت یک سیستم طراحی مبتنی بر ShadCN UI برای رابط کاربری یکپارچه و مقیاس‌پذیر در کل سایت.",
+          "بهبود ریسپانسیو بودن، دسترس‌پذیری، عملکرد و سئو بر اساس بهترین شیوه‌های روز.",
+          "همکاری با تیم‌های بک‌اند و طراحی برای پیاده‌سازی دقیقاً مطابق طرح."
+        ],
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "ShadCN UI",
+          "Sitefinity CMS (.NET)"
+        ]
+      },
+      {
+        "role": "توسعه‌دهنده ارشد فرانت‌اند",
+        "company": "Digbri (پلتفرم تحلیل داده با هوش مصنوعی)",
+        "period": "Mar 2022 – Sep 2024",
+        "where": "دورکار",
+        "bullets": [
+          "طراحی و ساخت رابط کاربری ماژولار با Next.js و TypeScript که مستقیماً به موتور تحلیل هوش مصنوعی متصل می‌شد.",
+          "ساخت داشبوردها و گزارش‌های بصری تعاملی با Chart.js روی داده‌های پردازش‌شده توسط ML و داده‌های بلادرنگ.",
+          "مدیریت state پیچیده بین کنش‌های کاربر و پاسخ‌های هوش مصنوعی با Zustand.",
+          "پیاده‌سازی احراز هویت، دسترسی به دیتابیس و مدیریت داده بلادرنگ با Firebase.",
+          "همکاری با دیتا ساینتیست‌ها برای تعیین نحوه نمایش خروجی مدل‌های ML به کاربر، شامل حالت‌های loading و خطا."
+        ],
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "ShadCN UI",
+          "Zustand",
+          "Firebase",
+          "Chart.js",
+          "Jest"
+        ]
+      },
+      {
+        "role": "توسعه‌دهنده ارشد فرانت‌اند",
+        "company": "Pouyamachine Technology Development Co.",
+        "period": "Feb 2022 – Sep 2024",
+        "where": "دورکار · تهران، ایران",
+        "bullets": [
+          "طراحی یک سیستم کامپوننت مقیاس‌پذیر با React، Next.js، TypeScript و Tailwind CSS به‌همراه مستندسازی در Storybook.",
+          "مهاجرت بخش‌هایی از اپلیکیشن به Next.js 13 و بهبود ارتباط کلاینت–سرور با تمرکز بر SSR.",
+          "رهبری تصمیم‌های فنی ابزارهای داخلی: بازسازی ساختار کدبیس، تعریف قوانین lint و راه‌اندازی CI/CD برای بهبود تجربه توسعه‌دهندگان.",
+          "تبدیل نیازمندی‌های کسب‌وکار از صاحبان محصول به قابلیت‌های پروداکشن."
+        ],
+        "tags": [
+          "React",
+          "Next.js 13",
+          "TypeScript",
+          "Tailwind CSS",
+          "Storybook",
+          "CI/CD"
+        ]
+      },
+      {
+        "role": "توسعه‌دهنده فرانت‌اند",
+        "company": "Azad Gostar Isfahan",
+        "period": "Jan 2021 – Feb 2022",
+        "where": "دورکار · اصفهان، ایران",
+        "bullets": [
+          "ساخت کامپوننت‌های رابط کاربری ریسپانسیو، قابل‌استفاده‌مجدد و موبایل‌پسند با React، Next.js، TypeScript و Tailwind CSS.",
+          "مهاجرت صفحات و کامپوننت‌ها به نسخه جدیدتر Next.js و بازنویسی کدهای قدیمی با بهبود کیفیت کد، سئو و عملکرد."
+        ],
+        "tags": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ]
+      }
+    ],
+    "projectsTitle": "پروژه‌های منتخب",
+    "projects": [
+      {
+        "name": "KinoType",
+        "desc": "همین اپلیکیشن: یک پلتفرم متن‌باز و local-first برای تمرین تایپ انگلیسی با زیرنویس دوزبانه هم‌زمان، پنج حالت تمرین و توضیحات اختیاری هوش مصنوعی با کلید شخصی.",
+        "href": "https://github.com/MrJs6781/kinotype",
+        "meta": "Next.js 16 · TypeScript · Tailwind v4"
+      },
+      {
+        "name": "Cloudius Cloud Admin Panel",
+        "desc": "توسعه‌دهنده اصلی یک داشبورد مدیریت ابری.",
+        "meta": "React · Vite · TypeScript · Tailwind CSS"
+      },
+      {
+        "name": "Next.js ShadCN Dashboard",
+        "desc": "قالب داشبورد ریسپانسیو و متن‌باز.",
+        "href": "https://github.com/MrJs6781/next-js-shadcn-dashboard",
+        "meta": "متن‌باز"
+      },
+      {
+        "name": "Neshan Map Playground",
+        "desc": "راهنمای تعاملی و متن‌باز (۱۵ ستاره در گیت‌هاب) برای SDK نقشه نشان. حل مشکلات SSR با lazy loading و dynamic import.",
+        "meta": "Next.js 14 · TypeScript · ShadCN UI · Framer Motion"
+      }
+    ],
+    "viewProject": "مشاهده پروژه",
+    "educationTitle": "تحصیلات و زبان‌ها",
+    "degree": "کارشناسی مهندسی کامپیوتر",
+    "university": "دانشگاه حکیم سبزواری، سبزوار، ایران",
+    "degreeStatus": "در حال تحصیل",
+    "languagesLine": "فارسی (زبان مادری) · انگلیسی (تسلط کاری حرفه‌ای؛ قوی در خواندن و نوشتن فنی)"
   }
 }
