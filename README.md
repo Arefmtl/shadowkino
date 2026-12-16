@@ -165,6 +165,8 @@ Expand the catalog (supports optional `AMARA_API_KEY` environment variable to av
 node scripts/build-catalog.mjs
 ```
 
+Ideas, criticism, or feature requests? Email **kinotype.app@proton.me** or [open an issue](https://github.com/MrJs6781/kinotype/issues/new/choose).
+
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on contributing lessons, UI locales, or new target languages.
 
 ---

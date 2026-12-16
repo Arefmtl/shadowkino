@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for KinoType
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to be able to do?
+      description: Describe the problem or goal, not just the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How could KinoType support this?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Practice modes
+        - Lessons / content
+        - My Videos & subtitles
+        - AI Explain
+        - Mobile / UI
+        - Other

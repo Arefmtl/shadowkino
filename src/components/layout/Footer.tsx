@@ -2,7 +2,11 @@ import { ExternalLink } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { KinoTypeLogo } from "@/components/brand/KinoTypeLogo";
 import { Link } from "@/i18n/navigation";
-import { DEVELOPER, GITHUB_REPO_URL } from "@/lib/site";
+import {
+  DEVELOPER,
+  FEEDBACK_EMAIL,
+  GITHUB_REPO_URL,
+} from "@/lib/site";
 
 const linkClass = "transition-colors hover:text-primary";
 
@@ -58,6 +62,11 @@ export function Footer() {
                 <Link href="/developer" className={linkClass}>
                   {tNav("developer")}
                 </Link>
+              </li>
+              <li>
+                <a href={`mailto:${FEEDBACK_EMAIL}`} className={linkClass}>
+                  {tFooter("feedback")}
+                </a>
               </li>
               <li>
                 <a

@@ -4,6 +4,8 @@ import type { AppLocale } from "@/i18n/routing";
 export const SITE_NAME = "KinoType";
 export const GITHUB_REPO_URL = "https://github.com/MrJs6781/kinotype";
 export const OG_IMAGE_PATH = "/og-image.png";
+export const FEEDBACK_EMAIL = "kinotype.app@proton.me";
+export const GITHUB_ISSUES_URL = `${GITHUB_REPO_URL}/issues/new/choose`;
 
 export const DEVELOPER = {
   name: "Abolfazl Javadinia",

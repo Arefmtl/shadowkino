@@ -4,9 +4,12 @@ import {
   BookOpen,
   Code2,
   Film,
+  ExternalLink,
   Keyboard,
   Languages,
+  Lightbulb,
   Layers,
+  Mail,
   PlayCircle,
   ShieldCheck,
   Sparkles,
@@ -20,7 +23,11 @@ import { RestartTourButton } from "@/components/onboarding/RestartTourButton";
 import { Link } from "@/i18n/navigation";
 import { type AppLocale, routing } from "@/i18n/routing";
 import { getLessonSummaries } from "@/lib/lessons";
-import { buildPageMetadata } from "@/lib/site";
+import {
+  buildPageMetadata,
+  FEEDBACK_EMAIL,
+  GITHUB_ISSUES_URL,
+} from "@/lib/site";
 
 export async function generateMetadata({
   params,
@@ -231,6 +238,41 @@ export default async function AboutPage({
           </div>
         </section>
       </div>
+
+      {/* Feedback & feature requests */}
+      <section className="space-y-4 rounded-2xl border border-border bg-surface p-5 sm:p-6">
+        <div className="flex items-start gap-3">
+          <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent">
+            <Lightbulb className="h-5 w-5" />
+          </span>
+          <div className="space-y-1">
+            <h2 className="text-base font-bold text-primary sm:text-lg">
+              {t("feedbackTitle")}
+            </h2>
+            <p className="text-xs leading-relaxed text-secondary sm:text-sm">
+              {t("feedbackDesc")}
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <a
+            href={`mailto:${FEEDBACK_EMAIL}`}
+            className="inline-flex min-h-[40px] items-center gap-2 rounded-xl bg-accent px-4 py-2 text-xs font-semibold text-accent-foreground transition-opacity hover:opacity-90"
+          >
+            <Mail className="h-4 w-4" />
+            <span className="ltr-isolate font-en">{FEEDBACK_EMAIL}</span>
+          </a>
+          <a
+            href={GITHUB_ISSUES_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[40px] items-center gap-2 rounded-xl border border-border-strong bg-page px-4 py-2 text-xs font-semibold text-primary transition-colors hover:border-accent hover:text-accent"
+          >
+            <span>{t("feedbackGithub")}</span>
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+        </div>
+      </section>
 
       {/* Developer card */}
       <section className="flex flex-col gap-4 rounded-2xl border border-border bg-surface p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">

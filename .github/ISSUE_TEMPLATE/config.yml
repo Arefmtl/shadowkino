@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Feedback by email
+    url: mailto:kinotype.app@proton.me
+    about: Prefer email? Send ideas, criticism, or feature requests to kinotype.app@proton.me.
