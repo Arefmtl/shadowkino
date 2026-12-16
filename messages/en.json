@@ -195,7 +195,7 @@
     "noCachedTitle": "No pre-cached breakdown for this line yet",
     "noCachedDesc": "To analyze any line on demand, connect a free API key (Google Gemini, Groq, OpenRouter) or local Ollama in Settings.",
     "providerTitle": "AI Explain Provider (BYOK / Local)",
-    "providerDesc": "Optional: enter your own free API key. Requests go directly from your browser and never touch our servers.",
+    "providerDesc": "Optional. Without a key you only get the notes bundled with a few lines of each lesson. With your own free key, any line — including your own videos — can be analyzed on demand.",
     "apiKeyPlaceholder": "API Key (e.g. AIza... or sk-...)",
     "modelPlaceholder": "Optional custom model",
     "providers": {
@@ -204,7 +204,9 @@
       "openrouter": "OpenRouter",
       "groq": "Groq",
       "ollama": "Ollama (Local)"
-    }
+    },
+    "providerPrivacy": "Privacy: requests go straight from your browser to the provider you pick; KinoType has no server in between. The sentence text and lesson title are sent to that provider and fall under its privacy policy. Your key is stored unencrypted in this browser and is left out of backup files, so avoid saving it on a shared computer.",
+    "providerOllamaHint": "Ollama runs on your own device, so nothing leaves it and no key is needed. If requests fail, allow this site in Ollama's OLLAMA_ORIGINS setting."
   },
   "sounds": {
     "key": {

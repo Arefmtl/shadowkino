@@ -23,6 +23,7 @@ describe("local backup round-trip", () => {
     const db = makeTestDb("roundtrip");
     const prefs: PreferencesData = {
       ...DEFAULT_PREFERENCES,
+      aiApiKey: "secret-test-key",
       theme: "dark",
       accent: "teal",
       practiceFont: "JetBrains Mono",
@@ -62,7 +63,9 @@ describe("local backup round-trip", () => {
     expect(await db.aiCache.count()).toBe(0);
 
     const restored = await importBackup(db, json);
-    expect(restored.preferences).toEqual(prefs);
+    // The API key must never be written to backup files.
+    expect(json).not.toContain("secret-test-key");
+    expect(restored.preferences).toEqual({ ...prefs, aiApiKey: "" });
     expect(restored.counts).toEqual({
       favorites: 1,
       progress: 1,

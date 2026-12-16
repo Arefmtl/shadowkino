@@ -179,7 +179,11 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
     try {
       const raw = await file.text();
       const result = await importBackup(db, raw);
-      hydratePreferences(result.preferences);
+      // Backups never contain the API key; keep the one already set here.
+      hydratePreferences({
+        ...result.preferences,
+        aiApiKey: result.preferences.aiApiKey || aiApiKey,
+      });
       setBackupMessage({
         type: "success",
         text: tBackup("importSuccess", {
@@ -534,6 +538,9 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
               <p className="text-xs leading-relaxed text-muted">
                 {tAi("providerDesc")}
               </p>
+              <p className="text-xs leading-relaxed text-muted">
+                {tAi("providerPrivacy")}
+              </p>
             </div>
 
             <select
@@ -547,6 +554,12 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
                 </option>
               ))}
             </select>
+
+            {aiProvider === "ollama" && (
+              <p className="text-xs leading-relaxed text-muted">
+                {tAi("providerOllamaHint")}
+              </p>
+            )}
 
             {aiProvider !== "none" && (
               <div className="space-y-2 ltr-isolate" dir="ltr">

@@ -110,7 +110,8 @@ export async function exportBackup(
   const payload: BackupPayload = {
     schemaVersion: 1,
     exportedAt: new Date().toISOString(),
-    preferences,
+    // Never write the API key into a file users may share.
+    preferences: { ...preferences, aiApiKey: "" },
     favorites,
     progress,
     sessions,

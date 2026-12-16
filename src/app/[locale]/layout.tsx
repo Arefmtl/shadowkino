@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Vazirmatn } from "next/font/google";
 import { notFound } from "next/navigation";
+import Script from "next/script";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import {
   getMessages,
@@ -184,7 +185,9 @@ export default async function LocaleLayout({
       className={`${vazirmatn.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <head>
-        <script
+        <Script
+          id="theme-init"
+          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: PRE_HYDRATION_THEME_SCRIPT }}
         />
         <script
