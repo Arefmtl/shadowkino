@@ -51,7 +51,7 @@ export function Header() {
               <KinoTypeLogo />
             </Link>
 
-            <nav className="hidden items-center gap-1 md:flex">
+            <nav data-tour="nav-desktop" className="hidden items-center gap-1 md:flex">
               {navLinks.map(({ href, label, icon: Icon }) => {
                 const active =
                   href === "/"
@@ -106,6 +106,7 @@ export function Header() {
             {/* Settings Drawer Trigger */}
             <button
               type="button"
+              data-tour="settings"
               onClick={() => setSettingsOpen(true)}
               className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl bg-accent px-2.5 py-1.5 text-xs font-semibold text-accent-foreground transition-opacity hover:opacity-90 sm:px-3"
             >
@@ -119,6 +120,7 @@ export function Header() {
       {/* Mobile bottom tab bar (app-like navigation) */}
       <nav
         aria-label={t("mobileNav")}
+        data-tour="nav-mobile"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
       >
         <ul className="mx-auto grid max-w-md grid-cols-4">

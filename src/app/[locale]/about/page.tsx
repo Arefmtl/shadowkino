@@ -16,6 +16,7 @@ import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { RestartTourButton } from "@/components/onboarding/RestartTourButton";
 import { Link } from "@/i18n/navigation";
 import { type AppLocale, routing } from "@/i18n/routing";
 import { getLessonSummaries } from "@/lib/lessons";
@@ -52,6 +53,7 @@ export default async function AboutPage({
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "about" });
+  const tTour = await getTranslations({ locale, namespace: "tour" });
   const isRtl = locale === "fa";
   const lessonCount = getLessonSummaries().length;
 
@@ -122,6 +124,7 @@ export default async function AboutPage({
             <BookOpen className="h-4 w-4" />
             <span>{t("browseLibrary")}</span>
           </Link>
+          <RestartTourButton label={tTour("restart")} />
         </div>
 
         <div className="grid grid-cols-1 gap-3 border-t border-border pt-5 sm:grid-cols-2 lg:grid-cols-4">

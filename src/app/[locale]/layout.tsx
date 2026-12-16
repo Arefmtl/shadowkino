@@ -9,6 +9,7 @@ import {
 } from "next-intl/server";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { OnboardingTour } from "@/components/onboarding/OnboardingTour";
 import { ThemeSync } from "@/components/theme/ThemeSync";
 import { type AppLocale, routing } from "@/i18n/routing";
 import {
@@ -195,6 +196,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           <ThemeSync />
           <Header />
+          <OnboardingTour />
           <main className="flex-1">{children}</main>
           <Footer />
         </NextIntlClientProvider>

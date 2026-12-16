@@ -987,6 +987,7 @@ export function PracticeWorkspace({
 
               <button
                 type="button"
+                data-tour="switch-video"
                 onClick={() => setPickerOpen(true)}
                 className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-border bg-page px-3 py-1.5 text-xs font-semibold text-primary transition-colors hover:border-accent hover:text-accent"
               >
@@ -996,6 +997,7 @@ export function PracticeWorkspace({
 
               <button
                 type="button"
+                data-tour="add-video"
                 onClick={() => setImportOpen(true)}
                 className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-border bg-page px-3 py-1.5 text-xs font-semibold text-accent transition-colors hover:border-accent hover:bg-accent-soft/50"
               >
@@ -1005,6 +1007,7 @@ export function PracticeWorkspace({
 
               <button
                 type="button"
+                data-tour="ai-explain"
                 onClick={() => setExplainOpen(true)}
                 className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent transition-colors hover:bg-accent hover:text-accent-foreground"
               >
@@ -1068,7 +1071,10 @@ export function PracticeWorkspace({
 
           {/* Mode Bar + Dual/Multi Display Mode Switcher */}
           <div className="flex flex-col gap-2 border-b border-border bg-page/60 px-3.5 py-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3 sm:px-5">
-            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
+            <div
+              data-tour="modes"
+              className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0"
+            >
               {modes.map(({ id, label, desc, icon: Icon }) => {
                 const selected = activeMode === id;
                 return (
@@ -1092,7 +1098,10 @@ export function PracticeWorkspace({
             </div>
 
             {/* Display Modes: Wide (Full-Width) | Split (Side-by-Side) | Text Focus | Expand */}
-            <div className="no-scrollbar flex items-center gap-1 self-start overflow-x-auto rounded-xl border border-border bg-surface p-1 sm:self-auto">
+            <div
+              data-tour="layouts"
+              className="no-scrollbar flex items-center gap-1 self-start overflow-x-auto rounded-xl border border-border bg-surface p-1 sm:self-auto"
+            >
               {displayModeOptions.map(({ id, label, icon: Icon }) => (
                 <button
                   key={id}
@@ -1260,6 +1269,7 @@ export function PracticeWorkspace({
               )}
             >
               <div
+                data-tour="player"
                 className={cn(
                   "relative w-full overflow-hidden bg-black",
                   displayMode === "wide" &&
@@ -1454,6 +1464,7 @@ export function PracticeWorkspace({
 
             {/* Slot 2: Active Mode Canvas */}
             <div
+              data-tour="practice"
               className={cn(
                 displayMode === "wide" && "w-full space-y-4",
                 displayMode === "split" &&

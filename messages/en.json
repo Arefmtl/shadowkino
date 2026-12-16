@@ -530,5 +530,56 @@
     "university": "Hakim Sabzevari University, Sabzevar, Iran",
     "degreeStatus": "In progress",
     "languagesLine": "Persian (Native) · English (Professional working proficiency; strong in technical reading and writing)"
+  },
+  "tour": {
+    "next": "Next",
+    "prev": "Back",
+    "done": "Got it",
+    "progress": "{{current}} / {{total}}",
+    "restart": "Replay intro tour",
+    "restartTitle": "Intro tour",
+    "restartDesc": "Take the guided tour of the practice workspace again.",
+    "steps": {
+      "welcome": {
+        "title": "Welcome to KinoType",
+        "desc": "Type the scene. Own the language. Take a one-minute tour of how practice works."
+      },
+      "player": {
+        "title": "Real video, synced to every line",
+        "desc": "Videos play one sentence at a time. Playback pauses at each line so you can type what you just heard."
+      },
+      "modes": {
+        "title": "Five practice modes",
+        "desc": "Start with Watch to read along, then level up through Type, Fill, Arrange, and finally Write — pure listening dictation."
+      },
+      "practice": {
+        "title": "Your practice area",
+        "desc": "Type the current line here. Space commits a word, Tab replays the sentence, and Ctrl+H reveals a hint. Every letter gets instant colour feedback."
+      },
+      "layouts": {
+        "title": "Choose your layout",
+        "desc": "Wide, side-by-side, text focus, or cinema — switch any time without interrupting the audio."
+      },
+      "switchVideo": {
+        "title": "Pick another video",
+        "desc": "Browse the whole lesson catalog by category and CEFR level."
+      },
+      "addVideo": {
+        "title": "Bring your own video",
+        "desc": "Practice with your own MP4/MP3 file or a YouTube link plus .srt/.vtt subtitles. Everything stays in your browser."
+      },
+      "aiExplain": {
+        "title": "AI Explain",
+        "desc": "Get idioms, grammar, and nuance for the current line. Bundled notes work out of the box; add your own free API key in Settings for more."
+      },
+      "settings": {
+        "title": "Make it yours",
+        "desc": "Language, theme, accent colours, fonts, key sounds, voice, AI keys, and backup or restore of your progress all live here."
+      },
+      "nav": {
+        "title": "Find your way around",
+        "desc": "Library has every lesson, Progress tracks your WPM and accuracy, and About has the full guide. You can replay this tour any time from Settings."
+      }
+    }
   }
 }

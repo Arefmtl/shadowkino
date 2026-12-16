@@ -55,6 +55,7 @@ Switch layouts mid-lesson without reloading video playback:
 - Bilingual UI (**Persian RTL** at `/fa` and **English LTR** at `/en`) with strict `LTR` isolation on the English practice canvas.
 - Light / Dark / System theme, **9 accent palettes**, built-in + custom **Google Fonts** loader, and synthesized Web Audio keyboard & error sound packs.
 - Mobile-first navigation: an app-style **fixed bottom tab bar** (safe-area aware) on phones, a responsive multi-column footer, single-column lesson grids that never overflow, `16px` mobile inputs to avoid iOS auto-zoom, tappable `Space` button, horizontally scrollable touch toolbars, compact mobile player height, and paginated library/progress views.
+- **First-visit guided tour** (`driver.js`, loaded lazily) that spotlights the player, practice modes, layouts, video picker, AI Explain, settings, and navigation in Persian or English. It runs once and can be replayed from Settings or the About page.
 - 100% local privacy with `IndexedDB` (`Dexie.js`) and one-click JSON Backup Export/Import.
 
 ---
@@ -80,6 +81,7 @@ Switch layouts mid-lesson without reloading video playback:
 | Styling | Tailwind CSS v4 + `lucide-react` |
 | Internationalization | `next-intl` v4 (`/fa` RTL & `/en` LTR) |
 | Local Storage & State | `Dexie.js` v4 (IndexedDB) + `Zustand` v5 + `Zod` v4 |
+| Onboarding | `driver.js` (MIT, lazy-loaded) |
 | Testing & Quality | Vitest v5, `fake-indexeddb`, `tsc --noEmit`, ESLint 10 |
 
 ---
@@ -129,6 +131,7 @@ kinotype/
     ├── components/
     │   ├── custom/              # ImportLessonModal (Local files + Custom YouTube + SRT/VTT)
     │   ├── layout/              # Header, Footer, KinoTypeLogo
+    │   ├── onboarding/          # OnboardingTour (driver.js), RestartTourButton
     │   ├── library/             # LibraryBrowser (Categories, My Videos, Favorites, Search)
     │   ├── player/              # useYouTubeSegmentPlayer (YouTube + HTML5 + Sync Offset)
     │   ├── progress/            # ProgressDashboard (WPM, Accuracy, Mastery, History)

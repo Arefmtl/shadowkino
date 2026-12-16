@@ -3,6 +3,7 @@
 import {
   AlertTriangle,
   Bot,
+  Compass,
   Check,
   Download,
   Monitor,
@@ -30,6 +31,7 @@ import {
   speakEnglish,
   type VoiceOption,
 } from "@/core/audio/speechEngine";
+import { RestartTourButton } from "@/components/onboarding/RestartTourButton";
 import { enProfile } from "@/core/languages";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
@@ -75,6 +77,7 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
   const tSounds = useTranslations("sounds");
   const tTts = useTranslations("tts");
   const tAi = useTranslations("aiExplain");
+  const tTour = useTranslations("tour");
 
   const locale = useLocale() as AppLocale;
   const router = useRouter();
@@ -627,6 +630,22 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
           </section>
 
           {/* Danger Zone */}
+          {/* Replay intro tour */}
+          <section className="space-y-2.5">
+            <div className="flex items-center gap-2">
+              <Compass className="h-4 w-4 text-accent" />
+              <h3 className="text-sm font-semibold text-primary">
+                {tTour("restartTitle")}
+              </h3>
+            </div>
+            <p className="text-xs text-muted">{tTour("restartDesc")}</p>
+            <RestartTourButton
+              label={tTour("restart")}
+              onClick={onClose}
+              className="min-h-[38px] px-3 py-1.5 text-xs"
+            />
+          </section>
+
           <section className="space-y-2.5 rounded-2xl border border-rose-500/30 bg-rose-500/5 p-4">
             <div className="flex items-center gap-2 text-rose-600 dark:text-rose-400">
               <AlertTriangle className="h-4 w-4 shrink-0" />
