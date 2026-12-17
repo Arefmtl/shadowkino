@@ -1,6 +1,5 @@
 "use client";
 
-import "driver.js/dist/driver.css";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef } from "react";
 import {
@@ -83,8 +82,9 @@ export function OnboardingTour() {
     if (runningRef.current) return;
     runningRef.current = true;
 
-    const [{ driver }, stageReady] = await Promise.all([
+    const [{ driver }, , stageReady] = await Promise.all([
       import("driver.js"),
+      import("driver.js/dist/driver.css"),
       waitForStage(),
     ]);
     if (!stageReady) {

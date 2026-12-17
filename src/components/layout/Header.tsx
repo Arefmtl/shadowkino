@@ -48,7 +48,7 @@ export function Header() {
         <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:h-16 sm:gap-4 sm:px-6">
           <div className="flex items-center gap-3 md:gap-6">
             <Link href="/" className="shrink-0">
-              <KinoTypeLogo />
+              <KinoTypeLogo preload />
             </Link>
 
             <nav data-tour="nav-desktop" className="hidden items-center gap-1 md:flex">

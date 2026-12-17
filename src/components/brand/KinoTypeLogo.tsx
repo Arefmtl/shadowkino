@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 interface KinoTypeLogoProps {
   className?: string;
   showWordmark?: boolean;
+  preload?: boolean;
 }
 
 /**
@@ -12,6 +13,7 @@ interface KinoTypeLogoProps {
 export function KinoTypeLogo({
   className,
   showWordmark = true,
+  preload = false,
 }: KinoTypeLogoProps) {
   return (
     <span
@@ -25,6 +27,7 @@ export function KinoTypeLogo({
         alt=""
         width={32}
         height={32}
+        preload={preload}
         aria-hidden="true"
         className="shrink-0"
       />
