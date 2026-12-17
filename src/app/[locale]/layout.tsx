@@ -87,7 +87,7 @@ export async function generateMetadata({
     authors: [{ name: "KinoType Contributors", url: GITHUB_REPO_URL }],
     creator: SITE_NAME,
     keywords: [
-      "KinoType",
+      "ShadowKino",
       "English typing practice",
       "learn English with videos",
       "video dictation",

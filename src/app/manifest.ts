@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "KinoType — Video Typing & English Listening",
-    short_name: "KinoType",
+    name: "ShadowKino — Video Typing & English Listening",
+    short_name: "ShadowKino",
     description:
       "Open-source, local-first web app for learning English through real audio-synced videos, bilingual Persian/English subtitles, and progressive typing drills.",
     start_url: "/fa",

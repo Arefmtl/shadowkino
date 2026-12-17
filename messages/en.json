@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "KinoType",
+    "name": "ShadowKino",
     "tagline": "Type the scene. Own the language.",
     "description": "Learn English through real captioned videos, bilingual subtitles, and interactive typing & dictation drills — free and open-source."
   },
@@ -68,8 +68,8 @@
   },
   "about": {
     "badge": "Open-Source & Free (MIT License)",
-    "title": "About KinoType — Master English Through Real Scenes",
-    "lead": "KinoType is a fast, privacy-first web application built to sharpen English listening, spelling, typing speed, and real-world phrasing. Practice line by line using curated videos or bring your own local media and subtitles.",
+    "title": "About ShadowKino — Master English Through Real Scenes",
+    "lead": "ShadowKino is a fast, privacy-first web application built to sharpen English listening, spelling, typing speed, and real-world phrasing. Practice line by line using curated videos or bring your own local media and subtitles.",
     "startPractice": "Start Practicing",
     "browseLibrary": "Browse Lesson Library",
     "backToPractice": "Start Practicing",
@@ -79,7 +79,7 @@
       "customMedia": "Custom Videos & SRT/VTT",
       "privacy": "100% Local & Zero Sign-In"
     },
-    "howItWorksTitle": "How KinoType Works",
+    "howItWorksTitle": "How ShadowKino Works",
     "step1Title": "1. Pick a Lesson or Import Your Own",
     "step1Desc": "Choose from categorized lessons labeled by CEFR level (A2–B2), or load your own MP4/MP3 file or custom YouTube URL paired with .srt/.vtt subtitles right inside the browser.",
     "step2Title": "2. Listen & Type Line by Line",
@@ -106,9 +106,9 @@
     "shortcutHint": "Reveal next letter hint (Fill & Write modes)",
     "shortcutClear": "Clear active word for fast correction",
     "openSourceTitle": "Open Source for Learners & Builders",
-    "openSourceDesc": "KinoType is released under the MIT License. Use it freely, self-host it, contribute new audio-synced lessons, or extend it for any language pair.",
+    "openSourceDesc": "ShadowKino is released under the MIT License. Use it freely, self-host it, contribute new audio-synced lessons, or extend it for any language pair.",
     "developerTitle": "Built by an independent developer",
-    "developerDesc": "KinoType is designed, built, and maintained by Abolfazl Javadinia, a frontend engineer focused on Next.js, TypeScript, and AI-powered interfaces.",
+    "developerDesc": "ShadowKino is designed, built, and maintained by Abolfazl Javadinia, a frontend engineer focused on Next.js, TypeScript, and AI-powered interfaces.",
     "developerCta": "Meet the developer",
     "feedbackTitle": "Feedback & feature requests",
     "feedbackDesc": "Missing a feature, found a bug, or have an idea that would make practice better? Email us or open an issue on GitHub — every suggestion is read.",
@@ -213,7 +213,7 @@
       "groq": "Groq",
       "ollama": "Ollama (Local)"
     },
-    "providerPrivacy": "Privacy: requests go straight from your browser to the provider you pick; KinoType has no server in between. The sentence text and lesson title are sent to that provider and fall under its privacy policy. Your key is stored unencrypted in this browser and is left out of backup files, so avoid saving it on a shared computer.",
+    "providerPrivacy": "Privacy: requests go straight from your browser to the provider you pick; ShadowKino has no server in between. The sentence text and lesson title are sent to that provider and fall under its privacy policy. Your key is stored unencrypted in this browser and is left out of backup files, so avoid saving it on a shared computer.",
     "providerOllamaHint": "Ollama runs on your own device, so nothing leaves it and no key is needed. If requests fail, allow this site in Ollama's OLLAMA_ORIGINS setting."
   },
   "sounds": {
@@ -366,7 +366,7 @@
   },
   "developer": {
     "metaTitle": "About the Developer — Abolfazl Javadinia",
-    "badge": "Developer & Maker of KinoType",
+    "badge": "Developer & Maker of ShadowKino",
     "name": "Abolfazl Javadinia",
     "role": "Frontend Engineer for AI Products",
     "stackLine": "Next.js · TypeScript · React",
@@ -379,7 +379,7 @@
     "contactX": "X (Twitter)",
     "contactMedium": "Medium",
     "kinotypeTitle": "About this project",
-    "kinotypeDesc": "KinoType is a personal open-source project built end to end with the same stack I use professionally: Next.js App Router with Cache Components, strict TypeScript, Tailwind CSS v4, Zustand, Zod, and a Vitest suite. It runs fully in the browser (IndexedDB, Web Audio, Web Speech) with no backend, no sign-in, and optional bring-your-own-key AI explanations.",
+    "kinotypeDesc": "ShadowKino is a personal open-source project built end to end with the same stack I use professionally: Next.js App Router with Cache Components, strict TypeScript, Tailwind CSS v4, Zustand, Zod, and a Vitest suite. It runs fully in the browser (IndexedDB, Web Audio, Web Speech) with no backend, no sign-in, and optional bring-your-own-key AI explanations.",
     "kinotypeRepo": "View source on GitHub",
     "strengthsTitle": "Core strengths",
     "strengths": [
@@ -524,7 +524,7 @@
     "projectsTitle": "Selected projects",
     "projects": [
       {
-        "name": "KinoType",
+        "name": "ShadowKino",
         "desc": "This app: an open-source, local-first English typing platform with synced bilingual subtitles, five practice modes, and optional BYOK AI explanations.",
         "href": "https://github.com/MrJs6781/kinotype",
         "meta": "Next.js 16 · TypeScript · Tailwind v4"
@@ -563,7 +563,7 @@
     "restartDesc": "Take the guided tour of the practice workspace again.",
     "steps": {
       "welcome": {
-        "title": "Welcome to KinoType",
+        "title": "Welcome to ShadowKino",
         "desc": "Type the scene. Own the language. Take a one-minute tour of how practice works."
       },
       "player": {

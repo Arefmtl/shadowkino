@@ -1,6 +1,6 @@
-# Contributing to KinoType
+# Contributing to ShadowKino
 
-Thank you for helping grow **KinoType**! Everything is designed to be modular and easy to extend without requiring paid servers.
+Thank you for helping grow **ShadowKino**! Everything is designed to be modular and easy to extend without requiring paid servers.
 
 ## 1. Adding a Real Audio-Synced Lesson
 

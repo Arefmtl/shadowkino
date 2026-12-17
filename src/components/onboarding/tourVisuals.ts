@@ -94,7 +94,7 @@ export function buildStepDescHtml(
 ): string {
   const hero =
     stepKey === "welcome"
-      ? '<div class="kt-tour-hero"><img src="/logo-mark.png" alt="KinoType" width="44" height="44" class="kt-tour-logo" /><div class="kt-tour-hero-copy"><span class="kt-tour-hero-name">Kino<span class="kt-tour-hero-accent">Type</span></span><span class="kt-tour-hero-tag">Open-Source · Bilingual · Local-First</span></div></div>'
+      ? '<div class="kt-tour-hero"><img src="/logo-mark.png" alt="ShadowKino" width="44" height="44" class="kt-tour-logo" /><div class="kt-tour-hero-copy"><span class="kt-tour-hero-name">Shadow<span class="kt-tour-hero-accent">Kino</span></span><span class="kt-tour-hero-tag">Open-Source · Bilingual · Local-First</span></div></div>'
       : "";
 
   const chipHtml =

@@ -8,7 +8,7 @@ interface KinoTypeLogoProps {
 }
 
 /**
- * KinoType brand mark: 3D keycap housing a play triangle.
+ * ShadowKino brand mark: 3D keycap housing a play triangle.
  */
 export function KinoTypeLogo({
   className,
@@ -33,7 +33,7 @@ export function KinoTypeLogo({
       />
       {showWordmark && (
         <span className="font-en text-lg font-bold tracking-tight text-primary">
-          Kino<span className="text-accent">Type</span>
+          Shadow<span className="text-accent">Kino</span>
         </span>
       )}
     </span>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
 
-export const SITE_NAME = "KinoType";
+export const SITE_NAME = "ShadowKino";
 export const GITHUB_REPO_URL = "https://github.com/MrJs6781/kinotype";
 export const OG_IMAGE_PATH = "/og-image.png";
 export const FEEDBACK_EMAIL = "kinotype.app@proton.me";
@@ -61,8 +61,8 @@ export function buildPageMetadata({
   const canonicalPath = `/${locale}${routePath}`;
   const ogImageAlt =
     locale === "fa"
-      ? "KinoType — یادگیری زبان انگلیسی با ویدیوهای واقعی، زیرنویس دوزبانه و تمرین تایپ"
-      : "KinoType — Learn English through real captioned videos and interactive typing drills";
+      ? "ShadowKino — یادگیری زبان انگلیسی با ویدیوهای واقعی، زیرنویس دوزبانه و تمرین تایپ"
+      : "ShadowKino — Learn English through real captioned videos and interactive typing drills";
 
   return {
     title,

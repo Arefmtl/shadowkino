@@ -165,7 +165,7 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
       const anchor = document.createElement("a");
       const dateStr = new Date().toISOString().slice(0, 10);
       anchor.href = url;
-      anchor.download = `kinotype-backup-${dateStr}.json`;
+      anchor.download = `shadowkino-backup-${dateStr}.json`;
       anchor.click();
       URL.revokeObjectURL(url);
       setBackupMessage({ type: "success", text: tBackup("exportSuccess") });

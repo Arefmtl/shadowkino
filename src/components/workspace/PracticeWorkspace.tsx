@@ -111,7 +111,7 @@ const FALLBACK_EMPTY_LESSON: Lesson = {
   level: "A2",
   durationSec: 60,
   title: "Loading lesson",
-  channel: "KinoType",
+  channel: "ShadowKino",
   tags: ["english"],
   segments: [
     {

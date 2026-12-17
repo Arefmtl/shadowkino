@@ -1,4 +1,4 @@
-# KinoType
+# ShadowKino
 
 > **Type the scene. Own the language.**  
 > **با هر سکانس تایپ کن، زبان را مسلط شو.**
@@ -9,9 +9,11 @@
 ![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8)
 ![Tests: Vitest](https://img.shields.io/badge/Tests-Vitest-6e9f18)
 
-![KinoType Social Preview](./public/og-image.png)
+![ShadowKino Social Preview](./public/og-image.png)
 
-**KinoType** is an open-source, 100% local-first web application for learning English through real audio-synced videos, bilingual Persian (`fa`) & English (`en`) subtitles, progressive typing & dictation drills, custom video + `.srt`/`.vtt` support, and optional BYOK / local AI explanations.
+**ShadowKino** is an open-source, 100% local-first web application for learning English through real audio-synced videos, bilingual Persian (`fa`) & English (`en`) subtitles, progressive typing & dictation drills, custom video + `.srt`/`.vtt` support, and optional BYOK / local AI explanations.
+
+> **Fork note:** ShadowKino is a fork of [KinoType](https://github.com/MrJs6781/kinotype) by Abolfazl Javadinia (MIT licence), adapted for learning German and English through Persian. The original project and its author are credited in [LICENSE](./LICENSE) and on the Developer page.
 
 ---
 
@@ -100,7 +102,7 @@ Open:
 - Persian (RTL): [http://localhost:3000/fa](http://localhost:3000/fa)
 - English (LTR): [http://localhost:3000/en](http://localhost:3000/en)
 
-Copy `.env.example` to `.env.local` to configure optional variables. When self-hosting or deploying to production, set `NEXT_PUBLIC_SITE_URL` (e.g. `https://kinotype.example.com`) so OpenGraph cards, canonical URLs, `robots.txt`, and `sitemap.xml` resolve to your domain automatically.
+Copy `.env.example` to `.env.local` to configure optional variables. When self-hosting or deploying to production, set `NEXT_PUBLIC_SITE_URL` (e.g. `https://shadowkino.example.com`) so OpenGraph cards, canonical URLs, `robots.txt`, and `sitemap.xml` resolve to your domain automatically.
 
 ### Verification Commands
 
@@ -116,7 +118,7 @@ pnpm build      # Production Next.js build
 ## Project Structure
 
 ```text
-kinotype/
+shadowkino/
 ├── content/
 │   ├── lessons/                 # Audio-synced lesson JSON payloads
 │   └── lessons-index.json       # Lightweight lesson summary catalog
