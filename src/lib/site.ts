@@ -54,7 +54,7 @@ export function buildPageMetadata({
   description,
 }: {
   locale: AppLocale;
-  routePath: "" | "/library" | "/progress" | "/about" | "/developer";
+  routePath: "" | "/library" | "/progress" | "/vocab" | "/about" | "/developer";
   title: string;
   description: string;
 }): Metadata {

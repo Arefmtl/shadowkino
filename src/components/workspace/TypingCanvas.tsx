@@ -17,6 +17,7 @@ interface TypingCanvasProps {
   onWordInput: (value: string) => void;
   onCommitWord: () => void;
   onRequestHint?: () => void;
+  onLookupWord?: (word: string) => void;
   variant?: "surface" | "overlay";
   enlarged?: boolean;
 }
@@ -41,6 +42,7 @@ export function TypingCanvas({
   onWordInput,
   onCommitWord,
   onRequestHint,
+  onLookupWord,
   variant = "surface",
   enlarged = false,
 }: TypingCanvasProps) {
@@ -170,12 +172,25 @@ export function TypingCanvas({
             isCurrent && wState.input.length > word.requiredTarget.length
               ? wState.input.slice(word.requiredTarget.length)
               : "";
+          const canLookup =
+            Boolean(onLookupWord) &&
+            (state.isCompleted || wordIdx < state.activeWordIndex);
 
           return (
             <span
               key={`${wordIdx}-${word.raw}`}
+              onClick={
+                canLookup
+                  ? (e) => {
+                      e.stopPropagation();
+                      onLookupWord?.(word.raw);
+                    }
+                  : undefined
+              }
               className={cn(
                 "inline-flex items-baseline rounded-md px-1 py-0.5 transition-all duration-150",
+                canLookup &&
+                  "cursor-pointer underline decoration-dotted decoration-1 underline-offset-4 hover:bg-accent-soft/60",
                 isCurrent &&
                   (isOverlay
                     ? "bg-white/15 ring-1 ring-white/30"

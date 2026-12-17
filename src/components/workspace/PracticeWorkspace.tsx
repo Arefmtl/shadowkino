@@ -1,11 +1,14 @@
 "use client";
 
+import { liveQuery } from "dexie";
 import {
   ChevronLeft,
   ChevronRight,
   Clock,
   Columns2,
   ExternalLink,
+  Flame,
+  Focus,
   Eye,
   EyeOff,
   FolderOpen,
@@ -21,8 +24,10 @@ import {
   RotateCcw,
   Sparkles,
   Star,
+  Target,
   TextCursorInput,
   Upload,
+  X,
 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -37,11 +42,16 @@ import { LessonPickerModal } from "@/components/workspace/LessonPickerModal";
 import { TypingCanvas } from "@/components/workspace/TypingCanvas";
 import { WatchTranscript } from "@/components/workspace/WatchTranscript";
 import {
+  WordLookupPopover,
+  type WordLookupTarget,
+} from "@/components/workspace/WordLookupPopover";
+import {
   playErrorSound,
   playKeySound,
   playSuccessSound,
 } from "@/core/audio/soundEngine";
 import { enProfile } from "@/core/languages";
+import { toLocalDateKey } from "@/core/progress/activity";
 import {
   applyArrangeHint,
   applyWordInput,
@@ -73,11 +83,17 @@ import {
   resolveLocalMediaBlob,
   updateCustomLessonSyncOffset,
 } from "@/store/customLessons";
+import { bumpDailyActivity } from "@/store/activity";
 import { getDb } from "@/store/db";
 import {
   type AutoReplayInterval,
+  type SegmentRepeatCount,
   usePreferencesStore,
 } from "@/store/preferences";
+import {
+  clearSegmentMistake,
+  recordSegmentMistake,
+} from "@/store/vocab";
 import { useCustomLessons } from "@/store/useCustomLessons";
 import { useFavorites } from "@/store/useFavorites";
 import { useSearchParams } from "next/navigation";
@@ -132,8 +148,22 @@ function formatSeconds(sec: number): string {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
+function createFreshSession(
+  lessonId: string,
+  segmentIndex: number
+): SessionState {
+  return {
+    lessonId,
+    segmentIndex,
+    lessonCompleted: false,
+    metrics: createInitialMetrics(),
+  };
+}
+
 const SPEED_OPTIONS = [0.5, 0.75, 0.85, 1, 1.25, 1.5] as const;
 const AUTO_REPLAY_OPTIONS: AutoReplayInterval[] = [0, 2, 5, 10];
+const REPEAT_OPTIONS: SegmentRepeatCount[] = [1, 2, 3, 0];
+const SEGMENT_REPLAY_PAUSE_MS = 350;
 
 export function PracticeWorkspace({
   summaries,
@@ -180,6 +210,16 @@ export function PracticeWorkspace({
     : undefined;
   const activeLesson =
     cachedActiveLesson ?? defaultLesson ?? FALLBACK_EMPTY_LESSON;
+  const requestedSegmentNumber = Number.parseInt(
+    searchParams.get("segment") ?? "",
+    10
+  );
+  const initialSegmentIndex =
+    activeLesson.id === requestedLessonId &&
+    Number.isFinite(requestedSegmentNumber) &&
+    requestedSegmentNumber > 0
+      ? requestedSegmentNumber - 1
+      : 0;
   const headerMeta = activeSummary ?? activeLesson;
   const isLoadingLesson = Boolean(
     activeSummary &&
@@ -326,6 +366,11 @@ export function PracticeWorkspace({
   const setPlaybackRate = usePreferencesStore((s) => s.setPlaybackRate);
   const keySound = usePreferencesStore((s) => s.keySound);
   const errorSound = usePreferencesStore((s) => s.errorSound);
+  const segmentRepeatCount = usePreferencesStore((s) => s.segmentRepeatCount);
+  const setSegmentRepeatCount = usePreferencesStore(
+    (s) => s.setSegmentRepeatCount
+  );
+  const dailyGoalSegments = usePreferencesStore((s) => s.dailyGoalSegments);
 
   const { favoriteIds, toggleFavorite } = useFavorites();
   const isFavorite = favoriteIds.has(activeLesson.id);
@@ -336,24 +381,24 @@ export function PracticeWorkspace({
   const [pickerOpen, setPickerOpen] = useState(false);
   const [importOpen, setImportOpen] = useState(false);
   const [focusSignal, setFocusSignal] = useState(0);
+  const [lookupTarget, setLookupTarget] = useState<WordLookupTarget | null>(
+    null
+  );
+  const [isZenMode, setIsZenMode] = useState(false);
+  const [todaySegments, setTodaySegments] = useState(0);
+  const [mistakeIndices, setMistakeIndices] = useState<number[]>([]);
+  const [reviewState, setReviewState] = useState<{
+    lessonId: string;
+    queue: number[];
+  } | null>(null);
 
   // Lesson-scoped session state (resets cleanly when activeLesson.id changes)
-  const [sessionState, setSessionState] = useState<SessionState>(() => ({
-    lessonId: activeLesson.id,
-    segmentIndex: 0,
-    lessonCompleted: false,
-    metrics: createInitialMetrics(),
-  }));
+  const [sessionState, setSessionState] = useState<SessionState>(() => (createFreshSession(activeLesson.id, initialSegmentIndex)));
 
   const currentSession: SessionState =
     sessionState.lessonId === activeLesson.id
       ? sessionState
-      : {
-          lessonId: activeLesson.id,
-          segmentIndex: 0,
-          lessonCompleted: false,
-          metrics: createInitialMetrics(),
-        };
+      : createFreshSession(activeLesson.id, initialSegmentIndex);
 
   const segmentIndex = Math.min(
     currentSession.segmentIndex,
@@ -408,10 +453,27 @@ export function PracticeWorkspace({
       ? arrangeState.isCompleted
       : typingState.isCompleted;
 
+  const reviewQueue =
+    reviewState?.lessonId === activeLesson.id ? reviewState.queue : null;
+
   const startedAtMsRef = useRef<number | null>(null);
   const completedSegmentsRef = useRef<Set<number>>(new Set());
   const autoAdvanceTimerRef = useRef<number | null>(null);
   const autoReplayTimerRef = useRef<number | null>(null);
+  const segmentPlayCountRef = useRef(0);
+  const segmentStatsRef = useRef({ key: "", wrong: 0, hints: 0 });
+
+  const bumpSegmentStat = useCallback(
+    (kind: "wrong" | "hint") => {
+      const key = `${activeLesson.id}:${segmentIndex}`;
+      if (segmentStatsRef.current.key !== key) {
+        segmentStatsRef.current = { key, wrong: 0, hints: 0 };
+      }
+      if (kind === "wrong") segmentStatsRef.current.wrong += 1;
+      else segmentStatsRef.current.hints += 1;
+    },
+    [activeLesson.id, segmentIndex]
+  );
 
   const clearTimers = useCallback(() => {
     if (autoAdvanceTimerRef.current !== null) {
@@ -428,35 +490,77 @@ export function PracticeWorkspace({
     clearTimers();
     startedAtMsRef.current = null;
     completedSegmentsRef.current = new Set();
+    segmentPlayCountRef.current = 0;
+    segmentStatsRef.current = { key: "", wrong: 0, hints: 0 };
   }, [activeLesson.id, clearTimers]);
+
+  // Live count of segments completed today (for the daily goal chip)
+  useEffect(() => {
+    const db = getDb();
+    if (!db) return;
+    const sub = liveQuery(() =>
+      db.activity.get(toLocalDateKey(Date.now()))
+    ).subscribe({
+      next: (row) => setTodaySegments(row?.segments ?? 0),
+    });
+    return () => sub.unsubscribe();
+  }, []);
+
+  // Live list of segments with recorded mistakes in the active lesson
+  useEffect(() => {
+    const db = getDb();
+    if (!db) return;
+    const lessonId = activeLesson.id;
+    const sub = liveQuery(() =>
+      db.mistakes.where("lessonId").equals(lessonId).toArray()
+    ).subscribe({
+      next: (rows) =>
+        setMistakeIndices(
+          rows
+            .map((r) => r.segmentIndex)
+            .filter((i) => i < activeLesson.segments.length)
+            .sort((a, b) => a - b)
+        ),
+    });
+    return () => sub.unsubscribe();
+  }, [activeLesson.id, activeLesson.segments.length]);
 
   const segmentCompletedRef = useRef(isActiveSegmentCompleted);
   const autoReplayRef = useRef(autoReplay);
+  const segmentRepeatRef = useRef(segmentRepeatCount);
   const replayRef = useRef<() => Promise<void>>(async () => {});
 
   useEffect(() => {
     segmentCompletedRef.current = isActiveSegmentCompleted;
     autoReplayRef.current = autoReplay;
-  }, [isActiveSegmentCompleted, autoReplay]);
+    segmentRepeatRef.current = segmentRepeatCount;
+  }, [isActiveSegmentCompleted, autoReplay, segmentRepeatCount]);
 
   const handleSegmentReachedEnd = useCallback(() => {
     setFocusSignal((n) => n + 1);
-    if (
-      activeMode === "watch" ||
-      segmentCompletedRef.current ||
-      autoReplayRef.current === 0
-    ) {
+    if (activeMode === "watch" || segmentCompletedRef.current) {
       return;
     }
+
+    segmentPlayCountRef.current += 1;
+    const repeat = segmentRepeatRef.current;
+    const shouldRepeat =
+      repeat === 0 || segmentPlayCountRef.current < repeat;
+
+    if (!shouldRepeat && autoReplayRef.current === 0) return;
+
     if (autoReplayTimerRef.current !== null) {
       window.clearTimeout(autoReplayTimerRef.current);
     }
-    autoReplayTimerRef.current = window.setTimeout(() => {
-      autoReplayTimerRef.current = null;
-      if (!segmentCompletedRef.current) {
-        void replayRef.current();
-      }
-    }, autoReplayRef.current * 1000);
+    autoReplayTimerRef.current = window.setTimeout(
+      () => {
+        autoReplayTimerRef.current = null;
+        if (!segmentCompletedRef.current) {
+          void replayRef.current();
+        }
+      },
+      shouldRepeat ? SEGMENT_REPLAY_PAUSE_MS : autoReplayRef.current * 1000
+    );
   }, [activeMode, setFocusSignal]);
 
   const handleWatchSegmentChange = useCallback(
@@ -465,16 +569,11 @@ export function PracticeWorkspace({
         const base =
           prev.lessonId === activeLesson.id
             ? prev
-            : {
-                lessonId: activeLesson.id,
-                segmentIndex: 0,
-                lessonCompleted: false,
-                metrics: createInitialMetrics(),
-              };
+            : createFreshSession(activeLesson.id, initialSegmentIndex);
         return { ...base, segmentIndex: idx };
       });
     },
-    [activeLesson.id]
+    [activeLesson.id, initialSegmentIndex]
   );
 
   const {
@@ -509,6 +608,7 @@ export function PracticeWorkspace({
   const goToSegment = useCallback(
     (nextIndex: number, autoplayIfStarted = true) => {
       clearTimers();
+      segmentPlayCountRef.current = 0;
       const clamped = Math.max(
         0,
         Math.min(nextIndex, activeLesson.segments.length - 1)
@@ -517,12 +617,7 @@ export function PracticeWorkspace({
         const base =
           prev.lessonId === activeLesson.id
             ? prev
-            : {
-                lessonId: activeLesson.id,
-                segmentIndex: 0,
-                lessonCompleted: false,
-                metrics: createInitialMetrics(),
-              };
+            : createFreshSession(activeLesson.id, initialSegmentIndex);
         return {
           ...base,
           segmentIndex: clamped,
@@ -540,6 +635,7 @@ export function PracticeWorkspace({
       activeLesson.id,
       activeLesson.segments,
       clearTimers,
+      initialSegmentIndex,
       playSegment,
       playerHasStarted,
       setFocusSignal,
@@ -548,16 +644,13 @@ export function PracticeWorkspace({
 
   const handleRestartLesson = useCallback(() => {
     clearTimers();
+    segmentPlayCountRef.current = 0;
     startedAtMsRef.current = null;
     completedSegmentsRef.current = new Set();
+    setReviewState(null);
 
     const firstSeg = activeLesson.segments[0];
-    setSessionState({
-      lessonId: activeLesson.id,
-      segmentIndex: 0,
-      lessonCompleted: false,
-      metrics: createInitialMetrics(),
-    });
+    setSessionState(createFreshSession(activeLesson.id, 0));
     setScopedTyping({
       scopeKey: `${activeLesson.id}:${firstSeg.id}:${typingMode}:${wordsToType}:${skipPunctuation}`,
       state: createModeSegmentState(
@@ -587,7 +680,28 @@ export function PracticeWorkspace({
     typingMode,
     wordsToType,
     setFocusSignal,
+    setReviewState,
   ]);
+
+  const startMistakeReview = useCallback(() => {
+    if (mistakeIndices.length === 0) return;
+    setReviewState({ lessonId: activeLesson.id, queue: mistakeIndices });
+    setActiveMode((m) => (m === "watch" || m === "arrange" ? "type" : m));
+    goToSegment(mistakeIndices[0], true);
+  }, [activeLesson.id, goToSegment, mistakeIndices, setActiveMode, setReviewState]);
+
+  const openLookup = useCallback(
+    (rawWord: string, segIdx: number) => {
+      setLookupTarget({
+        word: rawWord,
+        contextSentence: activeLesson.segments[segIdx]?.text ?? "",
+        lessonId: activeLesson.id,
+        lessonTitle: activeLesson.title,
+        segmentIndex: segIdx,
+      });
+    },
+    [activeLesson.id, activeLesson.segments, activeLesson.title, setLookupTarget]
+  );
 
   const persistProgress = useCallback(
     async (
@@ -630,12 +744,16 @@ export function PracticeWorkspace({
     [activeLesson.id]
   );
 
+  const nextReviewIndex = reviewQueue?.find((i) => i > segmentIndex);
+
   const handleSegmentCompleted = useCallback(
     (nextMetrics: TypingMetrics, sessionMode: PracticeMode) => {
       clearTimers();
       playSuccessSound(keySound);
 
-      const isFinal = segmentIndex >= activeLesson.segments.length - 1;
+      const isFinal = reviewQueue
+        ? nextReviewIndex === undefined
+        : segmentIndex >= activeLesson.segments.length - 1;
       void persistProgress(
         activeSegment.id,
         segmentIndex,
@@ -643,6 +761,24 @@ export function PracticeWorkspace({
         isFinal,
         sessionMode
       );
+      void bumpDailyActivity(1);
+
+      const stats =
+        segmentStatsRef.current.key === `${activeLesson.id}:${segmentIndex}`
+          ? segmentStatsRef.current
+          : { wrong: 0, hints: 0 };
+      if (stats.wrong > 0 || stats.hints > 0) {
+        void recordSegmentMistake({
+          lessonId: activeLesson.id,
+          segmentIndex,
+          sentence: activeSegment.text,
+          wrongCount: stats.wrong,
+          hintCount: stats.hints,
+        });
+      } else {
+        void clearSegmentMistake(activeLesson.id, segmentIndex);
+      }
+      segmentStatsRef.current = { key: "", wrong: 0, hints: 0 };
 
       if (isFinal) {
         pausePlayer();
@@ -657,7 +793,7 @@ export function PracticeWorkspace({
       } else {
         autoAdvanceTimerRef.current = window.setTimeout(() => {
           autoAdvanceTimerRef.current = null;
-          goToSegment(segmentIndex + 1, true);
+          goToSegment(nextReviewIndex ?? segmentIndex + 1, true);
         }, 500);
       }
     },
@@ -665,11 +801,14 @@ export function PracticeWorkspace({
       activeLesson.id,
       activeLesson.segments.length,
       activeSegment.id,
+      activeSegment.text,
       clearTimers,
       goToSegment,
       keySound,
+      nextReviewIndex,
       pausePlayer,
       persistProgress,
+      reviewQueue,
       segmentIndex,
     ]
   );
@@ -697,6 +836,7 @@ export function PracticeWorkspace({
 
       if (result.hadNewError) {
         playErrorSound(errorSound);
+        bumpSegmentStat("wrong");
       } else if (rawValue.length > activeWordBefore.length) {
         playKeySound(keySound);
       }
@@ -706,12 +846,7 @@ export function PracticeWorkspace({
       setSessionState((prev) => ({
         ...(prev.lessonId === activeLesson.id
           ? prev
-          : {
-              lessonId: activeLesson.id,
-              segmentIndex: 0,
-              lessonCompleted: false,
-              metrics: createInitialMetrics(),
-            }),
+          : createFreshSession(activeLesson.id, initialSegmentIndex)),
         metrics: result.metrics,
       }));
 
@@ -722,8 +857,10 @@ export function PracticeWorkspace({
     [
       activeLesson.id,
       activeMode,
+      bumpSegmentStat,
       errorSound,
       handleSegmentCompleted,
+      initialSegmentIndex,
       keySound,
       metrics,
       typingScopeKey,
@@ -756,9 +893,10 @@ export function PracticeWorkspace({
     const nextState = revealNextHint(typingState);
     if (nextState !== typingState) {
       playKeySound(keySound);
+      bumpSegmentStat("hint");
       setScopedTyping({ scopeKey: typingScopeKey, state: nextState });
     }
-  }, [keySound, typingScopeKey, typingState]);
+  }, [bumpSegmentStat, keySound, typingScopeKey, typingState]);
 
   const applyArrangeAction = useCallback(
     (actionResult: ReturnType<typeof placeArrangeTile>, placedChars: number) => {
@@ -773,6 +911,7 @@ export function PracticeWorkspace({
         playKeySound(keySound);
       } else {
         playErrorSound(errorSound);
+        bumpSegmentStat("wrong");
       }
 
       const nextCorrectChars = actionResult.wasCorrect
@@ -795,12 +934,7 @@ export function PracticeWorkspace({
       setSessionState((prev) => ({
         ...(prev.lessonId === activeLesson.id
           ? prev
-          : {
-              lessonId: activeLesson.id,
-              segmentIndex: 0,
-              lessonCompleted: false,
-              metrics: createInitialMetrics(),
-            }),
+          : createFreshSession(activeLesson.id, initialSegmentIndex)),
         metrics: nextMetrics,
       }));
 
@@ -812,8 +946,10 @@ export function PracticeWorkspace({
       activeLesson.id,
       arrangeScopeKey,
       arrangeState.isCompleted,
+      bumpSegmentStat,
       errorSound,
       handleSegmentCompleted,
+      initialSegmentIndex,
       keySound,
       metrics.correctChars,
       metrics.firstTryCorrectKeystrokes,
@@ -832,10 +968,13 @@ export function PracticeWorkspace({
 
   const handleArrangeHint = useCallback(() => {
     const res = applyArrangeHint(arrangeState);
+    if (res.changed) {
+      bumpSegmentStat("hint");
+    }
     const addedId = res.state.placedTileIds[res.state.placedTileIds.length - 1];
     const tile = res.state.tiles.find((t) => t.id === addedId);
     applyArrangeAction(res, tile ? tile.text.length + 1 : 0);
-  }, [applyArrangeAction, arrangeState]);
+  }, [applyArrangeAction, arrangeState, bumpSegmentStat]);
 
   const handleTogglePlayPause = useCallback(() => {
     setFocusSignal((n) => n + 1);
@@ -844,15 +983,61 @@ export function PracticeWorkspace({
 
   const handleReplay = useCallback(() => {
     clearTimers();
+    segmentPlayCountRef.current = 0;
     setFocusSignal((n) => n + 1);
     void replayActiveSegment();
   }, [clearTimers, replayActiveSegment, setFocusSignal]);
 
-  // Global Tab / Shift+Tab shortcuts
+  // Sync Zen mode attribute on <html>
+  useEffect(() => {
+    if (isZenMode) {
+      document.documentElement.dataset.zen = "true";
+    } else {
+      delete document.documentElement.dataset.zen;
+    }
+    return () => {
+      delete document.documentElement.dataset.zen;
+    };
+  }, [isZenMode]);
+
+  // Global keyboard shortcuts: Tab / Shift+Tab, Alt+[ / Alt+], Alt+Z, Escape (Zen)
   useEffect(() => {
     const handleGlobalKey = (e: KeyboardEvent) => {
-      if (e.key !== "Tab") return;
-      if (document.querySelector('[role="dialog"]')) return;
+      const dialogOpen = Boolean(document.querySelector('[role="dialog"]'));
+
+      if (e.key === "Escape" && isZenMode && !dialogOpen) {
+        e.preventDefault();
+        setIsZenMode(false);
+        return;
+      }
+
+      if (e.altKey && !e.ctrlKey && !e.metaKey) {
+        if (e.code === "KeyZ") {
+          e.preventDefault();
+          setIsZenMode((z) => !z);
+          return;
+        }
+        if ((e.code === "BracketLeft" || e.code === "BracketRight") && !dialogOpen) {
+          e.preventDefault();
+          let nearestIdx = 0;
+          let bestDiff = Infinity;
+          for (let i = 0; i < SPEED_OPTIONS.length; i += 1) {
+            const diff = Math.abs(SPEED_OPTIONS[i] - playbackRate);
+            if (diff < bestDiff) {
+              bestDiff = diff;
+              nearestIdx = i;
+            }
+          }
+          const nextIdx =
+            e.code === "BracketLeft"
+              ? Math.max(0, nearestIdx - 1)
+              : Math.min(SPEED_OPTIONS.length - 1, nearestIdx + 1);
+          setPlaybackRate(SPEED_OPTIONS[nextIdx]);
+          return;
+        }
+      }
+
+      if (e.key !== "Tab" || dialogOpen) return;
 
       e.preventDefault();
       if (e.shiftKey) {
@@ -864,7 +1049,14 @@ export function PracticeWorkspace({
 
     window.addEventListener("keydown", handleGlobalKey);
     return () => window.removeEventListener("keydown", handleGlobalKey);
-  }, [goToSegment, handleReplay, segmentIndex]);
+  }, [
+    goToSegment,
+    handleReplay,
+    isZenMode,
+    playbackRate,
+    segmentIndex,
+    setPlaybackRate,
+  ]);
 
   useEffect(() => () => clearTimers(), [clearTimers]);
 
@@ -985,6 +1177,24 @@ export function PracticeWorkspace({
                 </span>
               </div>
 
+              <div
+                title={tWork("dailyGoalChip", {
+                  done: todaySegments,
+                  goal: dailyGoalSegments,
+                })}
+                className={cn(
+                  "flex items-center gap-1 rounded-xl border px-2.5 py-1.5 text-xs font-semibold",
+                  todaySegments >= dailyGoalSegments
+                    ? "border-[var(--typing-correct)]/40 bg-[var(--typing-correct)]/10 text-[var(--typing-correct)]"
+                    : "border-border bg-page text-secondary"
+                )}
+              >
+                <Flame className="h-3.5 w-3.5 text-orange-500" />
+                <span className="font-mono ltr-isolate">
+                  {todaySegments}/{dailyGoalSegments}
+                </span>
+              </div>
+
               <button
                 type="button"
                 data-tour="switch-video"
@@ -1065,6 +1275,22 @@ export function PracticeWorkspace({
                     ? tHome("hideTranslation")
                     : tHome("showTranslation")}
                 </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setIsZenMode((z) => !z)}
+                title={`${tWork("zen")} (Alt+Z)`}
+                aria-pressed={isZenMode}
+                className={cn(
+                  "inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-semibold transition-colors",
+                  isZenMode
+                    ? "border-accent bg-accent-soft text-accent"
+                    : "border-border bg-page text-secondary hover:border-border-strong hover:text-primary"
+                )}
+              >
+                <Focus className="h-3.5 w-3.5" />
+                <span className="hidden xl:inline">{tWork("zen")}</span>
               </button>
             </div>
           </div>
@@ -1171,25 +1397,77 @@ export function PracticeWorkspace({
             )}
 
             {activeMode !== "watch" && (
-              <label className="flex items-center gap-1.5">
-                <span className="text-muted">{tTool("autoReplay")}:</span>
-                <select
-                  value={autoReplay}
-                  onChange={(e) =>
-                    setAutoReplay(Number(e.target.value) as AutoReplayInterval)
-                  }
-                  className="rounded-lg border border-border bg-page px-2 py-1 text-xs font-medium text-primary focus:border-accent focus:outline-none"
-                >
-                  {AUTO_REPLAY_OPTIONS.map((sec) => (
-                    <option key={sec} value={sec}>
-                      {sec === 0
-                        ? tTool("autoReplayOff")
-                        : tTool("autoReplaySeconds", { sec })}
-                    </option>
-                  ))}
-                </select>
-              </label>
+              <>
+                <label className="flex items-center gap-1.5">
+                  <span className="text-muted">{tTool("repeat")}:</span>
+                  <select
+                    value={segmentRepeatCount}
+                    onChange={(e) =>
+                      setSegmentRepeatCount(
+                        Number(e.target.value) as SegmentRepeatCount
+                      )
+                    }
+                    className="rounded-lg border border-border bg-page px-2 py-1 font-mono text-xs font-medium text-primary focus:border-accent focus:outline-none ltr-isolate"
+                  >
+                    {REPEAT_OPTIONS.map((count) => (
+                      <option key={count} value={count}>
+                        {count === 0 ? tTool("repeatInfinite") : `${count}×`}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
+                <label className="flex items-center gap-1.5">
+                  <span className="text-muted">{tTool("autoReplay")}:</span>
+                  <select
+                    value={autoReplay}
+                    onChange={(e) =>
+                      setAutoReplay(
+                        Number(e.target.value) as AutoReplayInterval
+                      )
+                    }
+                    className="rounded-lg border border-border bg-page px-2 py-1 text-xs font-medium text-primary focus:border-accent focus:outline-none"
+                  >
+                    {AUTO_REPLAY_OPTIONS.map((sec) => (
+                      <option key={sec} value={sec}>
+                        {sec === 0
+                          ? tTool("autoReplayOff")
+                          : tTool("autoReplaySeconds", { sec })}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </>
             )}
+
+            {activeMode !== "watch" &&
+              (mistakeIndices.length > 0 || reviewQueue !== null) && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (reviewQueue !== null) {
+                      setReviewState(null);
+                    } else {
+                      startMistakeReview();
+                    }
+                  }}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors",
+                    reviewQueue !== null
+                      ? "border-accent bg-accent-soft text-accent"
+                      : "border-amber-500/40 bg-amber-500/10 text-amber-600 hover:bg-amber-500/20 dark:text-amber-400"
+                  )}
+                >
+                  <Target className="h-3.5 w-3.5" />
+                  <span>
+                    {reviewQueue !== null
+                      ? tTool("exitReview")
+                      : tTool("practiceMistakes", {
+                          count: mistakeIndices.length,
+                        })}
+                  </span>
+                </button>
+              )}
 
             <label className="flex items-center gap-1.5">
               <span className="text-muted">{tTool("speed")}:</span>
@@ -1556,12 +1834,15 @@ export function PracticeWorkspace({
                     goToSegment(idx, false);
                     setExplainOpen(true);
                   }}
+                  onLookupWord={openLookup}
                 />
               ) : lessonCompleted ? (
                 <LessonCompleteCard
                   metrics={metrics}
                   totalLines={activeLesson.segments.length}
                   hasNextLesson={hasNextLesson}
+                  mistakeCount={mistakeIndices.length}
+                  onReviewMistakes={startMistakeReview}
                   onPracticeAgain={handleRestartLesson}
                   onNextLesson={() => {
                     if (nextLesson) {
@@ -1609,6 +1890,7 @@ export function PracticeWorkspace({
                           ? handleTypingHint
                           : undefined
                       }
+                      onLookupWord={(w) => openLookup(w, segmentIndex)}
                       variant={displayMode === "expand" ? "overlay" : "surface"}
                       enlarged={displayMode === "text-focus"}
                     />
@@ -1644,7 +1926,7 @@ export function PracticeWorkspace({
         </section>
 
         {/* Categorized Quick Lesson Switcher */}
-        <section className="space-y-3">
+        <section data-zen-hide className="space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-bold text-primary">
               {tHome("starterLessons")} ({allSummaries.length})
@@ -1728,6 +2010,33 @@ export function PracticeWorkspace({
         onClose={() => setImportOpen(false)}
         onCreated={(lessonId) => router.push(`/?lesson=${lessonId}`)}
       />
+
+      {/* Instant Word Dictionary & Vocab Save Popover */}
+      <WordLookupPopover
+        target={lookupTarget}
+        onClose={() => {
+          setLookupTarget(null);
+          setFocusSignal((n) => n + 1);
+        }}
+        onAskAi={() => {
+          if (lookupTarget) {
+            goToSegment(lookupTarget.segmentIndex, false);
+          }
+          setExplainOpen(true);
+        }}
+      />
+
+      {/* Floating Exit Zen Pill */}
+      {isZenMode && (
+        <button
+          type="button"
+          onClick={() => setIsZenMode(false)}
+          className="animate-kt-fade fixed end-4 top-4 z-50 inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-border-strong bg-surface/95 px-3.5 py-1.5 text-xs font-semibold text-primary shadow-lg backdrop-blur-md transition-colors hover:border-accent hover:text-accent"
+        >
+          <X className="h-3.5 w-3.5" />
+          <span>{tWork("exitZen")}</span>
+        </button>
+      )}
     </>
   );
 }

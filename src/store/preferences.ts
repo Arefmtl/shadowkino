@@ -28,6 +28,7 @@ export type AiProviderType = (typeof AI_PROVIDERS)[number];
 export type AccentColor = (typeof ACCENT_COLORS)[number];
 export type ThemeMode = "light" | "dark" | "system";
 export type AutoReplayInterval = 0 | 2 | 5 | 10;
+export type SegmentRepeatCount = 0 | 1 | 2 | 3;
 
 export interface PreferencesData {
   theme: ThemeMode;
@@ -49,6 +50,8 @@ export interface PreferencesData {
   aiApiKey: string;
   aiModel: string;
   aiBaseUrl: string;
+  segmentRepeatCount: SegmentRepeatCount;
+  dailyGoalSegments: number;
 }
 
 export interface PreferencesState extends PreferencesData {
@@ -71,6 +74,8 @@ export interface PreferencesState extends PreferencesData {
   setAiApiKey: (key: string) => void;
   setAiModel: (model: string) => void;
   setAiBaseUrl: (url: string) => void;
+  setSegmentRepeatCount: (count: SegmentRepeatCount) => void;
+  setDailyGoalSegments: (count: number) => void;
   hydratePreferences: (prefs: Partial<PreferencesData>) => void;
   resetPreferences: () => void;
 }
@@ -95,6 +100,8 @@ export const DEFAULT_PREFERENCES: PreferencesData = {
   aiApiKey: "",
   aiModel: "",
   aiBaseUrl: "http://localhost:11434/v1",
+  segmentRepeatCount: 1,
+  dailyGoalSegments: 10,
 };
 
 function syncDomSnapshot(key: string, value: string): void {
@@ -153,6 +160,11 @@ export const usePreferencesStore = create<PreferencesState>()(
       setAiApiKey: (aiApiKey) => set({ aiApiKey }),
       setAiModel: (aiModel) => set({ aiModel }),
       setAiBaseUrl: (aiBaseUrl) => set({ aiBaseUrl }),
+      setSegmentRepeatCount: (segmentRepeatCount) => set({ segmentRepeatCount }),
+      setDailyGoalSegments: (dailyGoalSegments) =>
+        set({
+          dailyGoalSegments: Math.max(1, Math.min(500, Math.round(dailyGoalSegments))),
+        }),
       hydratePreferences: (prefs) => {
         if (prefs.theme) syncDomSnapshot("kinotype:theme", prefs.theme);
         if (prefs.accent) syncDomSnapshot("kinotype:accent", prefs.accent);
@@ -189,6 +201,8 @@ export const usePreferencesStore = create<PreferencesState>()(
         aiApiKey: state.aiApiKey,
         aiModel: state.aiModel,
         aiBaseUrl: state.aiBaseUrl,
+        segmentRepeatCount: state.segmentRepeatCount,
+        dailyGoalSegments: state.dailyGoalSegments,
       }),
       merge: (persistedState, currentState) => {
         const raw = (persistedState as (Omit<Partial<PreferencesData>, "displayMode"> & {
@@ -230,5 +244,7 @@ export function getPreferencesSnapshot(): PreferencesData {
     aiApiKey: s.aiApiKey,
     aiModel: s.aiModel,
     aiBaseUrl: s.aiBaseUrl,
+    segmentRepeatCount: s.segmentRepeatCount,
+    dailyGoalSegments: s.dailyGoalSegments,
   };
 }

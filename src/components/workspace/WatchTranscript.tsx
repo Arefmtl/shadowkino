@@ -12,6 +12,7 @@ interface WatchTranscriptProps {
   showTranslation: boolean;
   onSelectSegment: (index: number) => void;
   onExplainSegment: (index: number) => void;
+  onLookupWord?: (word: string, segmentIndex: number) => void;
 }
 
 function formatTime(sec: number): string {
@@ -25,6 +26,7 @@ export function WatchTranscript({
   showTranslation,
   onSelectSegment,
   onExplainSegment,
+  onLookupWord,
 }: WatchTranscriptProps) {
   const t = useTranslations("watchMode");
   const itemRefs = useRef<Array<HTMLDivElement | null>>([]);
@@ -60,12 +62,12 @@ export function WatchTranscript({
               )}
             >
               <div className="flex items-start justify-between gap-3">
-                <button
-                  type="button"
-                  onClick={() => onSelectSegment(index)}
-                  className="flex-1 space-y-1.5 text-start"
-                >
-                  <div className="flex items-center gap-2">
+                <div className="flex-1 space-y-1.5">
+                  <button
+                    type="button"
+                    onClick={() => onSelectSegment(index)}
+                    className="flex items-center gap-2 text-start"
+                  >
                     <span
                       className={cn(
                         "rounded-md px-1.5 py-0.5 font-mono text-[11px] font-semibold ltr-isolate",
@@ -79,24 +81,49 @@ export function WatchTranscript({
                     <span className="text-[11px] text-muted">
                       #{index + 1}
                     </span>
-                  </div>
+                  </button>
 
                   <p
                     dir="ltr"
-                    className="ltr-isolate text-left font-en text-sm font-semibold leading-relaxed text-primary sm:text-base"
+                    onClick={() => onSelectSegment(index)}
+                    className="ltr-isolate cursor-pointer text-left font-en text-sm font-semibold leading-relaxed text-primary sm:text-base"
                   >
-                    {segment.text}
+                    {segment.text.split(/(\s+)/).map((part, partIdx) =>
+                      part.trim() && onLookupWord ? (
+                        <span
+                          key={partIdx}
+                          role="button"
+                          tabIndex={0}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            onLookupWord(part, index);
+                          }}
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter") {
+                              e.stopPropagation();
+                              onLookupWord(part, index);
+                            }
+                          }}
+                          className="rounded-sm underline decoration-transparent decoration-dotted underline-offset-4 transition-colors hover:bg-accent-soft hover:decoration-accent focus-visible:bg-accent-soft"
+                        >
+                          {part}
+                        </span>
+                      ) : (
+                        <span key={partIdx}>{part}</span>
+                      )
+                    )}
                   </p>
 
                   {showTranslation && segment.translations.fa.trim().length > 0 && (
                     <p
                       dir="rtl"
-                      className="font-fa text-right text-xs leading-relaxed text-secondary sm:text-sm"
+                      onClick={() => onSelectSegment(index)}
+                      className="cursor-pointer font-fa text-right text-xs leading-relaxed text-secondary sm:text-sm"
                     >
                       {segment.translations.fa}
                     </p>
                   )}
-                </button>
+                </div>
 
                 <button
                   type="button"

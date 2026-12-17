@@ -2,6 +2,7 @@
 
 import {
   BarChart3,
+  BookMarked,
   BookOpen,
   Info,
   Languages,
@@ -38,6 +39,7 @@ export function Header() {
   const navLinks = [
     { href: "/", label: t("practice"), icon: PlayCircle },
     { href: "/library", label: t("library"), icon: BookOpen },
+    { href: "/vocab", label: t("vocab"), icon: BookMarked },
     { href: "/progress", label: t("progress"), icon: BarChart3 },
     { href: "/about", label: t("about"), icon: Info },
   ];
@@ -123,7 +125,7 @@ export function Header() {
         data-tour="nav-mobile"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
       >
-        <ul className="mx-auto grid max-w-md grid-cols-4">
+        <ul className="mx-auto grid max-w-md grid-cols-5">
           {navLinks.map(({ href, label, icon: Icon }) => {
             const active =
               href === "/" ? pathname === "/" : pathname.startsWith(href);

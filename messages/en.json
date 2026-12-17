@@ -13,7 +13,8 @@
     "switchLanguage": "Switch language",
     "toggleTheme": "Toggle theme",
     "developer": "Developer",
-    "mobileNav": "Main navigation"
+    "mobileNav": "Main navigation",
+    "vocab": "Vocabulary"
   },
   "home": {
     "segmentLabel": "Line {current} of {total}",
@@ -271,7 +272,10 @@
     "legendCorrect": "Clean",
     "legendError": "Error",
     "legendCorrected": "Corrected",
-    "loadingLesson": "Loading lesson..."
+    "loadingLesson": "Loading lesson...",
+    "zen": "Zen Mode",
+    "exitZen": "Exit Zen (Esc)",
+    "dailyGoalChip": "Today: {done} / {goal} lines"
   },
   "displayModes": {
     "label": "Display mode",
@@ -291,7 +295,11 @@
     "autoReplay": "Auto replay",
     "autoReplayOff": "Off",
     "autoReplaySeconds": "Every {sec}s",
-    "speed": "Speed"
+    "speed": "Speed",
+    "repeat": "Repeat",
+    "repeatInfinite": "∞ Loop",
+    "exitReview": "Exit Mistake Review",
+    "practiceMistakes": "Mistakes ({count})"
   },
   "watchMode": {
     "title": "Interactive Transcript",
@@ -304,7 +312,8 @@
     "linesCompleted": "Lines completed",
     "elapsed": "Elapsed time",
     "practiceAgain": "Practice Again",
-    "nextLesson": "Next Lesson"
+    "nextLesson": "Next Lesson",
+    "practiceMistakes": "Practice Mistakes ({count})"
   },
   "customLesson": {
     "addButton": "Add My Video",
@@ -587,5 +596,64 @@
         "desc": "Library has every lesson, Progress tracks your WPM and accuracy, and About has the full guide. You can replay this tour any time from Settings."
       }
     }
+  },
+  "dailyGoal": {
+    "title": "Daily Goal",
+    "help": "Target number of completed lines per day for your streak and heatmap."
+  },
+  "lookup": {
+    "title": "Word Lookup",
+    "close": "Close",
+    "pronounce": "Pronounce word",
+    "loading": "Looking up definition...",
+    "notFound": "No dictionary definition found for this word, but you can still save it with your own note.",
+    "context": "Context sentence",
+    "noteLabel": "Personal note / Persian meaning (optional)",
+    "notePlaceholder": "Write a short meaning or reminder...",
+    "askAi": "Ask AI",
+    "save": "Save to Vocabulary",
+    "saved": "Saved in Vocabulary"
+  },
+  "vocab": {
+    "title": "Vocabulary Vault & SRS Review",
+    "subtitle": "Words saved from video lessons, scheduled with SM-2 spaced repetition so you review them right before forgetting.",
+    "filterDue": "Due Today",
+    "filterAll": "All Words",
+    "filterMastered": "Mastered",
+    "again": "Again",
+    "hard": "Hard",
+    "good": "Good",
+    "easy": "Easy",
+    "remaining": "{count} remaining",
+    "endSession": "End session",
+    "showAnswer": "Show Answer",
+    "sessionDone": "Review complete! {count} words reviewed.",
+    "backToList": "Back to word list",
+    "startReview": "Start Review ({count})",
+    "searchPlaceholder": "Search saved words or notes...",
+    "addPlaceholder": "Add an English word...",
+    "add": "Add",
+    "pronounce": "Pronounce",
+    "remove": "Remove word",
+    "openInLesson": "Open in lesson",
+    "statusMastered": "Mastered",
+    "statusDue": "Due",
+    "statusLearning": "Learning",
+    "emptyAll": "No saved words yet. Click any word while watching or practicing to look it up and save it here.",
+    "emptyFilter": "No words match this filter.",
+    "startPractice": "Start Practicing"
+  },
+  "activity": {
+    "title": "12-Week Activity",
+    "currentStreak": "Current Streak",
+    "longestStreak": "Longest Streak",
+    "todayGoal": "Today's Goal",
+    "days": "{count} days",
+    "goalReached": "Daily goal reached!",
+    "goalHint": "Keep typing to reach your daily goal.",
+    "activeDays": "{count} active days",
+    "tooltip": "{date}: {segments} lines, {sessions} sessions",
+    "less": "Less",
+    "more": "More"
   }
 }

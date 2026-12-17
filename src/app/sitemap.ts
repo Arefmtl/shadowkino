@@ -7,6 +7,7 @@ const ROUTE_CONFIG = [
   { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/developer", priority: 0.5, changeFrequency: "monthly" as const },
   { path: "/progress", priority: 0.6, changeFrequency: "monthly" as const },
+  { path: "/vocab", priority: 0.6, changeFrequency: "monthly" as const },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

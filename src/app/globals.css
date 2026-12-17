@@ -354,3 +354,14 @@ html[dir="rtl"] .animate-kt-drawer-end {
 .kt-tour .driver-popover-arrow-side-bottom.driver-popover-arrow {
   border-bottom-color: var(--bg-surface);
 }
+
+/* Zen mode: hide site chrome so the practice stage fills the screen. */
+html[data-zen="true"] body > header,
+html[data-zen="true"] body > footer,
+html[data-zen="true"] body > nav[data-tour="nav-mobile"],
+html[data-zen="true"] [data-zen-hide] {
+  display: none !important;
+}
+html[data-zen="true"] body {
+  padding-bottom: 0 !important;
+}

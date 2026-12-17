@@ -54,6 +54,45 @@ export interface MediaBlobRecord {
   savedAt: number;
 }
 
+export interface VocabRecord {
+  /** Normalized lowercase word (primary key). */
+  id: string;
+  word: string;
+  phonetic: string;
+  partOfSpeech: string;
+  definition: string;
+  noteFa: string;
+  contextSentence: string;
+  lessonId: string;
+  lessonTitle: string;
+  segmentIndex: number;
+  addedAt: number;
+  reps: number;
+  intervalDays: number;
+  easeFactor: number;
+  lapses: number;
+  dueAt: number;
+}
+
+export interface MistakeRecord {
+  /** `${lessonId}:${segmentIndex}` */
+  key: string;
+  lessonId: string;
+  segmentIndex: number;
+  sentence: string;
+  wrongCount: number;
+  hintCount: number;
+  updatedAt: number;
+}
+
+export interface ActivityRecord {
+  /** Local calendar day, `YYYY-MM-DD`. */
+  dateKey: string;
+  /** Segments completed that day. */
+  segments: number;
+  updatedAt: number;
+}
+
 export class KinoTypeDB extends Dexie {
   favorites!: EntityTable<FavoriteRecord, "lessonId">;
   progress!: EntityTable<LessonProgressRecord, "lessonId">;
@@ -61,6 +100,9 @@ export class KinoTypeDB extends Dexie {
   aiCache!: EntityTable<AiCacheRecord, "key">;
   customLessons!: EntityTable<CustomLessonRecord, "id">;
   mediaBlobs!: EntityTable<MediaBlobRecord, "lessonId">;
+  vocab!: EntityTable<VocabRecord, "id">;
+  mistakes!: EntityTable<MistakeRecord, "key">;
+  activity!: EntityTable<ActivityRecord, "dateKey">;
 
   constructor(name = "kinotype-db") {
     super(name);
@@ -77,6 +119,17 @@ export class KinoTypeDB extends Dexie {
       aiCache: "key, createdAt",
       customLessons: "id, createdAt, updatedAt",
       mediaBlobs: "lessonId, savedAt",
+    });
+    this.version(3).stores({
+      favorites: "lessonId, addedAt",
+      progress: "lessonId, updatedAt",
+      sessions: "++id, lessonId, completedAt",
+      aiCache: "key, createdAt",
+      customLessons: "id, createdAt, updatedAt",
+      mediaBlobs: "lessonId, savedAt",
+      vocab: "id, lessonId, dueAt, addedAt",
+      mistakes: "key, lessonId, updatedAt",
+      activity: "dateKey, updatedAt",
     });
   }
 }

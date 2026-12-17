@@ -13,7 +13,8 @@
     "switchLanguage": "تغییر زبان",
     "toggleTheme": "تغییر پوسته",
     "developer": "توسعه‌دهنده",
-    "mobileNav": "ناوبری اصلی"
+    "mobileNav": "ناوبری اصلی",
+    "vocab": "بانک لغات"
   },
   "home": {
     "segmentLabel": "جمله {current} از {total}",
@@ -271,7 +272,10 @@
     "legendCorrect": "درست",
     "legendError": "خطا",
     "legendCorrected": "اصلاح‌شده",
-    "loadingLesson": "در حال بارگذاری درس..."
+    "loadingLesson": "در حال بارگذاری درس...",
+    "zen": "حالت تمرکز",
+    "exitZen": "خروج از تمرکز (Esc)",
+    "dailyGoalChip": "امروز: {done} از {goal} خط"
   },
   "displayModes": {
     "label": "نحوه نمایش",
@@ -291,7 +295,11 @@
     "autoReplay": "تکرار خودکار",
     "autoReplayOff": "خاموش",
     "autoReplaySeconds": "هر {sec} ثانیه",
-    "speed": "سرعت پخش"
+    "speed": "سرعت پخش",
+    "repeat": "تکرار خط",
+    "repeatInfinite": "∞ تکرار مداوم",
+    "exitReview": "خروج از مرور خطاها",
+    "practiceMistakes": "جملات غلط ({count})"
   },
   "watchMode": {
     "title": "متن کامل ویدیو",
@@ -304,7 +312,8 @@
     "linesCompleted": "جملات تکمیل‌شده",
     "elapsed": "زمان تمرین",
     "practiceAgain": "تمرین مجدد همین درس",
-    "nextLesson": "رفتن به درس بعدی"
+    "nextLesson": "رفتن به درس بعدی",
+    "practiceMistakes": "تمرین جملات غلط ({count})"
   },
   "customLesson": {
     "addButton": "ویدیوی من +",
@@ -587,5 +596,64 @@
         "desc": "«کتابخانه» همه‌ی درس‌ها را دارد، «پیشرفت» سرعت و دقت شما را ثبت می‌کند و «درباره» راهنمای کامل است. هر زمان از تنظیمات می‌توانید این تور را دوباره ببینید."
       }
     }
+  },
+  "dailyGoal": {
+    "title": "هدف روزانه",
+    "help": "تعداد خط هدف در هر روز برای محاسبه استریک و نمودار فعالیت."
+  },
+  "lookup": {
+    "title": "دیکشنری آنی",
+    "close": "بستن",
+    "pronounce": "تلفظ کلمه",
+    "loading": "در حال جستجوی معنی...",
+    "notFound": "تعریفی در دیکشنری پیدا نشد، اما همچنان می‌توانید با یادداشت خودتان ذخیره‌اش کنید.",
+    "context": "جمله مرجع",
+    "noteLabel": "یادداشت شخصی / معنی فارسی (اختیاری)",
+    "notePlaceholder": "معنی کوتاه یا نکته یادآور بنویسید...",
+    "askAi": "توضیح با هوش مصنوعی",
+    "save": "ذخیره در بانک لغات",
+    "saved": "ذخیره شد در بانک لغات"
+  },
+  "vocab": {
+    "title": "بانک لغات و مرور هوشمند",
+    "subtitle": "لغاتی که از دل ویدیوها ذخیره کرده‌اید، با الگوریتم تکرار فاصله‌دار SM-2 زمان‌بندی می‌شوند تا درست قبل از فراموشی مرور شوند.",
+    "filterDue": "سررسید امروز",
+    "filterAll": "همه لغات",
+    "filterMastered": "تسلط کامل",
+    "again": "دوباره",
+    "hard": "سخت",
+    "good": "خوب",
+    "easy": "آسان",
+    "remaining": "{count} مورد باقی‌مانده",
+    "endSession": "پایان مرور",
+    "showAnswer": "نمایش پاسخ",
+    "sessionDone": "مرور تمام شد! {count} لغت مرور گردید.",
+    "backToList": "بازگشت به لیست لغات",
+    "startReview": "شروع مرور ({count})",
+    "searchPlaceholder": "جستجو در لغات یا یادداشت‌ها...",
+    "addPlaceholder": "افزودن کلمه انگلیسی...",
+    "add": "افزودن",
+    "pronounce": "تلفظ",
+    "remove": "حذف کلمه",
+    "openInLesson": "مشاهده در درس",
+    "statusMastered": "تسلط کامل",
+    "statusDue": "نیاز به مرور",
+    "statusLearning": "در حال یادگیری",
+    "emptyAll": "هنوز لغتی ذخیره نشده است. هنگام تماشا یا تمرین، روی هر کلمه کلیک کنید تا معنی‌اش را ببینید و اینجا ذخیره شود.",
+    "emptyFilter": "لغتی با این فیلتر پیدا نشد.",
+    "startPractice": "شروع تمرین"
+  },
+  "activity": {
+    "title": "تقویم فعالیت ۱۲ هفته اخیر",
+    "currentStreak": "استریک فعلی",
+    "longestStreak": "بیشترین استریک",
+    "todayGoal": "هدف امروز",
+    "days": "{count} روز",
+    "goalReached": "هدف امروز کامل شد!",
+    "goalHint": "برای رسیدن به هدف روزانه به تمرین ادامه دهید.",
+    "activeDays": "{count} روز فعال",
+    "tooltip": "{date}: {segments} خط، {sessions} جلسه",
+    "less": "کمتر",
+    "more": "بیشتر"
   }
 }

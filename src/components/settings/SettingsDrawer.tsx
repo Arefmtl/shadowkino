@@ -78,6 +78,7 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
   const tTts = useTranslations("tts");
   const tAi = useTranslations("aiExplain");
   const tTour = useTranslations("tour");
+  const tGoal = useTranslations("dailyGoal");
 
   const locale = useLocale() as AppLocale;
   const router = useRouter();
@@ -95,6 +96,10 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
   const aiApiKey = usePreferencesStore((s) => s.aiApiKey);
   const aiModel = usePreferencesStore((s) => s.aiModel);
   const aiBaseUrl = usePreferencesStore((s) => s.aiBaseUrl);
+  const dailyGoalSegments = usePreferencesStore((s) => s.dailyGoalSegments);
+  const setDailyGoalSegments = usePreferencesStore(
+    (s) => s.setDailyGoalSegments
+  );
   const setTheme = usePreferencesStore((s) => s.setTheme);
   const setAccent = usePreferencesStore((s) => s.setAccent);
   const setPracticeFont = usePreferencesStore((s) => s.setPracticeFont);
@@ -321,6 +326,33 @@ export function SettingsDrawer({ open, onClose }: SettingsDrawerProps) {
                 >
                   <Icon className="h-4 w-4" />
                   <span>{label}</span>
+                </button>
+              ))}
+            </div>
+          </section>
+
+          {/* Daily Goal */}
+          <section className="space-y-2.5">
+            <div>
+              <h3 className="text-sm font-semibold text-primary">
+                {tGoal("title")}
+              </h3>
+              <p className="text-xs text-muted">{tGoal("help")}</p>
+            </div>
+            <div className="grid grid-cols-5 gap-2">
+              {[5, 10, 15, 20, 30].map((goal) => (
+                <button
+                  key={goal}
+                  type="button"
+                  onClick={() => setDailyGoalSegments(goal)}
+                  className={cn(
+                    "rounded-xl border px-2 py-2 font-mono text-xs font-semibold transition-all",
+                    dailyGoalSegments === goal
+                      ? "border-accent bg-accent-soft text-accent"
+                      : "border-border bg-page text-secondary hover:border-border-strong"
+                  )}
+                >
+                  {goal}
                 </button>
               ))}
             </div>

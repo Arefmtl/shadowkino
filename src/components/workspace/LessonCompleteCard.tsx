@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Award, RotateCcw } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, RotateCcw, Target } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import type { TypingMetrics } from "@/core/typing-engine";
 import type { AppLocale } from "@/i18n/routing";
@@ -9,6 +9,8 @@ interface LessonCompleteCardProps {
   metrics: TypingMetrics;
   totalLines: number;
   hasNextLesson: boolean;
+  mistakeCount?: number;
+  onReviewMistakes?: () => void;
   onPracticeAgain: () => void;
   onNextLesson: () => void;
 }
@@ -24,6 +26,8 @@ export function LessonCompleteCard({
   metrics,
   totalLines,
   hasNextLesson,
+  mistakeCount = 0,
+  onReviewMistakes,
   onPracticeAgain,
   onNextLesson,
 }: LessonCompleteCardProps) {
@@ -69,6 +73,16 @@ export function LessonCompleteCard({
       </p>
 
       <div className="flex flex-wrap items-center justify-center gap-3">
+        {mistakeCount > 0 && onReviewMistakes && (
+          <button
+            type="button"
+            onClick={onReviewMistakes}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-xs font-semibold text-amber-600 transition-colors hover:bg-amber-500/20 dark:text-amber-400"
+          >
+            <Target className="h-3.5 w-3.5" />
+            <span>{t("practiceMistakes", { count: mistakeCount })}</span>
+          </button>
+        )}
         <button
           type="button"
           onClick={onPracticeAgain}

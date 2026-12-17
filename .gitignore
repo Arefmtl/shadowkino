@@ -37,6 +37,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# knowledge graph (local code intelligence)
+/graphify-out/
+/.codebase-memory/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

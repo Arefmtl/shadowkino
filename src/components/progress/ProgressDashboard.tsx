@@ -4,16 +4,20 @@ import { liveQuery } from "dexie";
 import { Award, BarChart3, Clock, Flame, Play, Target } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useState } from "react";
+import { ActivityHeatmap } from "@/components/progress/ActivityHeatmap";
 import { LessonThumbnail } from "@/components/ui/LessonThumbnail";
 import { LevelBadge } from "@/components/ui/LevelBadge";
+import { computeActivityStats } from "@/core/progress/activity";
 import type { LessonSummary } from "@/core/types/lesson";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import {
+  type ActivityRecord,
   getDb,
   type LessonProgressRecord,
   type PracticeSessionRecord,
 } from "@/store/db";
+import { usePreferencesStore } from "@/store/preferences";
 import { useCustomLessons } from "@/store/useCustomLessons";
 
 interface ProgressDashboardProps {
@@ -41,6 +45,12 @@ export function ProgressDashboard({ lessons }: ProgressDashboardProps) {
     LessonProgressRecord[]
   >([]);
   const [sessions, setSessions] = useState<PracticeSessionRecord[]>([]);
+  const [activityData, setActivityData] = useState<{
+    activity: ActivityRecord[];
+    sessionTimes: { completedAt: number }[];
+    nowMs: number;
+  }>({ activity: [], sessionTimes: [], nowMs: 0 });
+  const dailyGoalSegments = usePreferencesStore((s) => s.dailyGoalSegments);
 
   useEffect(() => {
     const db = getDb();
@@ -61,6 +71,40 @@ export function ProgressDashboard({ lessons }: ProgressDashboardProps) {
       subSessions.unsubscribe();
     };
   }, []);
+
+  useEffect(() => {
+    const db = getDb();
+    if (!db) return;
+    const sub = liveQuery(async () => ({
+      activity: await db.activity.toArray(),
+      sessionTimes: (await db.sessions.toArray()).map((s) => ({
+        completedAt: s.completedAt,
+      })),
+    })).subscribe({
+      next: (data) => setActivityData({ ...data, nowMs: Date.now() }),
+    });
+    return () => sub.unsubscribe();
+  }, []);
+
+  const activityStats = useMemo(
+    () =>
+      activityData.nowMs > 0
+        ? computeActivityStats(
+            activityData.activity,
+            activityData.sessionTimes,
+            dailyGoalSegments,
+            activityData.nowMs
+          )
+        : {
+            currentStreak: 0,
+            longestStreak: 0,
+            todaySegments: 0,
+            todayGoalPct: 0,
+            totalActiveDays: 0,
+            weeks: [],
+          },
+    [activityData, dailyGoalSegments]
+  );
 
   const progressByLesson = useMemo(() => {
     const map = new Map<string, LessonProgressRecord>();
@@ -131,6 +175,9 @@ export function ProgressDashboard({ lessons }: ProgressDashboardProps) {
           {t("subtitle")}
         </p>
       </div>
+
+      {/* Streak, daily goal & activity heatmap */}
+      <ActivityHeatmap stats={activityStats} dailyGoal={dailyGoalSegments} />
 
       {/* Summary Stats */}
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

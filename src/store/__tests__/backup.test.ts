@@ -53,6 +53,39 @@ describe("local backup round-trip", () => {
       payloadJson: '{"chunks":[]}',
       createdAt: 4000,
     });
+    await db.vocab.put({
+      id: "serendipity",
+      word: "serendipity",
+      phonetic: "/ˌsɛrənˈdɪpɪti/",
+      partOfSpeech: "noun",
+      definition: "A happy accident.",
+      noteFa: "اتفاق خوشایند",
+      contextSentence: "It was pure serendipity.",
+      lessonId: "boom-de-yada",
+      lessonTitle: "Boom",
+      segmentIndex: 2,
+      addedAt: 5000,
+      reps: 2,
+      intervalDays: 6,
+      easeFactor: 2.5,
+      lapses: 0,
+      dueAt: 6000,
+    });
+    await db.mistakes.put({
+      key: "boom-de-yada:2",
+      lessonId: "boom-de-yada",
+      segmentIndex: 2,
+      sentence: "It was pure serendipity.",
+      wrongCount: 3,
+      hintCount: 1,
+      updatedAt: 7000,
+    });
+
+    await db.activity.put({
+      dateKey: "2026-12-16",
+      segments: 7,
+      updatedAt: 8000,
+    });
 
     const json = await exportBackup(db, prefs);
 
@@ -61,6 +94,9 @@ describe("local backup round-trip", () => {
     expect(await db.progress.count()).toBe(0);
     expect(await db.sessions.count()).toBe(0);
     expect(await db.aiCache.count()).toBe(0);
+    expect(await db.vocab.count()).toBe(0);
+    expect(await db.mistakes.count()).toBe(0);
+    expect(await db.activity.count()).toBe(0);
 
     const restored = await importBackup(db, json);
     // The API key must never be written to backup files.
@@ -71,12 +107,18 @@ describe("local backup round-trip", () => {
       progress: 1,
       sessions: 1,
       aiCache: 1,
+      vocab: 1,
+      mistakes: 1,
+      activity: 1,
     });
 
     expect((await db.favorites.get("boom-de-yada"))?.addedAt).toBe(1000);
     expect((await db.progress.get("boom-de-yada"))?.bestWpm).toBe(68);
     expect(await db.sessions.count()).toBe(1);
     expect((await db.aiCache.get("boom-de-yada:1:fa"))?.locale).toBe("fa");
+    expect((await db.vocab.get("serendipity"))?.noteFa).toBe("اتفاق خوشایند");
+    expect((await db.mistakes.get("boom-de-yada:2"))?.wrongCount).toBe(3);
+    expect((await db.activity.get("2026-12-16"))?.segments).toBe(7);
   });
 
   it("rejects malformed JSON or invalid schema versions", async () => {
@@ -110,5 +152,10 @@ describe("local backup round-trip", () => {
     const restored = await importBackup(db, JSON.stringify(legacyBackup));
     expect(restored.preferences.displayMode).toBe("wide");
     expect(restored.preferences.aiProvider).toBe("none");
+    expect(restored.preferences.segmentRepeatCount).toBe(1);
+    expect(restored.preferences.dailyGoalSegments).toBe(10);
+    expect(restored.counts.vocab).toBe(0);
+    expect(restored.counts.mistakes).toBe(0);
+    expect(restored.counts.activity).toBe(0);
   });
 });
