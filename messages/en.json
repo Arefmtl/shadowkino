@@ -569,7 +569,7 @@
       },
       "practice": {
         "title": "Your practice area",
-        "desc": "Type the current line here. Space commits a word, Tab replays the sentence, and Ctrl+H reveals a hint. Every letter gets instant colour feedback."
+        "desc": "Type the current line here and click any completed word for an instant dictionary definition and Vocabulary save. Space commits a word, Tab replays, and Ctrl+H reveals a hint."
       },
       "layouts": {
         "title": "Choose your layout",
@@ -593,9 +593,22 @@
       },
       "nav": {
         "title": "Find your way around",
-        "desc": "Library has every lesson, Progress tracks your WPM and accuracy, and About has the full guide. You can replay this tour any time from Settings."
+        "desc": "Browse all lessons in Library, review saved words with SM-2 in Vocabulary, track your 12-week heatmap in Progress, or replay this tour anytime from Settings or About."
+      },
+      "controls": {
+        "title": "Speed, Repeat & Mistake Review",
+        "desc": "Fine-tune playback speed (0.5×–1.5×), repeat each line automatically (1×, 2×, 3×, or ∞ loop), adjust subtitle sync, or jump into Mistake Review mode."
+      },
+      "zen": {
+        "title": "Distraction-free Zen Mode",
+        "desc": "Hide the header, footer, and extra panels with one click (or Alt+Z) so only the video and typing stage stay on screen."
+      },
+      "dailyGoal": {
+        "title": "Daily Goal & Streak",
+        "desc": "Track how many lines you completed toward today's goal. Customize your daily target in Settings and view your 12-week heatmap in Progress."
       }
-    }
+    },
+    "skip": "Skip"
   },
   "dailyGoal": {
     "title": "Daily Goal",

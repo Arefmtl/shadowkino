@@ -6,31 +6,14 @@ import {
   TOUR_RESTART_EVENT,
   TOUR_SEEN_KEY,
 } from "@/components/onboarding/tour";
+import {
+  buildStepDescHtml,
+  buildStepTitleHtml,
+  TOUR_STEP_DEFS,
+} from "@/components/onboarding/tourVisuals";
 import { usePathname, useRouter } from "@/i18n/navigation";
 
 type Driver = ReturnType<typeof import("driver.js").driver>;
-
-interface StepDef {
-  key: string;
-  /** CSS selectors tried in order; the first visible one is used. No selector = centered popover. */
-  selectors?: string[];
-}
-
-const STEPS: StepDef[] = [
-  { key: "welcome" },
-  { key: "player", selectors: ['[data-tour="player"]'] },
-  { key: "modes", selectors: ['[data-tour="modes"]'] },
-  { key: "practice", selectors: ['[data-tour="practice"]'] },
-  { key: "layouts", selectors: ['[data-tour="layouts"]'] },
-  { key: "switchVideo", selectors: ['[data-tour="switch-video"]'] },
-  { key: "addVideo", selectors: ['[data-tour="add-video"]'] },
-  { key: "aiExplain", selectors: ['[data-tour="ai-explain"]'] },
-  { key: "settings", selectors: ['[data-tour="settings"]'] },
-  {
-    key: "nav",
-    selectors: ['[data-tour="nav-mobile"]', '[data-tour="nav-desktop"]'],
-  },
-];
 
 function findVisible(selectors: string[]): Element | null {
   for (const selector of selectors) {
@@ -92,10 +75,10 @@ export function OnboardingTour() {
       return;
     }
 
-    const steps = STEPS.flatMap(({ key, selectors }) => {
+    const steps = TOUR_STEP_DEFS.flatMap(({ key, selectors, chips }) => {
       const popover = {
-        title: t(`steps.${key}.title`),
-        description: t(`steps.${key}.desc`),
+        title: buildStepTitleHtml(key, t(`steps.${key}.title`)),
+        description: buildStepDescHtml(key, t(`steps.${key}.desc`), chips),
       };
       if (!selectors) return [{ popover }];
       const element = findVisible(selectors);
@@ -109,10 +92,12 @@ export function OnboardingTour() {
     }
 
     markTourSeen();
+    const skipLabel = t("skip");
     const instance = driver({
       steps,
       animate: true,
       smoothScroll: true,
+      allowClose: true,
       showProgress: true,
       progressText: t.raw("progress") as string,
       nextBtnText: t("next"),
@@ -123,6 +108,18 @@ export function OnboardingTour() {
       stagePadding: 8,
       stageRadius: 14,
       disableActiveInteraction: true,
+      onPopoverRender: (popover, { driver: activeDriver }) => {
+        if (!popover.footer.querySelector(".kt-tour-skip-btn")) {
+          const skipBtn = document.createElement("button");
+          skipBtn.type = "button";
+          skipBtn.className = "kt-tour-skip-btn";
+          skipBtn.textContent = skipLabel;
+          skipBtn.addEventListener("click", () => {
+            activeDriver.destroy();
+          });
+          popover.footer.prepend(skipBtn);
+        }
+      },
       onDestroyed: () => {
         runningRef.current = false;
         driverRef.current = null;

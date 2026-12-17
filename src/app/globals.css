@@ -269,7 +269,7 @@ html[dir="rtl"] .animate-kt-drawer-end {
 /* Onboarding tour (driver.js) — themed to match the app, RTL-aware */
 .driver-popover.kt-tour {
   min-width: 260px;
-  max-width: min(320px, calc(100vw - 24px));
+  max-width: min(370px, calc(100vw - 24px));
   padding: 18px;
   border: 1px solid var(--border-strong);
   border-radius: 18px;
@@ -364,4 +364,92 @@ html[data-zen="true"] [data-zen-hide] {
 }
 html[data-zen="true"] body {
   padding-bottom: 0 !important;
+}
+
+.kt-tour .driver-popover-footer {
+  flex-wrap: wrap;
+}
+.kt-tour-title-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.kt-tour-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.kt-tour-hero {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent-soft), var(--bg-page));
+  direction: ltr;
+  text-align: left;
+}
+.kt-tour-logo {
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+.kt-tour-hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.kt-tour-hero-name {
+  font-family: var(--font-en), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+.kt-tour-hero-accent {
+  color: var(--accent);
+}
+.kt-tour-hero-tag {
+  font-family: var(--font-en), system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.kt-tour-desc-text {
+  margin: 0;
+}
+.kt-tour-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  direction: ltr;
+}
+.kt-tour-chip {
+  padding: 2px 8px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+}
+.kt-tour .driver-popover-footer .kt-tour-skip-btn {
+  margin-inline-end: auto;
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-muted);
+  padding-inline: 8px;
+}
+.kt-tour .driver-popover-footer .kt-tour-skip-btn:hover {
+  border-color: var(--border-subtle);
+  background: var(--bg-page);
+  color: var(--text-primary);
 }

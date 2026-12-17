@@ -1178,6 +1178,7 @@ export function PracticeWorkspace({
               </div>
 
               <div
+                data-tour="daily-goal"
                 title={tWork("dailyGoalChip", {
                   done: todaySegments,
                   goal: dailyGoalSegments,
@@ -1279,6 +1280,7 @@ export function PracticeWorkspace({
 
               <button
                 type="button"
+                data-tour="zen"
                 onClick={() => setIsZenMode((z) => !z)}
                 title={`${tWork("zen")} (Alt+Z)`}
                 aria-pressed={isZenMode}
@@ -1349,7 +1351,10 @@ export function PracticeWorkspace({
           </div>
 
           {/* Practice Toolbar */}
-          <div className="no-scrollbar flex items-center gap-x-4 gap-y-2 overflow-x-auto border-b border-border bg-surface px-3.5 py-2 text-xs whitespace-nowrap sm:flex-wrap sm:overflow-visible sm:px-5">
+          <div
+            data-tour="controls"
+            className="no-scrollbar flex items-center gap-x-4 gap-y-2 overflow-x-auto border-b border-border bg-surface px-3.5 py-2 text-xs whitespace-nowrap sm:flex-wrap sm:overflow-visible sm:px-5"
+          >
             {activeMode === "type" && (
               <>
                 <label className="flex items-center gap-1.5">
