@@ -135,13 +135,13 @@ export function Header() {
                   href={href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[11px] font-medium transition-colors",
+                    "flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-1 text-[10px] font-medium transition-colors sm:text-[11px]",
                     active ? "text-accent" : "text-muted hover:text-primary"
                   )}
                 >
                   <span
                     className={cn(
-                      "inline-flex h-7 w-12 items-center justify-center rounded-full transition-colors",
+                      "inline-flex h-7 w-10 items-center justify-center rounded-full transition-colors sm:w-12",
                       active && "bg-accent-soft"
                     )}
                   >

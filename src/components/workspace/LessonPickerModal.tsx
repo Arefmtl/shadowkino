@@ -217,7 +217,7 @@ export function LessonPickerModal({
             ))}
           </div>
 
-          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
             <button
               type="button"
               onClick={() => setLevelFilter("all")}
@@ -228,7 +228,7 @@ export function LessonPickerModal({
                   : "border border-border bg-surface text-secondary hover:text-primary"
               )}
             >
-              {tLib("allLevels")}
+              {tLib("levelAll")}
             </button>
             {CEFR_LEVELS.map((lvl) => (
               <button

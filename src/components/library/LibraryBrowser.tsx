@@ -269,8 +269,9 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
 
         {/* Filter Bar */}
         <div className="space-y-3 rounded-2xl border border-border bg-surface p-4">
+          {/* Row 1: Primary Tabs & Search */}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div className="no-scrollbar flex items-center gap-2 overflow-x-auto pb-0.5 sm:overflow-visible sm:pb-0">
+            <div className="no-scrollbar flex items-center gap-2 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
               <button
                 type="button"
                 onClick={() => setTab("all")}
@@ -312,8 +313,7 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
               </button>
             </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <div className="relative flex-1 sm:w-64 sm:flex-none">
+            <div className="relative w-full sm:w-72 sm:shrink-0">
               <Search className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
               <input
                 type="search"
@@ -326,8 +326,11 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
                 className="w-full rounded-xl border border-border bg-page py-2 pe-3 ps-9 text-base text-primary placeholder:text-muted focus:border-accent focus:outline-none sm:text-xs"
               />
             </div>
+          </div>
 
-            <div className="no-scrollbar flex items-center gap-1 overflow-x-auto pb-0.5 sm:overflow-visible sm:pb-0">
+          {/* Row 2: CEFR Levels & Duration */}
+          <div className="flex flex-col gap-2 border-t border-border pt-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
               <button
                 type="button"
                 onClick={() => {
@@ -361,25 +364,24 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
                   {lvl} ({levelCounts.get(lvl) ?? 0})
                 </button>
               ))}
-
-              <select
-                value={durationFilter}
-                onChange={(e) => {
-                  setDurationFilter(e.target.value as DurationBucket);
-                  setVisibleCount(PAGE_SIZE);
-                }}
-                aria-label={t("durationAll")}
-                className="min-h-[36px] shrink-0 rounded-xl border border-border bg-page px-2.5 py-1.5 text-xs font-semibold text-primary focus:border-accent focus:outline-none"
-              >
-                <option value="all">{t("durationAll")}</option>
-                <option value="short">{t("durationShort")}</option>
-                <option value="medium">{t("durationMedium")}</option>
-                <option value="standard">{t("durationStandard")}</option>
-                <option value="long">{t("durationLong")}</option>
-              </select>
             </div>
+
+            <select
+              value={durationFilter}
+              onChange={(e) => {
+                setDurationFilter(e.target.value as DurationBucket);
+                setVisibleCount(PAGE_SIZE);
+              }}
+              aria-label={t("durationAll")}
+              className="min-h-[36px] self-start rounded-xl border border-border bg-page px-2.5 py-1.5 text-xs font-semibold text-primary focus:border-accent focus:outline-none sm:self-auto sm:shrink-0"
+            >
+              <option value="all">{t("durationAll")}</option>
+              <option value="short">{t("durationShort")}</option>
+              <option value="medium">{t("durationMedium")}</option>
+              <option value="standard">{t("durationStandard")}</option>
+              <option value="long">{t("durationLong")}</option>
+            </select>
           </div>
-        </div>
 
         {/* Category Pills */}
         <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto border-t border-border pt-3 pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
