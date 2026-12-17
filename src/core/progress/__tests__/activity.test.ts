@@ -84,4 +84,24 @@ describe("activity stats", () => {
     expect(intensityLevel(8, 10)).toBe(3);
     expect(intensityLevel(10, 10)).toBe(4);
   });
+
+  it("tracks streaks across a year boundary and deduplicates active days", () => {
+    const jan1 = new Date(2026, 0, 1, 12, 0, 0).getTime();
+    const dec31 = new Date(2025, 11, 31, 12, 0, 0).getTime();
+    const stats = computeActivityStats(
+      [
+        { dateKey: toLocalDateKey(jan1), segments: 3 },
+        { dateKey: toLocalDateKey(dec31), segments: 2 },
+      ],
+      [{ completedAt: jan1 }],
+      10,
+      jan1
+    );
+    expect(stats.currentStreak).toBe(2);
+    expect(stats.totalActiveDays).toBe(2);
+
+    const cells = stats.weeks.flat();
+    expect(cells.filter((c) => c.isToday)).toHaveLength(1);
+    expect(cells.some((c) => c.isFuture)).toBe(true);
+  });
 });
