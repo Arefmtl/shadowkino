@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-hour-of-code-congratulations-2",
+  "youtubeId": "xn2dCH1uAVI",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "A2",
+  "durationSec": 57,
+  "title": "Minecraft Hour of Code: Congratulations",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "minecraft",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 5.59,
+      "text": "Congratulations! You've learned to use computer science commands to bring the Minecraft world to life.",
+      "translations": {
+        "fa": "تبریک! شما استفاده از دستورات علم کامپیوتر را آموخته اید تا به جهان ماینکرافت حیات دهید"
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.63,
+      "end": 7.38,
+      "text": "You are the developer now.",
+      "translations": {
+        "fa": "شما اکنون برنامه نویس هستید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.42,
+      "end": 10.36,
+      "text": "You've unlocked all the commands and all the creatures.",
+      "translations": {
+        "fa": "شما قفل همه دستورات و همه موجودات را بازکردید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 10.4,
+      "end": 13.38,
+      "text": "You choose what happens.",
+      "translations": {
+        "fa": "شما انتخاب می کنید که چه اتفاقی بیفتد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 13.42,
+      "end": 17.02,
+      "text": "What do you want it to do?",
+      "translations": {
+        "fa": "می خواهید چه کار بکند؟"
+      }
+    },
+    {
+      "id": 6,
+      "start": 17.06,
+      "end": 21.43,
+      "text": "Okay, so we want it go and \"when night\" explode!",
+      "translations": {
+        "fa": "خوب، می خواهیم پیش برود و زمانی که شب منفجر می شود!"
+      }
+    },
+    {
+      "id": 7,
+      "start": 21.47,
+      "end": 25.19,
+      "text": "We're not going to collect ore we're going to collect sand!",
+      "translations": {
+        "fa": "نمی خواهیم سنگ معدن جمع کنیم می خواهیم شن جمع کنیم!"
+      }
+    },
+    {
+      "id": 8,
+      "start": 25.23,
+      "end": 28.19,
+      "text": "Forever drop... (singing) lemons and potatoes!",
+      "translations": {
+        "fa": "برای همیشه بینداز ... (آواز) لیمو و سیب زمینی!"
+      }
+    },
+    {
+      "id": 9,
+      "start": 28.23,
+      "end": 29.62,
+      "text": "Chicken bock!",
+      "translations": {
+        "fa": "بلوک مرغ!"
+      }
+    },
+    {
+      "id": 10,
+      "start": 33.06,
+      "end": 36.76,
+      "text": "When spawn, explode.",
+      "translations": {
+        "fa": "وقتی تخم منفجر می شود"
+      }
+    },
+    {
+      "id": 11,
+      "start": 36.8,
+      "end": 42.72,
+      "text": "I love zombies! We get to do more stuff. More stuff happens!",
+      "translations": {
+        "fa": "من زامبی ها را دوست دارم! ما کارهای بیشتری انجام می دهیم اتفاقات بیشتری می افتد!"
+      }
+    },
+    {
+      "id": 12,
+      "start": 42.76,
+      "end": 46.35,
+      "text": "When you're done making your game, choose share to get a link that you can share with",
+      "translations": {
+        "fa": "وقتی بازی خود را ساختید گزینه Share را انتخاب کنید تا بتوانید آن را"
+      }
+    }
+  ]
+}

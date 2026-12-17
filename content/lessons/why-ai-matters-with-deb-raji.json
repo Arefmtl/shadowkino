@@ -1,0 +1,126 @@
+{
+  "id": "why-ai-matters-with-deb-raji",
+  "youtubeId": "dWRnCXbUDgA",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 123,
+  "title": "Why AI Matters with Deb Raji",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "matters",
+    "raji",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.4,
+      "end": 7.72,
+      "text": "Over the years, I've come to realize how impactful and influential AI is as a technology.",
+      "translations": {
+        "fa": "طی سال‌ها متوجه شدم که هوش مصنوعی به‌عنوان یک فناوری چقدر تأثیرگذار و موثر است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.76,
+      "end": 14.92,
+      "text": "And it's so important to understand the different ways in which that technology works to make it less intimidating,",
+      "translations": {
+        "fa": "و خیلی مهم است که روش‌های متفاوتی که این فناوری کار می‌کند را درک کنیم تا آن را کمتر تهدید کننده نشان دهیم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.96,
+      "end": 19.08,
+      "text": "to make it clear that it's a series of human decisions that we can control.",
+      "translations": {
+        "fa": "و روشن کنیم که این‌ها فقط یک سری تصمیمات انسانی‌‌ست که قادریم کنترلش کنیم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.12,
+      "end": 26.6,
+      "text": "Rather than this futuristic, sci-fi, uncontrollable thing that is out of reach",
+      "translations": {
+        "fa": "نه یک چیز علمی‌تخیلی و آینده‌نگرانه‌ی غیرقابل کنترل که از لحاظ توان ما"
+      }
+    },
+    {
+      "id": 5,
+      "start": 26.64,
+      "end": 29.96,
+      "text": "in terms of us being able to change it.",
+      "translations": {
+        "fa": "برای تغییرش دور از دسترس باشد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 30,
+      "end": 31.69,
+      "text": "Where do you think you're going?",
+      "translations": {
+        "fa": "معلوم هست داری کجا می‌روی؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.73,
+      "end": 40.21,
+      "text": "Well i'mnot going that way So i think that there's a lot of benefit, there's a lot to gain from involving yourself",
+      "translations": {
+        "fa": "خب، من که آن طرفی نمی‌روم. به نظرم منافع زیاد و فواید بسیاری در مشارکت دادن خودمان و درک واقعی جزئیات"
+      }
+    },
+    {
+      "id": 8,
+      "start": 40.25,
+      "end": 48.6,
+      "text": "and really understanding the details of how this technology works. It's something that will influence your life",
+      "translations": {
+        "fa": "مشارکت دادن خودمان و درک واقعی جزئیات نحوه عملکرد این فناوری وجود دارد. چیزی‌ است که هم روی زندگی خودتان"
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.64,
+      "end": 53.8,
+      "text": "and the life of everyone that you love and the life of everyone around you. And that's why I would",
+      "translations": {
+        "fa": "روی زندگی خودتان و هم روی زندگی اطرافیانتان و همه کسانی که دوستشان دارید تاثیرگذار است. به همین دلیل است که من"
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.84,
+      "end": 59.4,
+      "text": "encourage young people, especially, to - even if they don't want to be an engineer,",
+      "translations": {
+        "fa": "به همین دلیل است که من خصوصاً جوان‌ها را تشویق می‌کنم تا حتی اگر نمی‌خواهند مهندس بشوند"
+      }
+    },
+    {
+      "id": 11,
+      "start": 59.44,
+      "end": 64.36,
+      "text": "and do it for the rest of their life - to really just properly engage in getting a",
+      "translations": {
+        "fa": "و تا آخر عمر این کار را انجام بدهند، واقعاً به درستی"
+      }
+    },
+    {
+      "id": 12,
+      "start": 65.04,
+      "end": 73.11,
+      "text": "sense, or an understanding, of the basics of what it means for the technology to work.",
+      "translations": {
+        "fa": "اهمیت اصول اولیه‌ی کارکرد این فناوری را درک کنند."
+      }
+    }
+  ]
+}

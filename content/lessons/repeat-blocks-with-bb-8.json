@@ -1,0 +1,72 @@
+{
+  "id": "repeat-blocks-with-bb-8",
+  "youtubeId": "sDg32zIlHrM",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "A2",
+  "durationSec": 62,
+  "title": "Repeat Blocks with BB-8",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "repeat",
+    "blocks",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.07,
+      "end": 10.22,
+      "text": "This is a repeat block.",
+      "translations": {
+        "fa": "این یک بلوک تکرارشونده است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.26,
+      "end": 15.9,
+      "text": "The code inside a repeat block will repeat, or \"loop\", as many times as you'd like.",
+      "translations": {
+        "fa": "کدهای داخل یک بلوک تکرارشونده به هر تعداد که بخواهید تکرار می شود یا به صورت حلقوی حرکت می کند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.94,
+      "end": 24.07,
+      "text": "In puzzles with BB-8, code that looks like this, works exactly the same as code like this.",
+      "translations": {
+        "fa": "در پازلهایی با BB-8، کدهای مثل این دقیقاً مثل این کد عمل می کنند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.11,
+      "end": 30.82,
+      "text": "When you see the same block repeated over and over many times in a row like this, that is a clue",
+      "translations": {
+        "fa": "وقتی می بینید که یک بلوک بارها و بارها در یک ردیف مثل این تکرار می شود، علامت این است که"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.86,
+      "end": 36.7,
+      "text": "that you can make your code shorter by moving the repeated section into a repeat block.",
+      "translations": {
+        "fa": "می توانید کد خود را با قرار دادن قسمت تکراری در یک بلوک تکرارشونده کوتاه تر کنید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 36.74,
+      "end": 38.02,
+      "text": "Now let's give it a try.",
+      "translations": {
+        "fa": "حالا بیاید امتحان کنیم."
+      }
+    }
+  ]
+}

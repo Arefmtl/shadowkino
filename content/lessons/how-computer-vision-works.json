@@ -1,0 +1,144 @@
+{
+  "id": "how-computer-vision-works",
+  "youtubeId": "2hXG8v8p0KM",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C2",
+  "durationSec": 385,
+  "title": "How Computer Vision Works",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "computer",
+    "vision",
+    "works"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.28,
+      "end": 12.04,
+      "text": "Hi! My name is Alejandro Carrillo, and i'm a robotics engineer at an agricultural company.",
+      "translations": {
+        "fa": "سلام! من آلِهاندرو کاریوو هستم و در یک شرکت کشاورزی، مهندس رباتیک‌ام."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.48,
+      "end": 16.12,
+      "text": "Specifically my team uses machine learning and robotics",
+      "translations": {
+        "fa": "تیم من به طور خاص از یادگیری ماشین، رباتیک"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.16,
+      "end": 19.64,
+      "text": "and computer vision, to identify the difference between the crops that we eat,",
+      "translations": {
+        "fa": "و بینایی کامپیوتری استفاده می‌کند تا تفاوت بین محصولاتی که می‌خوریم"
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.68,
+      "end": 23.96,
+      "text": "and weeds that take nutrients away. We're able to remove those weeds without any chemicals.",
+      "translations": {
+        "fa": "و علف‌های هرزی که مواد مغذی را از بین می‌برند شناسایی کند. اینجوری می‌توانیم آن علف‌های هرز را بدون هیچ مواد شیمیایی‌ای، از بین ببریم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.72,
+      "end": 29.96,
+      "text": "My name is Kate Park and I work at Tesla Autopilot. I build self-driving cars.",
+      "translations": {
+        "fa": "اسم من کِیت پارک است و در اُتوپایلوت Tesla کار می‌کنم. من ماشین‌های خودران می‌سازم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.64,
+      "end": 37.88,
+      "text": "Any place where there can be resources used more efficiently, is a place where technology",
+      "translations": {
+        "fa": "هرجا که بشود از منابع به نحو احسن استفاده کرد، جایی‌ است که فناوری می‌تواند در آن نقش داشته باشد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.92,
+      "end": 45.88,
+      "text": "can play a role. But of course, one of the best impactful ways of AI is through self-driving cars.",
+      "translations": {
+        "fa": "هرجا که بشود از منابع به نحو احسن استفاده کرد، جایی‌ است که فناوری می‌تواند در آن نقش داشته باشد. ولی مطمئناً یکی از بهترین تاثیرگذاری‌های هوش مصنوعی، استفاده از آن در خودروهای خودران‌ است."
+      }
+    },
+    {
+      "id": 8,
+      "start": 48,
+      "end": 54.52,
+      "text": "Have you ever wondered how a computer can recognize a face, or drive a car? Or maybe you've",
+      "translations": {
+        "fa": "تا حالا به این فکر کردید که یک کامپیوتر چطور می‌تواند چهره‌ها را تشخیص دهد یا یک ماشین را براند؟"
+      }
+    },
+    {
+      "id": 9,
+      "start": 54.56,
+      "end": 62.26,
+      "text": "wondered why it's so hard for a computer to tell the difference between a dog and a bagel?",
+      "translations": {
+        "fa": "یا شاید از خودتان پرسیده باشید که چرا تشخیص فرق بین یک سگ و یک نان بِیگِل آنقدر برای کامپیوتر دشوار است؟"
+      }
+    },
+    {
+      "id": 10,
+      "start": 62.3,
+      "end": 68.52,
+      "text": "Well it all has to do with something called computer vision: the way machines interpret images.",
+      "translations": {
+        "fa": "خب همه چیز مربوط به چیزی به نام بینایی کامپیوتری می‌شود؛ روشی که ماشین‌ها، تصاویر را تفسیر می‌کنند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 69.28,
+      "end": 75.96,
+      "text": "Let's take a look at a simple example of how computers learn to see. Here are two shapes:",
+      "translations": {
+        "fa": "بیایید نگاهی به یک مثال ساده از نحوه‌ی یادگیری بینایی در کامپیوتر‌ها بیندازیم. اینجا دو شکل داریم؛ دایره و ضربدر. شما در مقعطی از زندگی‌تان اسم این اَشکال را یاد گرفتید،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 76,
+      "end": 81.24,
+      "text": "an X and an O. At some point you've learned the names for these shapes, but a computer",
+      "translations": {
+        "fa": "اینجا دو شکل داریم؛ دایره و ضربدر. شما در مقعطی از زندگی‌تان اسم این اَشکال را یاد گرفتید، ولی کامپیوتری که برای اولین بار به این تصاویر نگاه می‌کند"
+      }
+    },
+    {
+      "id": 13,
+      "start": 81.28,
+      "end": 86.2,
+      "text": "looking at these images for the first time just sees a bunch of little squares, called pixels.",
+      "translations": {
+        "fa": "ولی کامپیوتری که برای اولین بار به این تصاویر نگاه می‌کند فقط یک سری مربع کوچک به اسم «پیکسل» می‌بیند."
+      }
+    },
+    {
+      "id": 14,
+      "start": 86.24,
+      "end": 91.16,
+      "text": "Each pixel has a numerical value for a computer to see. It needs to make sense",
+      "translations": {
+        "fa": "هر پیکسل دارای یک مقدارِ عددی‌ست. کامپیوتر برای اینکه پیکسل‌ها را ببیند"
+      }
+    }
+  ]
+}

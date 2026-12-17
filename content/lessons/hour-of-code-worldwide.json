@@ -1,0 +1,126 @@
+{
+  "id": "hour-of-code-worldwide",
+  "youtubeId": "KsOIlDT145A",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 124,
+  "title": "Hour of Code - WORLDWIDE",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "hour",
+    "code",
+    "worldwide"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.38,
+      "end": 3.72,
+      "text": "Okay, now, you're gonna press run.",
+      "translations": {
+        "fa": "خب، حالا باید دکمه ی شروع را فشار بدی."
+      }
+    },
+    {
+      "id": 2,
+      "start": 3.76,
+      "end": 8.5,
+      "text": "This December, schools across the globe will participate in the largest education event in history.",
+      "translations": {
+        "fa": "این دسامبر، مدارس سرتاسر جهان در بزرگترین رویداد آموزشی در تاریخ، شرکت خواهند کرد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 8.54,
+      "end": 13.04,
+      "text": "The Hour of Code! This is so cool!",
+      "translations": {
+        "fa": "«ساعت کدنویسی»! خیلی جالب است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.36,
+      "end": 22.18,
+      "text": "Your teacher says you guys are into it.",
+      "translations": {
+        "fa": "معلم شما میگوید که شما به کدنویسی علاقه مندید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 22.22,
+      "end": 27.64,
+      "text": "We are. It's very awesome.",
+      "translations": {
+        "fa": "علاقه مندیم. کدنویسی فوق العاده است."
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.36,
+      "end": 32.17,
+      "text": "Students around the world had an Hour of Code today.",
+      "translations": {
+        "fa": "امروز، دانش آموزان در سراسر جهان یک \"ساعت کدنویسی\" داشتند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 32.21,
+      "end": 36.62,
+      "text": "It's part of a global movement to show kids what it takes to create the programs and apps",
+      "translations": {
+        "fa": "این بخشی از یک جنبش جهانی برای نشان دادن به بچه ها درباره ی چگونگی خلق کردن برنامه ها و اپلیکیشن هایی"
+      }
+    },
+    {
+      "id": 8,
+      "start": 36.66,
+      "end": 38.32,
+      "text": "they spend so much time using.",
+      "translations": {
+        "fa": "که آنها مدت زیادی را صرف استفاده از آنها میکنند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 38.36,
+      "end": 40.7,
+      "text": "The largest education events in history.",
+      "translations": {
+        "fa": "بزرگترین رویداد آموزشی در تاریخ."
+      }
+    },
+    {
+      "id": 10,
+      "start": 40.74,
+      "end": 46.68,
+      "text": "Organizers have set what they called an ambitious goal of reaching 10 million students this week",
+      "translations": {
+        "fa": "برگزارکنندگان، هدفی تعیین کرده اند که آن را هدفی بلند پروازانه ی دستیابی به 10 میلیون دانش آموز در این هفته می نامیدند"
+      }
+    },
+    {
+      "id": 11,
+      "start": 46.72,
+      "end": 48.21,
+      "text": "Almost 15 million signed up.",
+      "translations": {
+        "fa": "تقریبا 15 میلیون نفر ثبت نام کردند."
+      }
+    },
+    {
+      "id": 12,
+      "start": 48.25,
+      "end": 53.5,
+      "text": "\"This week, I'm proud to join the students, teachers, businesses, and non-profit organizations",
+      "translations": {
+        "fa": "اوباما:\"این هفته، من مفتخرم که به دانش آموزان، معلمان، کسب و کارها و موسسه های عام المنفعه"
+      }
+    }
+  ]
+}

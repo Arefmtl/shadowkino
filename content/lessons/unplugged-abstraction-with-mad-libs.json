@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-abstraction-with-mad-libs",
+  "youtubeId": "FGpzpYD9ZVs",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 82,
+  "title": "Unplugged - Abstraction with Mad Libs",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "unplugged",
+    "abstraction",
+    "libs"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.77,
+      "end": 14.3,
+      "text": "Our lesson on abstraction uses the familiar concept of madlibs, where you basically insert",
+      "translations": {
+        "fa": "(Kiki Prottsman - Thinkersmith) درس ما در مورد انتزاع، از مفاهیم شناخته شده ای در پر کردن جاهای خالی استفاده می کند. که در آن شما یک جای خالی را در یک داستان قرار می دهید"
+      }
+    },
+    {
+      "id": 2,
+      "start": 14.34,
+      "end": 19.42,
+      "text": "a blank in a story that can be filled with lots of different words.",
+      "translations": {
+        "fa": "که در آن شما یک جای خالی را در یک داستان قرار می دهید که می تواند با تعداد زیادی از کلمات مختلف پر شود. ما این طرح را به کار می گیریم، تا بچه ها کلمات خود را"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.46,
+      "end": 24.71,
+      "text": "We take that idea, challenge kids to come up with their own words for their own stories,",
+      "translations": {
+        "fa": "ما این طرح را به کار می گیریم، تا بچه ها کلمات خود را برای داستان های خود به کار ببرند، و به طور واضح مفهوم انتزاع را توضیح بدهند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.75,
+      "end": 27.96,
+      "text": "and really explain the concept of abstraction.",
+      "translations": {
+        "fa": "برای داستان های خود به کار ببرند، و به طور واضح مفهوم انتزاع را توضیح بدهند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 28,
+      "end": 33.13,
+      "text": "It's all about functions and how you can have a function, like in Old Macdonald, where you",
+      "translations": {
+        "fa": "این ها همه در مورد توابع است و این که چگونه می توانید یک تابع داشته باشید، مانند آن چیزی که در \"مک دونالد قدیمی\" هست،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.17,
+      "end": 38.12,
+      "text": "have a structure for your chorus but you have something little that changes and you abstract",
+      "translations": {
+        "fa": "که در آن شما یک ساختار برای تفسیر خود دارید، که بعضی جاها کمی تغییر می کند. بنابراین شما یک انتزاع از آن چیزهایی که کمی تغییر دادید ایجاد می کنید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 38.16,
+      "end": 44.44,
+      "text": "out that little thing that changes and you can fill it in with your own word every time through.",
+      "translations": {
+        "fa": "بنابراین شما یک انتزاع از آن چیزهایی که کمی تغییر دادید ایجاد می کنید و شما می توانید با این روش آن را در هر زمان با کلمه خود پر کنید. اما گاهی اوقات شما سه کلمه برای تغییر دارید"
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.48,
+      "end": 50.22,
+      "text": "But sometimes you have three words that change and so you fill those in with three parameters,",
+      "translations": {
+        "fa": "اما گاهی اوقات شما سه کلمه برای تغییر دارید و شما آن ها را با سه پارامتر پر می کنید، که این هم کاملا مفید است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 50.26,
+      "end": 51.53,
+      "text": "that's still pretty helpful.",
+      "translations": {
+        "fa": "و شما آن ها را با سه پارامتر پر می کنید، که این هم کاملا مفید است."
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.57,
+      "end": 56.47,
+      "text": "You can have one function that handles lots of different problems.",
+      "translations": {
+        "fa": "شما می توانید یک تابع داشته باشید که تعداد زیادی از مسائل مختلف را حل می کند. خیلی وقت ها مردم توابع جداگانه ای را برای آن مسائل می نویسند"
+      }
+    },
+    {
+      "id": 11,
+      "start": 56.51,
+      "end": 61.1,
+      "text": "Lots of times people will write separate functions for all those problems, not realizing there's",
+      "translations": {
+        "fa": "خیلی وقت ها مردم توابع جداگانه ای را برای آن مسائل می نویسند متوجه نیستند که تنها یک تفاوت کوچک وجود دارد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 61.14,
+      "end": 62.9,
+      "text": "only one little difference.",
+      "translations": {
+        "fa": "متوجه نیستند که تنها یک تفاوت کوچک وجود دارد."
+      }
+    }
+  ]
+}

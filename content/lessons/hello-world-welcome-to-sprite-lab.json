@@ -1,0 +1,126 @@
+{
+  "id": "hello-world-welcome-to-sprite-lab",
+  "youtubeId": "blePeROA7fA",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B1",
+  "durationSec": 150,
+  "title": "Hello World - Welcome to Sprite Lab",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "hello",
+    "world",
+    "welcome"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.13,
+      "end": 12.97,
+      "text": "Hi, my name is Erin, and I'm a software engineer here at Code.org.",
+      "translations": {
+        "fa": "سلام، اِرین هستم، مهندس نرم‌افزار در Code.org."
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.39,
+      "end": 17.8,
+      "text": "I'm so excited because I got to work on the tutorial that you're about to do.",
+      "translations": {
+        "fa": "خیلی هیجان دارم چون قراره چیز جالبی رو به شما آموزش بدم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 18.23,
+      "end": 24.27,
+      "text": "We call it Hello World, Hello World is a famous phrase in computer science,",
+      "translations": {
+        "fa": "اسمش «سلام دنیا» هست. «سلام دنیا» یک عبارت مشهور در علوم کامپیوتره،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.52,
+      "end": 29.11,
+      "text": "and displaying that phrase is a common first step in learning computer science.",
+      "translations": {
+        "fa": "و نمایش این عبارت اولین قدم رایج در یادگیری علوم کامپیوتره."
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.07,
+      "end": 35.7,
+      "text": "Over the next hour, you're going to get started with computer science by programing in Sprite Lab.",
+      "translations": {
+        "fa": "طی یک ساعت آینده، با برنامه‌نویسی در «آزمایشگاه اسپرایت»، وارد دنیای علوم کامپیوتر خواهید شد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 36.41,
+      "end": 41.54,
+      "text": "Sprite Lab is a tool you can use to build imaginative and fun projects.",
+      "translations": {
+        "fa": "«آزمایشگاه اسپرایت» ابزاری برای ساخت پروژه‌های تخیلی و جذاب هست."
+      }
+    },
+    {
+      "id": 7,
+      "start": 42.88,
+      "end": 47.33,
+      "text": "You'll see that your screen is split into three main parts.",
+      "translations": {
+        "fa": "می‌بینید که صفحه نمایش شما به سه قسمت اصلی تقسیم شده."
+      }
+    },
+    {
+      "id": 8,
+      "start": 47.71,
+      "end": 49.88,
+      "text": "On the left is the play space.",
+      "translations": {
+        "fa": "سمت چپ محل بازی هست."
+      }
+    },
+    {
+      "id": 9,
+      "start": 50.55,
+      "end": 52.97,
+      "text": "This is where your sprites will show up.",
+      "translations": {
+        "fa": "اینجا اسپرایت‌ها نمایش داده می‌شن."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.01,
+      "end": 60.01,
+      "text": "Sprites are objects on the screen that you can interact with, like a character or item in a story or game.",
+      "translations": {
+        "fa": "اسپرایت‌ها اشیایی روی صفحه هستن که می‌تونید با اونها تعامل داشته باشید، مثل کاراکتر یا آیتمی توی داستان یا بازی."
+      }
+    },
+    {
+      "id": 11,
+      "start": 60.85,
+      "end": 63.39,
+      "text": "This middle area is the toolbox.",
+      "translations": {
+        "fa": "این قسمت وسط جعبه ابزار هست."
+      }
+    },
+    {
+      "id": 12,
+      "start": 63.85,
+      "end": 68.4,
+      "text": "New blocks of code will become available in this space as you go through the lesson.",
+      "translations": {
+        "fa": "در ادامه درس، بلوک‌های جدید کد در این فضا قرار می‌گیرن."
+      }
+    }
+  ]
+}

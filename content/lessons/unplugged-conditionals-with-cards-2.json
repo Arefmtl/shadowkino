@@ -1,0 +1,90 @@
+{
+  "id": "unplugged-conditionals-with-cards-2",
+  "youtubeId": "yr6g0AWE7yw",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 61,
+  "title": "Unplugged - Conditionals with Cards",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "unplugged",
+    "conditionals",
+    "cards"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.42,
+      "end": 12.41,
+      "text": "This activity is called coding with cards and it's great for any age.",
+      "translations": {
+        "fa": "(Kiki Prottsman) به این فعالیت برنامه نویسی با کارت می گویند که برای هر سنی ارزشمند است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.45,
+      "end": 17.76,
+      "text": "Like you learned with the if statements in earlier lessons, during Blockly, if statements",
+      "translations": {
+        "fa": "همان طور که شما در درس های قبل در بخش Blockley در مورد IF یاد گرفتید عبارت IF یک قسمت برای آن چه که شما باید بسنجید دارد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 17.8,
+      "end": 23.32,
+      "text": "have a piece about them you have to evaluate to find out if it's true or false.",
+      "translations": {
+        "fa": "عبارت IF یک قسمت برای آن چه که شما باید بسنجید دارد. برای این که درستی یا نادرستی آن را بفهمید. به صورت شرطی می باشد،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.36,
+      "end": 26.96,
+      "text": "That's the conditional and it can be used in lots of different ways.",
+      "translations": {
+        "fa": "به صورت شرطی می باشد، و به بسیاری از روش های مختلف قابل استفاده می باشند. ما با ایجاد برنامه ها روی کاغذ از آن بهره مند می شویم،"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27,
+      "end": 35.67,
+      "text": "We take advantage of that by creating programs on paper that you run using a random draw of playing cards.",
+      "translations": {
+        "fa": "ما با ایجاد برنامه ها روی کاغذ از آن بهره مند می شویم، و شما آن را با یک انتخاب تصادفی از کارت های بازی اجرا می کنید. شما ممکن است یک عبارت IF داشته باشید که چنین نتیجه ای داشته باشد:"
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.71,
+      "end": 44.42,
+      "text": "You might have an if statement that says something like if the card you draw is greater than 8, you get a point.",
+      "translations": {
+        "fa": "شما ممکن است یک عبارت IF داشته باشید که چنین نتیجه ای داشته باشد: اگر کارت شما بزرگتر از 8 باشد، یک امتیاز دریافت می کنید. در غیر این صورت حریف شما یک امتیاز می گیرد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 44.46,
+      "end": 46.88,
+      "text": "Otherwise, your opponent gets a point.",
+      "translations": {
+        "fa": "در غیر این صورت حریف شما یک امتیاز می گیرد. شما می توانید آن را هر طوری که راحتید، به صورت ساده یا پیچیده، ایجاد کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 46.92,
+      "end": 56.83,
+      "text": "You can make it as simple or as complicated as you feel comfortable.",
+      "translations": {
+        "fa": "شما می توانید آن را هر طوری که راحتید، به صورت ساده یا پیچیده، ایجاد کنید. طرح کامل درس را از learn.code.org دریافت کنید"
+      }
+    }
+  ]
+}

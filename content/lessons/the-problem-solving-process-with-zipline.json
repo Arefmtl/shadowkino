@@ -1,0 +1,126 @@
+{
+  "id": "the-problem-solving-process-with-zipline",
+  "youtubeId": "z7RaFPT3DTE",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 243,
+  "title": "The Problem Solving Process with Zipline",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "problem",
+    "solving",
+    "process"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.5,
+      "end": 9.82,
+      "text": "Hi, I'm Ryan and I'm the Head of Software at Zipline.",
+      "translations": {
+        "fa": "سلام، من رایان هستم، رئیس بخش نرم‌افزار شرکت Zipline."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.86,
+      "end": 15.46,
+      "text": "Zipline operates across Africa using drones to make life-saving blood deliveries.",
+      "translations": {
+        "fa": "Zipline در سراسر آفریقا از پهپادها برای تحویل خون‌های اهدایی که جان آدم‌ها را نجات می‌دهند استفاده می‌کند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.12,
+      "end": 21.44,
+      "text": "We deliver medical products like blood and vaccines to places that otherwise can't be reached.",
+      "translations": {
+        "fa": "ما محصولات پزشکی‌ای مثل خون و واکسن را به مکان‌هایی تحویل می‌دهیم که دسترسی به آنها ممکن نیست."
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.08,
+      "end": 27.84,
+      "text": "We all deal with different types of problems every day...",
+      "translations": {
+        "fa": "همه ما هر روز با مشکلات مختلفی سر و کار داریم"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.16,
+      "end": 33.56,
+      "text": "And one way or another we come up with solutions.",
+      "translations": {
+        "fa": "و به هر طریقی راه حل‌هایی برایشان پیدا می‌کنیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.6,
+      "end": 38.84,
+      "text": "But did you know there's actually a series of steps you can take for solving any problem?",
+      "translations": {
+        "fa": "ولی آیا می‌دانستید که برای حل هر مشکلی باید یک سری مراحل را طی کنید؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 38.9,
+      "end": 44,
+      "text": "It's called the Problem Solving Process and it has four basic parts.",
+      "translations": {
+        "fa": "به این، «فرآیند حل مسئله» می‌گویند و دارای چهار بخش اساسی‌ است."
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.04,
+      "end": 49.14,
+      "text": "Define - identify the problem.",
+      "translations": {
+        "fa": "یک؛ تعریف – مشکل را شناسایی کنید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 49.18,
+      "end": 55.44,
+      "text": "Prepare - research previous solutions and brainstorm new ones.",
+      "translations": {
+        "fa": "دو؛ آمادگی – در مورد راه‌حل‌های قبلی تحقیق کنید و با هم فکری به راه‌حل‌های جدید برسید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 55.48,
+      "end": 61.68,
+      "text": "Try - put a plan into action and test to see what works.",
+      "translations": {
+        "fa": "سه؛ آزمایش – یک برنامه را عملی کنید و آزمایش کنید تا ببینید چه چیزی جواب می‌دهد."
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.72,
+      "end": 69.76,
+      "text": "Reflect - review what worked and what didn't and how you might change your approach in the future.",
+      "translations": {
+        "fa": "چهار؛ فکر کردن – چیزهایی که موثر بوده و نبوده‌اند را بررسی کنید و ببینید چطور می‌توانید رویکردتان را در آینده تغییر دهید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 69.8,
+      "end": 75.68,
+      "text": "Let's take a look at how this process is used in the real world by looking at where I work - Zipline.",
+      "translations": {
+        "fa": "بیایید با نگاهی به محل کار من یعنی Zipline، نگاهی به نحوه استفاده از این فرآیند‌‌ در دنیای واقعی بیاندازیم."
+      }
+    }
+  ]
+}

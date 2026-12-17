@@ -1,0 +1,126 @@
+{
+  "id": "dance-party-2019-events",
+  "youtubeId": "vieZIRAzclI",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 104,
+  "title": "Dance Party 2019 - Events",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "dance",
+    "party",
+    "2019"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.74,
+      "end": 14.8,
+      "text": "My name is Erin, and I am a software engineer here at code.org, and I helped build Dance Party!",
+      "translations": {
+        "fa": "من ارین هستم، مهندس نرم‌افزار در code.org و یکی از خالقان «مهمونی رقص»!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 16.3,
+      "end": 23.28,
+      "text": "To make different dance moves happen at just the right time with the music, you can use something called Events.",
+      "translations": {
+        "fa": "برای انجام حرکات مختلف رقص در زمان مناسب با موسیقی، می‌تونید از «رویدادها» استفاده کنید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 23.32,
+      "end": 29.08,
+      "text": "An Event tells your program to listen for something to happen, and then react right away.",
+      "translations": {
+        "fa": "رویداد به برنامه شما می‌گه به چیزی گوش بده و فوراً واکنش نشون بده."
+      }
+    },
+    {
+      "id": 4,
+      "start": 29.36,
+      "end": 37.5,
+      "text": "Some examples of events are listening for a mouse click, an arrow button, or a tap on the screen.",
+      "translations": {
+        "fa": "چند نمونه از رویدادها شامل گوش کردن به کلیک ماوس، دکمه پیکان، یا ضربه زدن روی صفحه هست."
+      }
+    },
+    {
+      "id": 5,
+      "start": 38.52,
+      "end": 44.9,
+      "text": "Here you are going to program a dancer to perform a move when you press the arrow buttons on your screen,",
+      "translations": {
+        "fa": "اینجا قراره رقصنده رو طوری برنامه‌نویسی کنید که با فشردن دکمه‌های پیکان روی صفحه‌ یا کلیدهای روی صفحه‌کلید،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 46.82,
+      "end": 49.68,
+      "text": "or the keys on your keyboard.",
+      "translations": {
+        "fa": "حرکتی رو انجام بده."
+      }
+    },
+    {
+      "id": 7,
+      "start": 53.6,
+      "end": 59.86,
+      "text": "You can use the \"when up arrow\" event block, and connect a \"do once\" block to it.",
+      "translations": {
+        "fa": "می‌تونید از بلوک رویداد «پیکان رو به بالا» استفاده کنید و بلوک «یک بار انجام شود» رو به اون وصل کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 60.32,
+      "end": 65.62,
+      "text": "When you press the up arrow key, the code attached to the \"when up\" arrow block is run.",
+      "translations": {
+        "fa": "با فشردن کلید «پیکان رو به بالا»، کد متصل به بلوک پیکان «رو به بالا» اجرا می‌شه."
+      }
+    },
+    {
+      "id": 9,
+      "start": 67.78,
+      "end": 70.42,
+      "text": "Which dance move will you choose?",
+      "translations": {
+        "fa": "کدوم حرکت رقص رو انتخاب می‌کنید؟"
+      }
+    },
+    {
+      "id": 10,
+      "start": 70.96,
+      "end": 77.04,
+      "text": "Make sure the type of dancer you choose matches one of the dancers you created inside the setup block,",
+      "translations": {
+        "fa": "حواستون باشه رقصنده‌ای که انتخاب می‌کنید با یکی از رقصنده‌های داخل بلوک «تنظیم» مطابقت داشته باشه،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 77.26,
+      "end": 79.54,
+      "text": "or you might not see anything happen.",
+      "translations": {
+        "fa": "وگرنه ممکنه هیچ اتفاقی نیفته."
+      }
+    },
+    {
+      "id": 12,
+      "start": 80.84,
+      "end": 87.06,
+      "text": "Eventually, you can create more events like this to make your dancers perform different moves with each key.",
+      "translations": {
+        "fa": "در نهایت، می‌تونید رویدادهای بیشتری مثل این بسازید تا با هر کلید، رقصندگان حرکات مختلفی انجام بدن."
+      }
+    }
+  ]
+}

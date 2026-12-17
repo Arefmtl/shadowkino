@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-hour-of-code-loops",
+  "youtubeId": "sLYfDCl9JWA",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B2",
+  "durationSec": 79,
+  "title": "Minecraft Hour of Code: Loops",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "minecraft",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.5,
+      "end": 15.74,
+      "text": "Hi, I'm Lisa. I'm a software developer on Minecraft and I work on some of the animals and enemies in the game.",
+      "translations": {
+        "fa": "سلام، من لیزا هستم. من یک طراح نرم افزار در ماینکرافت هستم که بر برخی حیوانات و دشمنان در بازی کار می کنم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 15.78,
+      "end": 19.99,
+      "text": "One of the animals that I worked on is the ocelot and I worked on the part where when",
+      "translations": {
+        "fa": "یکی از حیواناتی که بر روی آن کار کردم پلنگچه است که بر بخشی از آن کار کردم که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.03,
+      "end": 23.44,
+      "text": "you're holding the fish the ocelot will sneak towards you.",
+      "translations": {
+        "fa": "وقتی که ماهی در دست دارید، پلنگچه به سمت شما می آید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.48,
+      "end": 29.58,
+      "text": "And if you feed it the fish, you tame it, and the ocelot is your own cat.",
+      "translations": {
+        "fa": "و اگر ماهی را به آن بدهید آن را رام می کنید و گربه شما می شود."
+      }
+    },
+    {
+      "id": 5,
+      "start": 29.62,
+      "end": 36.35,
+      "text": "As humans, we get really bored if we have to do the same thing over and over and over again.",
+      "translations": {
+        "fa": "ما به عنوان انسان، واقعاً خسته می شویم که کاری را بارها و بارها دوباره انجام دهیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 36.39,
+      "end": 40.72,
+      "text": "But the cool thing about computers is that they can do the same thing millions or even",
+      "translations": {
+        "fa": "اما نکته خوب درباره کامپیوترها این است که می توانند کاری را میلیونها بار انجام دهند"
+      }
+    },
+    {
+      "id": 7,
+      "start": 40.76,
+      "end": 44.28,
+      "text": "billions of times in a row without getting bored.",
+      "translations": {
+        "fa": "بدون اینکه خسته شوند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.32,
+      "end": 50.68,
+      "text": "This repetition is called a loop and every creature in Minecraft uses loops.",
+      "translations": {
+        "fa": "این تکرار حقله نامیده می شود و هر موجودی در ماینکرافت از حلقه ها استفاده می کند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 50.72,
+      "end": 56.37,
+      "text": "Earlier, we got a chicken to move across the screen but then she stopped.",
+      "translations": {
+        "fa": "قبلاً، مرغی داشتیم که در طول صفحه نمایش حرکت می کرد اما سپس متوقف شد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.41,
+      "end": 59.77,
+      "text": "In Minecraft, the chickens wander around forever and ever.",
+      "translations": {
+        "fa": "در ماینکرافت، مرغها برای همیشه در اطراف پرسه می زنند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 59.81,
+      "end": 67.3,
+      "text": "Let's use a \"forever do\" loop from our toolbox to keep our chickens moving around forever too.",
+      "translations": {
+        "fa": "بیایید یک حلقه \"forever do\" از جعبه ابزار خود انتخاب کنیم تا مرغها نیز همیشه در حرکت باشند"
+      }
+    },
+    {
+      "id": 12,
+      "start": 67.34,
+      "end": 72.26,
+      "text": "The power of loops will save you tons of time and open up all kinds of neat options as you",
+      "translations": {
+        "fa": "قدرت حلقه ها وقتی که نسخه ماینکرافت خود را می سازید زمان بسیاری را برای شما"
+      }
+    }
+  ]
+}

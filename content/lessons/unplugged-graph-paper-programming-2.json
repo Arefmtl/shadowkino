@@ -1,0 +1,99 @@
+{
+  "id": "unplugged-graph-paper-programming-2",
+  "youtubeId": "4e3fi_ls8CA",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 68,
+  "title": "Unplugged - Graph Paper Programming",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "unplugged",
+    "graph",
+    "paper"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.3,
+      "end": 15.63,
+      "text": "In graph paper programming, we help explain how coding works by trying to help people",
+      "translations": {
+        "fa": "(Kiki Prottsman - Thinkersmith) در برنامه نویسی با کاغذ شطرنجی، ما تلاش می کنیم توضیح بدهیم که برنامه نویسی چه طور عمل می کند، با کمک به افراد تا"
+      }
+    },
+    {
+      "id": 2,
+      "start": 15.67,
+      "end": 21.46,
+      "text": "recreate drawings using only arrows and scribbles.",
+      "translations": {
+        "fa": "طرح ها را تنها با استفاده از فلش و علامت، از نو ایجاد کنند. به هر نفر، یک طرح کوچک بر روی کاغذ شطرنجی داده می شود"
+      }
+    },
+    {
+      "id": 3,
+      "start": 21.5,
+      "end": 27.77,
+      "text": "One person is given a small drawing on graph paper and they need to go through using only",
+      "translations": {
+        "fa": "به هر نفر، یک طرح کوچک بر روی کاغذ شطرنجی داده می شود و آن ها باید تنها با استفاده از فلش های خاصی پیش بروند"
+      }
+    },
+    {
+      "id": 4,
+      "start": 27.81,
+      "end": 33.54,
+      "text": "specific arrows and try to describe how to recreate that drawing.",
+      "translations": {
+        "fa": "و آن ها باید تنها با استفاده از فلش های خاصی پیش بروند و تشریح کنند که چه طور می توانند آن طرح را از نو ایجاد کنند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 33.58,
+      "end": 41.56,
+      "text": "In this activity, the only symbols you can use are these: move one square forward, one",
+      "translations": {
+        "fa": "در این فعالیت، کاراکتر هایی که مجاز هستید از آن ها استفاده کنید عبارتند از: حرکت به اندازه یک مربع رو به جلو، به اندازه یک مربع به عقب،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 41.6,
+      "end": 50.78,
+      "text": "square backward, move one square up, move one square down, change to next color, and",
+      "translations": {
+        "fa": "به اندازه یک مربع به عقب، حرکت به اندازه یک مربع به سمت بالا، حرکت به اندازه یک مربع رو به پایین، تغییر به رنگ بعدی و"
+      }
+    },
+    {
+      "id": 7,
+      "start": 50.82,
+      "end": 53.1,
+      "text": "fill in your square with color.",
+      "translations": {
+        "fa": "پر کردن مربع با رنگ مشخص شده. زمانی که ما آن را تبدیل به کد کردیم، می توانیم آن را به شخص دیگری بدهیم"
+      }
+    },
+    {
+      "id": 8,
+      "start": 53.14,
+      "end": 59.43,
+      "text": "Once we have that coded up, we can hand it off to another person who can read the code",
+      "translations": {
+        "fa": "زمانی که ما آن را تبدیل به کد کردیم، می توانیم آن را به شخص دیگری بدهیم که می تواند کد را خوانده و تصویر را از نو ایجاد کند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 59.47,
+      "end": 60.8,
+      "text": "and try and recreate the picture.",
+      "translations": {
+        "fa": "که می تواند کد را خوانده و تصویر را از نو ایجاد کند."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-intro-to-drawing",
+  "youtubeId": "PXn9gKiKKFo",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 159,
+  "title": "Game Lab: Intro To Drawing",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "game",
+    "intro",
+    "drawing"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.8,
+      "end": 10.36,
+      "text": "I'm Amara. I'm a student at Dartmouth College and I love to code and dance.",
+      "translations": {
+        "fa": "من «آمارا» هستم، دانشجوی کالج Dartmouth و عاشق کدنویسی و رقصیدنم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.88,
+      "end": 14.54,
+      "text": "People always thought I was good with technical stuff, with computers and",
+      "translations": {
+        "fa": "دیگران همیشه فکر می‌کردند که من در کار با چیزهای فنی و کامپیوتر و تلفن خوبم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.58,
+      "end": 18.5,
+      "text": "phones and then I did Girls Who Code and yeah seeing other girls interested",
+      "translations": {
+        "fa": "دیگران همیشه فکر می‌کردند که من در کار با چیزهای فنی و کامپیوتر و تلفن خوبم. بعد، وارد دوره «Girls Who Code» (دختران کدنویس) شدم، و بله، دیدن دخترهای دیگری که به کدنویسی علاقه داشتند"
+      }
+    },
+    {
+      "id": 4,
+      "start": 18.54,
+      "end": 26.68,
+      "text": "and realizing that it was more accessible than I think I thought was a good gateway into computer science.",
+      "translations": {
+        "fa": "و بله، دیدن دخترهای دیگری که به کدنویسی علاقه داشتند و فهمیدن اینکه این حرفه دست‌یافتنی‌تر از چیزی‌ست که فکر می‌کردم، دروازه خوبی به علوم کامپیوتر بود."
+      }
+    },
+    {
+      "id": 5,
+      "start": 26.72,
+      "end": 27.92,
+      "text": "Welcome to Game Lab!",
+      "translations": {
+        "fa": "به Game Lab خوش آمدید!"
+      }
+    },
+    {
+      "id": 6,
+      "start": 28.38,
+      "end": 33.84,
+      "text": "Game Lab is a tool that let's you draw pictures, design animations, and build your own games with code.",
+      "translations": {
+        "fa": "Game Lab ابزاری‌ست که به شما اجازه می‌دهد نقاشی بکشید، انیمیشن طراحی کنید و بازی‌هایتان را با کد بسازید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.98,
+      "end": 39.92,
+      "text": "To create these animations and games you'll be learning and using the programming language JavaScript.",
+      "translations": {
+        "fa": "برای ایجاد این انیمیشن‌ها و بازی‌ها، زبان برنامه‌نویسی جاوا اسکریپت را یاد می‌گیرید و از آن استفاده می‌کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 40.76,
+      "end": 43.24,
+      "text": "Game Lab is designed with the beginning programmer in mind,",
+      "translations": {
+        "fa": "Game Lab با در نظر گرفتن برنامه نویس‌های مبتدی طراحی شده"
+      }
+    },
+    {
+      "id": 9,
+      "start": 43.28,
+      "end": 47.52,
+      "text": "but it also includes many powerful features to help you bring your creations to life.",
+      "translations": {
+        "fa": "ولی شامل ویژگی‌های قدرتمند زیادی هست که کمک می‌کنند به ساخته‌هایتان زندگی ببخشید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 47.84,
+      "end": 49.52,
+      "text": "Let's get started!",
+      "translations": {
+        "fa": "بیایید شروع کنیم!"
+      }
+    },
+    {
+      "id": 11,
+      "start": 51.18,
+      "end": 53.48,
+      "text": "In game lab, you can add lines of code to",
+      "translations": {
+        "fa": "در Game Lab می‌توانید خطوط کد را"
+      }
+    },
+    {
+      "id": 12,
+      "start": 53.52,
+      "end": 57.8,
+      "text": "your programs by dragging blocks out from the toolbox and snapping them together.",
+      "translations": {
+        "fa": "با بیرون کشیدن بلوک از جعبه ابزار به برنامه‌هایتان اضافه کنید و آن‌ها را به هم بچسبانید."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-animating-with-sprites",
+  "youtubeId": "G666sFzAg5g",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B2",
+  "durationSec": 87,
+  "title": "Game Lab: Animating with Sprites",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "game",
+    "animating",
+    "sprites"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6,
+      "end": 9.24,
+      "text": "You can animate with sprites too!",
+      "translations": {
+        "fa": "شما با اسپرایت‌ها می‌توانید متحرک‌سازی هم بکنید!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.8,
+      "end": 16.2,
+      "text": "To do this, you'll need to update their properties inside the draw loop using the counter pattern.",
+      "translations": {
+        "fa": "برای انجام این کار باید با استفاده از الگوی شمارنده، ویژگی‌های آن‌ها را داخل حلقه ترسیم به‌روز کنید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.7,
+      "end": 24.2,
+      "text": "For example, this program creates a sprite called \"mySprite\" then, inside the draw loop, it uses",
+      "translations": {
+        "fa": "برای مثال، این برنامه یک اسپرایت به اسم «mySprite» ایجاد می‌کند، بعد در داخل حلقه‌ی ترسیم،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.24,
+      "end": 30.22,
+      "text": "the counter pattern to increase the sprite's 'X' position by one in each frame.",
+      "translations": {
+        "fa": "از الگوی شمارنده برای افزایش موقعیت X اسپرایت، به مقدار یک در هر فریم، استفاده می‌کند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.72,
+      "end": 34.06,
+      "text": "This makes the sprite move smoothly across the screen.",
+      "translations": {
+        "fa": "و باعث میشود اسپرایت به نرمی در صفحه حرکت کند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.62,
+      "end": 38.36,
+      "text": "Adding a second sprite to a program is easy.",
+      "translations": {
+        "fa": "اضافه کردن اسپرایت دوم به یک برنامه کار ساده‌ای‌ست."
+      }
+    },
+    {
+      "id": 7,
+      "start": 38.4,
+      "end": 42.04,
+      "text": "You just use the create sprite command again.",
+      "translations": {
+        "fa": "کافیست دوباره از دستور create sprite استفاده کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 42.72,
+      "end": 47.72,
+      "text": "This program animates two sprites called sprite1 and sprite2.",
+      "translations": {
+        "fa": "این برنامه دو اسپرایت، به نام‌های «اسپرایت 1» و «اسپرایت 2» را متحرک می‌کند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 47.76,
+      "end": 53.44,
+      "text": "'sprite1' uses the counter pattern to move across the screen by adding 1 to its 'X' property.",
+      "translations": {
+        "fa": "اسپرایت 1 از الگوی شمارنده برای حرکت در صفحه با اضافه کردن 1 به ویژگیِ X خودش استفاده می‌کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.56,
+      "end": 59.44,
+      "text": "'sprite2' moves down by adding 1 to the 'Y' property on each tick of the draw loop.",
+      "translations": {
+        "fa": "اسپرایت 2 با اضافه کردن 1 به ویژگی Y اش در هر دوره‌ی حلقه ترسیم به سمت پایین حرکت می‌کند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 60.1,
+      "end": 66.44,
+      "text": "These sprites have lots of other properties, but our program only needs to deal with the ones that are changing.",
+      "translations": {
+        "fa": "این اسپرایت‌ها دارای خیلی ویژگی‌های دیگر هم هستند، ولی برنامه ما فقط لازم است با مواردی که در حال تغییر هستند سر و کار داشته باشد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 68.7,
+      "end": 71.74,
+      "text": "Sprites already helped you write more readable programs",
+      "translations": {
+        "fa": "اسپرایت‌ها تا اینجا به شما کمک کردند برنامه‌های خواناتری بنویسید"
+      }
+    }
+  ]
+}

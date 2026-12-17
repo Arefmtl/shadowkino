@@ -1,0 +1,90 @@
+{
+  "id": "unplugged-functional-suncatchers",
+  "youtubeId": "NAViNTHS3LU",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 53,
+  "title": "Unplugged - Functional Suncatchers",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "unplugged",
+    "functional",
+    "suncatchers"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.47,
+      "end": 12.3,
+      "text": "As you might know, a function is a really great way of defining a set of steps that",
+      "translations": {
+        "fa": "(Kiki Prottsman - Thinkersmith) همانطور که ممکن است بدانید، تابع یک روش بسیار خوب برای تعریف مجموعه ای از مراحلی است که شما قصد استفاده از بیش از یک بار از آن ها را دارید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.34,
+      "end": 14.79,
+      "text": "you plan to use more than once.",
+      "translations": {
+        "fa": "تعریف مجموعه ای از مراحلی است که شما قصد استفاده از بیش از یک بار از آن ها را دارید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.83,
+      "end": 21.57,
+      "text": "This activity takes that concept and uses it to help define steps to create a suncatcher",
+      "translations": {
+        "fa": "این فعالیت دربردارنده این مفهوم است و از آن برای کمک به تعریف مراحل برای ایجاد یک آفتابگیر با مهره ها، رشته و با زیبایی خاص استفاده می کند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.61,
+      "end": 24.65,
+      "text": "with beads, string and a special charm.",
+      "translations": {
+        "fa": "یک آفتابگیر با مهره ها، رشته و با زیبایی خاص استفاده می کند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.69,
+      "end": 32.42,
+      "text": "You'll follow a series of special steps and then be asked to identify skills that are repeated several times.",
+      "translations": {
+        "fa": "شما یک سری مراحل مشخص را دنبال می کنید و سپس از شما خواسته می شود تا مهارت هایی را شناسایی کنید که چندین مرتبه تکرار شده است. هنگامی که آن قابلیت ها تعریف می شوند،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.46,
+      "end": 39.8,
+      "text": "Once those skills are defined, they can be called from a main program and the whole process",
+      "translations": {
+        "fa": "هنگامی که آن قابلیت ها تعریف می شوند، آنها را می توان از داخل برنامه اصلی فراخوانی کرد و تمام فرآیند روی یک برگ کاغذ ثبت شده است."
+      }
+    },
+    {
+      "id": 7,
+      "start": 39.84,
+      "end": 42.55,
+      "text": "is recorded on a single sheet of paper.",
+      "translations": {
+        "fa": "تمام فرآیند روی یک برگ کاغذ ثبت شده است."
+      }
+    },
+    {
+      "id": 8,
+      "start": 42.59,
+      "end": 49.51,
+      "text": "This activity provides a wonderful introduction to variables, functions, and programming in general.",
+      "translations": {
+        "fa": "این فعالیت دربردارنده مقدمه ای فوق العاده برای متغیرها، توابع و برنامه نویسی معمول می باشد."
+      }
+    }
+  ]
+}

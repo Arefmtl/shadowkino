@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-the-animation-tab",
+  "youtubeId": "DQPruYTJ0Fk",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "C1",
+  "durationSec": 187,
+  "title": "Game Lab: The Animation Tab",
+  "channel": "Code.org",
+  "tags": [
+    "movies-tv",
+    "game",
+    "animation",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.2,
+      "end": 11.12,
+      "text": "Hi I'm Aston and I was the first software engineer hired at DropBox.",
+      "translations": {
+        "fa": "سلام. من آستون موتس هستم. اولین مهندس نرم افزاری بودم که در Dropbox استخدام شدم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.16,
+      "end": 14.82,
+      "text": "I also work with an organization called dev color.",
+      "translations": {
+        "fa": "من با سازمانی به اسم Dev Color هم کار می‌کنم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.86,
+      "end": 20.1,
+      "text": "'dev color' is a nonprofit that advances careers of black software engineers.",
+      "translations": {
+        "fa": "Dev Color یک مجموعه غیرانتفاعی است که حرفه مهندسین نرم افزار سیاهپوست را ارتقا می‌دهد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.14,
+      "end": 25.3,
+      "text": "Sprites make it much easier to organize your code, but visually they're still just rectangles.",
+      "translations": {
+        "fa": "Sprite ‌ها کار سازماندهی کد را برایتان خیلی ساده‌تر می‌کنند، ولی از نظر بصری، یک سری مستطیل هستند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 25.34,
+      "end": 30.12,
+      "text": "To make our creations come to life, we want to add images to our sprites.",
+      "translations": {
+        "fa": "برای زنده کردن ساخته‌هایمان باید تصاویری را به اسپرایت خود اضافه کنیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 30.16,
+      "end": 37.04,
+      "text": "We'll start with the simple program you've seen before that creates a single rectangular sprite.",
+      "translations": {
+        "fa": "با یک برنامه ساده که قبلاً دیدید که یک اسپرایت مستطیل شکل ایجاد می‌کند شروع می‌کنیم."
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.3,
+      "end": 43.76,
+      "text": "Before we can turn this rectangle into something more fun, we need to tell Game Lab about the image we want to use.",
+      "translations": {
+        "fa": "قبل از اینکه بتوانیم این مستطیل را به چیز جالب‌تری تبدیل کنیم باید به Game Lab درباره تصویری که می‌خواهیم از آن استفاده کنیم، بگوییم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 43.8,
+      "end": 48.86,
+      "text": "All images and drawings you add to your project are created and managed in the animation tab.",
+      "translations": {
+        "fa": "تمام تصاویر و طرح‌هایی که به پروژه‌تان اضافه می‌کنید در تب انیمیشن ساخته و مدیریت می‌شوند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.9,
+      "end": 54.78,
+      "text": "To switch back and forth between your code and animations, use a toggle in the upper left corner.",
+      "translations": {
+        "fa": "برای جابجایی بین کد و انیمیشن از دکمه ضامن در گوشه سمت چپ بالا استفاده کنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 54.82,
+      "end": 60.58,
+      "text": "To add a new animation, click the plus sign. This will open a library of images that are",
+      "translations": {
+        "fa": "برای اضافه کردن یک انیمیشن جدید، روی علامت مثبت کلیک کنید. این یک کتابخانه از تصاویر را باز می‌کند"
+      }
+    },
+    {
+      "id": 11,
+      "start": 60.62,
+      "end": 62.9,
+      "text": "already built into Game Lab.",
+      "translations": {
+        "fa": "که از قبل در Game Lab گنجانده شده‌اند."
+      }
+    },
+    {
+      "id": 12,
+      "start": 62.94,
+      "end": 67.9,
+      "text": "From the library, you can browse the categories to find what you're looking for.",
+      "translations": {
+        "fa": "در کتابخونه می‌توانید داخل دسته‌بندی‌ها را بگردید تا چیزی که دنبالش هستید را پیدا کنید."
+      }
+    }
+  ]
+}

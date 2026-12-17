@@ -1,0 +1,126 @@
+{
+  "id": "president-obama-does-the-hour-of-code",
+  "youtubeId": "AI_dayIQWV4",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 89,
+  "title": "President Obama does the Hour of Code",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "president",
+    "obama",
+    "does"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 3.68,
+      "text": "(President Barack Obama) Hello everybody! How you doing?",
+      "translations": {
+        "fa": "(باراک اوباما، رئیس جمهور) سلام به همه! حالتون چطوره؟"
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.75,
+      "end": 9.86,
+      "text": "Good to see you, what's your name? Nice to see you.",
+      "translations": {
+        "fa": "از دیدن شما خوشحالم، اسم شما چیه؟ خوشحالم که تو رو میبینم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 9.9,
+      "end": 16.65,
+      "text": "I just want to say to everybody, Code.org is doing some incredible work and I'm so proud",
+      "translations": {
+        "fa": "من فقط می خواهم به همه بگم، Code.org دارد کارهای باور نکردنی ای انجام میدهد و من بسیار افتخار می کنم"
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.69,
+      "end": 23.16,
+      "text": "of the young people who are here today who came down from New Jersey on a big field trip.",
+      "translations": {
+        "fa": "به جوانانی که امروز در اینجا هستند، که از نیوجرسی برای یک اردوی تحصیلی بزرگ به اینجا آمده اند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.2,
+      "end": 28.42,
+      "text": "All across the country, people are doing code. We're starting too late, when it comes to",
+      "translations": {
+        "fa": "اما در سرا سر کشور، مردم کدنویسی میکنند. ما داریم خیلی دیر شروع میکنیم، در اینکه اطمینان حاصل کنیم"
+      }
+    },
+    {
+      "id": 6,
+      "start": 28.46,
+      "end": 32.92,
+      "text": "making sure that our young people are familiar not just with how to play a video game, but",
+      "translations": {
+        "fa": "که جوانان ما نه تنها میدانند چگونه با بازی ویدیویی بازی کنند، بلکه میدانند"
+      }
+    },
+    {
+      "id": 7,
+      "start": 32.96,
+      "end": 37.52,
+      "text": "how to create a video game. (student) Right here it tells you that you have to move forward.",
+      "translations": {
+        "fa": "چگونه یک بازی ویدیویی بسازند. (دانش آموز) اینجا به شما می گوید که باید به جلوحرکت کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 37.56,
+      "end": 44.06,
+      "text": "(Obama) Okay you gotta slow down, because I'm an old man. So what's going on?",
+      "translations": {
+        "fa": "(اوباما) خُب باید واسه من آهسته تر بگی، چونکه من یه پیرمرد هستم. خیلی خُب حالا بگو اینجا چه خبره؟"
+      }
+    },
+    {
+      "id": 9,
+      "start": 44.1,
+      "end": 49.9,
+      "text": "Because of Code.org, because of collaboration with schools, and because of these outstanding students",
+      "translations": {
+        "fa": "به خاطر Code.org، به دلیل همکاری با مدارس، و به خاطر این دانش آموزان برجسته"
+      }
+    },
+    {
+      "id": 10,
+      "start": 49.94,
+      "end": 54.98,
+      "text": "somebody in this room I suspect is going to come up with an outstanding new",
+      "translations": {
+        "fa": "من حدث میزنم یک نفر از این اتاق یک بازی عالی یا یک وسیله ی جدیدی را اختراع خواهد کرد."
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.02,
+      "end": 58.82,
+      "text": "game or new device or something that I won't be able to figure out but Malia and Sasha",
+      "translations": {
+        "fa": "یه چیزی که من نمیتونم چیزی ازش سر در بیارم ولی مالیا و ساشا"
+      }
+    },
+    {
+      "id": 12,
+      "start": 58.86,
+      "end": 63.12,
+      "text": "will be able to teach me how to use it. (Vice President Joe Biden) Girls can do anything!",
+      "translations": {
+        "fa": "میتوانند به من یاد بدهند که چه جوری ازش استفاده کنم. (جو بایدن، معاون رئیس جمهور) دختران می توانید هر کاری را انجام دهند!"
+      }
+    }
+  ]
+}

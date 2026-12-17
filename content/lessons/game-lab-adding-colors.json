@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-adding-colors",
+  "youtubeId": "QLabeWhw_O0",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 92,
+  "title": "Game Lab: Adding Colors",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "game",
+    "adding",
+    "colors"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.06,
+      "end": 10.18,
+      "text": "So far, you've only been drawing gray colored shapes.",
+      "translations": {
+        "fa": "تا اینجا فقط اَشکالی با رنگ خاکستری طراحی کردید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.32,
+      "end": 13.02,
+      "text": "Let's throw some color into these shapes to make them more interesting.",
+      "translations": {
+        "fa": "بیایید کمی رنگ به این شکل‌ها اضافه کنیم تا جذاب‌تر شوند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.94,
+      "end": 16.66,
+      "text": "Every shape has two elements that can be colored.",
+      "translations": {
+        "fa": "هر شکل دارای دو عنصر است که می‌شود آن‌ها را رنگ کرد؛"
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.7,
+      "end": 19.1,
+      "text": "A stroke and a fill.",
+      "translations": {
+        "fa": "رنگ حاشیه و رنگِ پُر کردن."
+      }
+    },
+    {
+      "id": 5,
+      "start": 19.14,
+      "end": 23.18,
+      "text": "The stroke is the border of the shape. The fill is the color inside the shape.",
+      "translations": {
+        "fa": "رنگ حاشیه، رنگ لبه‌های شکل است و رنگِ پُر کردن هم رنگ داخلش‌."
+      }
+    },
+    {
+      "id": 6,
+      "start": 23.22,
+      "end": 28.02,
+      "text": "At any point you can change the color used to draw the stroke or fill of the shape.",
+      "translations": {
+        "fa": "در هر زمانی می‌توانید رنگ مورد استفاده برای رنگ حاشیه و رنگ داخلِ شکل را تغییر دهید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 28.06,
+      "end": 32.96,
+      "text": "For example, here we'll change the fill to be the color green before drawing a rectangle.",
+      "translations": {
+        "fa": "برای مثال در اینجا،قبل از ترسیم مستطیل رنگ داخل را به سبز تغییر می‌دهیم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 33.84,
+      "end": 37.88,
+      "text": "If you draw more rectangles after setting the fill color, they'll also be green.",
+      "translations": {
+        "fa": "اگر بعد از تنظیم رنگ داخل، مستطیل‌های بیشتری رسم کنید، رنگ آن‌ها هم سبز می‌شود."
+      }
+    },
+    {
+      "id": 9,
+      "start": 38.86,
+      "end": 43.62,
+      "text": "Until you change the fill color, Game Lab will continue to draw shapes in the color that you set.",
+      "translations": {
+        "fa": "تا زمانی که رنگ داخل را تغییر ندهید، Game Lab به رسم شکل‌ها با رنگی که تنظیم کردید، ادامه می‌د‌هد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 43.66,
+      "end": 45.96,
+      "text": "The same applies for the stroke of your shapes.",
+      "translations": {
+        "fa": "همین موضوع برای رنگ حاشیه هم صدق می‌کند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 50.08,
+      "end": 57.24,
+      "text": "If you don't want your shapes to have a stroke or a fill you can use the noStroke() or noFill() commands to make it so.",
+      "translations": {
+        "fa": "اگر نمی‌خواهید شکل‌ها رنگ حاشیه یا رنگ داخل داشته باشند، می‌توانید از دستورات noStroke() یا noFill() استفاده کنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 57.98,
+      "end": 60.22,
+      "text": "The order of commands matters a lot in Game Lab.",
+      "translations": {
+        "fa": "ترتیب دستورات در Game Lab اهمیت زیادی دارد."
+      }
+    }
+  ]
+}

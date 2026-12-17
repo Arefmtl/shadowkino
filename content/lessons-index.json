@@ -178,96 +178,230 @@
     "segmentCount": 12
   },
   {
-    "id": "hour-of-code-bill-gates-explains-if-statements",
-    "youtubeId": "m2Ux2PnJe6E",
+    "id": "03-circuits-v6",
+    "youtubeId": "ZoqMiFKspAA",
     "targetLang": "en",
-    "category": "stories",
-    "level": "B1",
-    "durationSec": 107,
-    "title": "Hour of Code - Bill Gates explains If statements",
+    "category": "science",
+    "level": "C1",
+    "durationSec": 285,
+    "title": "03 Circuits v6",
     "channel": "Code.org",
     "tags": [
-      "stories",
-      "hour",
-      "code",
-      "bill"
+      "science",
+      "circuits",
+      "codeorg"
     ],
     "segmentCount": 12
   },
   {
-    "id": "hour-of-code-chris-bosh-teaches-repeat-until-stateme",
-    "youtubeId": "G2hdlhDYICw",
+    "id": "a-black-harpist-s-story-ann-hobson-tedxbeaconstreet",
+    "youtubeId": "3YLj4R9MNiw",
     "targetLang": "en",
-    "category": "stories",
+    "category": "music",
     "level": "B1",
-    "durationSec": 51,
-    "title": "Hour of Code - Chris Bosh teaches Repeat Until statements - audio fixed",
-    "channel": "Code.org",
+    "durationSec": 597,
+    "title": "A Black harpist’s story | Ann Hobson | TEDxBeaconStreet",
+    "channel": "TED",
     "tags": [
-      "stories",
-      "hour",
-      "code",
-      "chris"
+      "music",
+      "black",
+      "harpist",
+      "story"
     ],
-    "segmentCount": 10
+    "segmentCount": 14
   },
   {
-    "id": "hour-of-code-introduction",
-    "youtubeId": "bQilo5ecSX4",
+    "id": "ai-impact-on-society",
+    "youtubeId": "ng4c1g3COfs",
     "targetLang": "en",
-    "category": "stories",
-    "level": "B1",
-    "durationSec": 122,
-    "title": "Hour of Code - Introduction",
+    "category": "career",
+    "level": "C1",
+    "durationSec": 116,
+    "title": "AI: Impact on Society",
     "channel": "Code.org",
     "tags": [
-      "stories",
-      "hour",
-      "code",
-      "introduction"
+      "career",
+      "impact",
+      "society",
+      "codeorg"
     ],
     "segmentCount": 12
   },
   {
-    "id": "makinde-adeagbo-teaches-while-loops",
-    "youtubeId": "F8H-41bpJ6E",
+    "id": "ai-training-data-bias",
+    "youtubeId": "x2mRoFNm22g",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 38,
-    "title": "Makinde Adeagbo teaches While Loops",
+    "category": "daily-life",
+    "level": "C2",
+    "durationSec": 161,
+    "title": "AI: Training Data & Bias",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "makinde",
-      "adeagbo",
-      "teaches"
+      "daily-life",
+      "training",
+      "data",
+      "bias"
     ],
-    "segmentCount": 9
+    "segmentCount": 12
   },
   {
-    "id": "my-robotic-friends-unplugged-activity",
-    "youtubeId": "xaW3PAzHxCU",
+    "id": "ai-what-is-machine-learning",
+    "youtubeId": "OeU5m6vRyCk",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 176,
+    "title": "AI: What is Machine Learning?",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "machine",
+      "learning",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "am-i-special-finding-meaning-without-humanism-phil-r",
+    "youtubeId": "Xz44J0BpWtE",
     "targetLang": "en",
     "category": "tech-coding",
     "level": "B1",
-    "durationSec": 70,
-    "title": "My Robotic Friends - unplugged activity",
+    "durationSec": 774,
+    "title": "Am I special? Finding meaning without humanism | Phil Rich | TEDxBGSU",
+    "channel": "TED",
+    "tags": [
+      "ted-talks",
+      "special",
+      "finding",
+      "meaning"
+    ],
+    "segmentCount": 18
+  },
+  {
+    "id": "app-lab-design-mode",
+    "youtubeId": "ILtK0xEsoPs",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 116,
+    "title": "App Lab - Design Mode",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "robotic",
-      "friends",
-      "unplugged"
+      "design",
+      "mode",
+      "codeorg"
     ],
-    "segmentCount": 9
+    "segmentCount": 12
+  },
+  {
+    "id": "app-lab-getting-started",
+    "youtubeId": "wAuYr1IntQs",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 168,
+    "title": "App Lab - Getting Started",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "getting",
+      "started",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "app-lab-images-and-sounds",
+    "youtubeId": "SGQayvro64w",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 106,
+    "title": "App Lab - Images and Sounds",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "images",
+      "sounds",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "app-lab-make-it-interactive",
+    "youtubeId": "fypSGGZZfzM",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 137,
+    "title": "App Lab - Make It Interactive",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "make",
+      "interactive",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "app-lab-share-your-app",
+    "youtubeId": "EWWXjOI8MNE",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 105,
+    "title": "App Lab - Share Your App",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "share",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "artist-intro-video-presented-by-jr-hildebrand",
+    "youtubeId": "MUavAHn-QUg",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "C1",
+    "durationSec": 84,
+    "title": "Artist Intro video - presented by JR Hildebrand",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "artist",
+      "intro",
+      "video"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "chris-bosh-explains-repeat-until",
+    "youtubeId": "jsUN0NV5RfQ",
+    "targetLang": "en",
+    "category": "interviews",
+    "level": "B2",
+    "durationSec": 25,
+    "title": "Chris Bosh explains REPEAT UNTIL",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "chris",
+      "bosh",
+      "explains"
+    ],
+    "segmentCount": 6
   },
   {
     "id": "code-your-own-flappy-game",
     "youtubeId": "VQ4lo6Huylc",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
+    "level": "B2",
     "durationSec": 94,
     "title": "Code your own Flappy Game",
     "channel": "Code.org",
@@ -278,6 +412,74 @@
       "game"
     ],
     "segmentCount": 12
+  },
+  {
+    "id": "computer-science-is-changing-everything",
+    "youtubeId": "QvyTEx1wyOY",
+    "targetLang": "en",
+    "category": "career",
+    "level": "C2",
+    "durationSec": 335,
+    "title": "Computer Science is Changing Everything",
+    "channel": "Code.org",
+    "tags": [
+      "career",
+      "computer",
+      "science",
+      "changing"
+    ],
+    "segmentCount": 14
+  },
+  {
+    "id": "conditionals-if-and-if-else-statements",
+    "youtubeId": "sO4UYCbTxxo",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 72,
+    "title": "Conditionals: If and If/Else Statements",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "conditionals",
+      "else",
+      "statements"
+    ],
+    "segmentCount": 9
+  },
+  {
+    "id": "conditionals-if-statements",
+    "youtubeId": "KpMTXwlU270",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 43,
+    "title": "Conditionals: If Statements",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "conditionals",
+      "statements",
+      "codeorg"
+    ],
+    "segmentCount": 4
+  },
+  {
+    "id": "course-1-unplugged-activity-move-it-move-it",
+    "youtubeId": "VGi2bnRFqzM",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 49,
+    "title": "Course 1 - Unplugged activity - Move It, Move it",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "course",
+      "unplugged",
+      "activity"
+    ],
+    "segmentCount": 7
   },
   {
     "id": "course-1-unplugged-happy-maps",
@@ -297,266 +499,11 @@
     "segmentCount": 7
   },
   {
-    "id": "unplugged-graph-paper-programming",
-    "youtubeId": "Y_paSrH2ffw",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 90,
-    "title": "Unplugged - Graph Paper Programming",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "graph",
-      "paper"
-    ],
-    "segmentCount": 11
-  },
-  {
-    "id": "unplugged-getting-loopy",
-    "youtubeId": "JoKTqHCni0M",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 142,
-    "title": "Unplugged - Getting Loopy",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "getting",
-      "loopy"
-    ],
-    "segmentCount": 11
-  },
-  {
-    "id": "unplugged-relay-programming",
-    "youtubeId": "l5MKkXbzOsk",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 111,
-    "title": "Unplugged - Relay Programming",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "relay",
-      "programming"
-    ],
-    "segmentCount": 11
-  },
-  {
-    "id": "saloni-teaches-if-else-statements-with-scrat-the-squ",
-    "youtubeId": "QM8fAy47kHc",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 50,
-    "title": "Saloni teaches If-Else statements with Scrat the Squirrel from Ice Age",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "saloni",
-      "teaches",
-      "else"
-    ],
-    "segmentCount": 9
-  },
-  {
-    "id": "lesson-18-internet-unplugged-activity",
-    "youtubeId": "Zs26JgnWbTE",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 58,
-    "title": "Lesson 18 - Internet - unplugged activity",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "lesson",
-      "internet",
-      "unplugged"
-    ],
-    "segmentCount": 11
-  },
-  {
-    "id": "frozen-hour-of-code-introduction",
-    "youtubeId": "H1-paxNG4kw",
-    "targetLang": "en",
-    "category": "stories",
-    "level": "B1",
-    "durationSec": 181,
-    "title": "Frozen - Hour of Code Introduction",
-    "channel": "Code.org",
-    "tags": [
-      "stories",
-      "frozen",
-      "hour",
-      "code"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "frozen-hour-of-code-introduction-to-loops",
-    "youtubeId": "d7e48cYq7uc",
-    "targetLang": "en",
-    "category": "stories",
-    "level": "B1",
-    "durationSec": 77,
-    "title": "Frozen - Hour of Code Introduction to Loops",
-    "channel": "Code.org",
-    "tags": [
-      "stories",
-      "frozen",
-      "hour",
-      "code"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "course-1-unplugged-activity-move-it-move-it",
-    "youtubeId": "VGi2bnRFqzM",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 49,
-    "title": "Course 1 - Unplugged activity - Move It, Move it",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "course",
-      "unplugged",
-      "activity"
-    ],
-    "segmentCount": 7
-  },
-  {
-    "id": "artist-intro-video-presented-by-jr-hildebrand",
-    "youtubeId": "MUavAHn-QUg",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B2",
-    "durationSec": 84,
-    "title": "Artist Intro video - presented by JR Hildebrand",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "artist",
-      "intro",
-      "video"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "loops-with-the-artist-in-course-2",
-    "youtubeId": "SRsuaRlsdl4",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B2",
-    "durationSec": 32,
-    "title": "Loops with the Artist in Course 2",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "loops",
-      "artist",
-      "course"
-    ],
-    "segmentCount": 5
-  },
-  {
-    "id": "unplugged-for-loop-fun",
-    "youtubeId": "mX857v5B4gE",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 183,
-    "title": "Unplugged: For Loop Fun",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "loop",
-      "codeorg"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "unplugged-variables-in-envelopes",
-    "youtubeId": "DI7DprN4FtE",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 103,
-    "title": "Unplugged - Variables in Envelopes",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "variables",
-      "envelopes"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "unplugged-conditionals-with-cards",
-    "youtubeId": "UymN4lTL50s",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 105,
-    "title": "Unplugged - Conditionals with Cards",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "conditionals",
-      "cards"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "unplugged-songwriting-with-parameters",
-    "youtubeId": "5iDCKkI6y2Y",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 66,
-    "title": "Unplugged - Songwriting with Parameters",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "unplugged",
-      "songwriting",
-      "parameters"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "minecraft-hour-of-code-events",
-    "youtubeId": "4eL3v0-FMkA",
-    "targetLang": "en",
-    "category": "stories",
-    "level": "B1",
-    "durationSec": 92,
-    "title": "Minecraft Hour of Code: Events",
-    "channel": "Code.org",
-    "tags": [
-      "stories",
-      "minecraft",
-      "hour",
-      "code"
-    ],
-    "segmentCount": 12
-  },
-  {
     "id": "course-3-nested-loops-with-the-bee",
     "youtubeId": "PuO6y8f1HGg",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
+    "level": "A2",
     "durationSec": 29,
     "title": "Course 3 - Nested Loops with the Bee",
     "channel": "Code.org",
@@ -569,45 +516,11 @@
     "segmentCount": 4
   },
   {
-    "id": "nested-loops-with-the-artist-in-course-4",
-    "youtubeId": "zRwifFUFJC8",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 35,
-    "title": "Nested Loops with the artist in Course 4",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "nested",
-      "loops",
-      "artist"
-    ],
-    "segmentCount": 5
-  },
-  {
-    "id": "if-else-with-the-bee-in-code-studio",
-    "youtubeId": "8BaTjib4UEM",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B2",
-    "durationSec": 78,
-    "title": "If/Else with the Bee in Code Studio",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "else",
-      "code",
-      "studio"
-    ],
-    "segmentCount": 12
-  },
-  {
     "id": "course-4-artist-variables",
     "youtubeId": "_MkLbhIuvAM",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B2",
+    "level": "C1",
     "durationSec": 67,
     "title": "Course 4 - Artist: Variables",
     "channel": "Code.org",
@@ -620,28 +533,11 @@
     "segmentCount": 10
   },
   {
-    "id": "for-loops-in-the-bee-puzzle-of-course-4",
-    "youtubeId": "MZqrhK9av3M",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B2",
-    "durationSec": 89,
-    "title": "For Loops in the Bee puzzle of Course 4",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "loops",
-      "puzzle",
-      "course"
-    ],
-    "segmentCount": 12
-  },
-  {
     "id": "course-4-intro-to-for-loops",
     "youtubeId": "AIlCLjjm8M0",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B2",
+    "level": "C1",
     "durationSec": 57,
     "title": "Course 4: Intro to For Loops",
     "channel": "Code.org",
@@ -654,47 +550,132 @@
     "segmentCount": 9
   },
   {
-    "id": "cs-fundamentals-the-collector",
-    "youtubeId": "_hUFPk3qA78",
+    "id": "cs-discoveries-boolean-expressions",
+    "youtubeId": "_j9nvYKaOVE",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 54,
-    "title": "CS Fundamentals: The Collector",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 142,
+    "title": "CS Discoveries: Boolean Expressions",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "fundamentals",
-      "collector",
+      "daily-life",
+      "discoveries",
+      "boolean",
+      "expressions"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "cs-discoveries-conditionals-part-ii",
+    "youtubeId": "V_0ru3RBq08",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C2",
+    "durationSec": 127,
+    "title": "CS Discoveries: Conditionals part II",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "discoveries",
+      "conditionals",
+      "part"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "cs-discoveries-conditionals",
+    "youtubeId": "TuLIK7DcPWs",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 127,
+    "title": "CS Discoveries: Conditionals",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "discoveries",
+      "conditionals",
       "codeorg"
     ],
-    "segmentCount": 9
+    "segmentCount": 12
   },
   {
-    "id": "cs-fundamentals-the-collector-course-a",
-    "youtubeId": "oBiYuD1dDDI",
+    "id": "cs-discoveries-if-else-statements",
+    "youtubeId": "6m6FFUJsOzo",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 54,
-    "title": "CS Fundamentals: The Collector (Course A)",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 116,
+    "title": "CS Discoveries: If/Else Statements",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "fundamentals",
-      "collector",
-      "course"
+      "daily-life",
+      "discoveries",
+      "else",
+      "statements"
     ],
-    "segmentCount": 9
+    "segmentCount": 12
   },
   {
-    "id": "cs-fundamentals-debugging-with-the-step-button",
-    "youtubeId": "RUZTRNakV9c",
+    "id": "cs-discoveries-introduction-to-arrays",
+    "youtubeId": "seBDTeZmb-k",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 227,
+    "title": "CS Discoveries: Introduction to Arrays",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "discoveries",
+      "introduction",
+      "arrays"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "cs-discoveries-variables-part-1",
+    "youtubeId": "UG7Q1Sr0_F0",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 264,
+    "title": "CS Discoveries: Variables Part 1",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "discoveries",
+      "variables",
+      "part"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "cs-discoveries-variables-part-2",
+    "youtubeId": "luR8Al5CjEw",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C2",
+    "durationSec": 202,
+    "title": "CS Discoveries: Variables Part 2",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "discoveries",
+      "variables",
+      "part"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "cs-fundamentals-debugging-with-the-step-button-cours",
+    "youtubeId": "AtbqIF4gOb8",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 110,
-    "title": "CS Fundamentals: Debugging with the Step Button",
+    "level": "B2",
+    "durationSec": 109,
+    "title": "CS Fundamentals: Debugging with the Step Button (Course A)",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
@@ -705,30 +686,13 @@
     "segmentCount": 12
   },
   {
-    "id": "cs-fundamentals-intro-to-code-studio-course-c-f",
-    "youtubeId": "uBZpd6zGVFI",
+    "id": "cs-fundamentals-debugging-with-the-step-button",
+    "youtubeId": "RUZTRNakV9c",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 73,
-    "title": "CS Fundamentals: Intro to Code Studio (Course C-F)",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "fundamentals",
-      "intro",
-      "code"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "cs-fundamentals-debugging-with-the-step-button-cours",
-    "youtubeId": "AtbqIF4gOb8",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 109,
-    "title": "CS Fundamentals: Debugging with the Step Button (Course A)",
+    "level": "B2",
+    "durationSec": 110,
+    "title": "CS Fundamentals: Debugging with the Step Button",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
@@ -756,11 +720,266 @@
     "segmentCount": 12
   },
   {
+    "id": "cs-fundamentals-intro-to-code-studio-course-c-f",
+    "youtubeId": "uBZpd6zGVFI",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 73,
+    "title": "CS Fundamentals: Intro to Code Studio (Course C-F)",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "fundamentals",
+      "intro",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "cs-fundamentals-the-collector-course-a",
+    "youtubeId": "oBiYuD1dDDI",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 54,
+    "title": "CS Fundamentals: The Collector (Course A)",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "fundamentals",
+      "collector",
+      "course"
+    ],
+    "segmentCount": 9
+  },
+  {
+    "id": "cs-fundamentals-the-collector",
+    "youtubeId": "_hUFPk3qA78",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 54,
+    "title": "CS Fundamentals: The Collector",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "fundamentals",
+      "collector",
+      "codeorg"
+    ],
+    "segmentCount": 9
+  },
+  {
+    "id": "csp-conditionals-pt-2a-if-statements",
+    "youtubeId": "0oG3Wck2fRU",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C2",
+    "durationSec": 108,
+    "title": "CSP: Conditionals pt 2A - if statements",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "conditionals",
+      "statements",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "dance-party-2019-events",
+    "youtubeId": "vieZIRAzclI",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 104,
+    "title": "Dance Party 2019 - Events",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "dance",
+      "party",
+      "2019"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "dance-party-2019-measures",
+    "youtubeId": "0kygot_r3gc",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 105,
+    "title": "Dance Party 2019 - Measures",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "dance",
+      "party",
+      "2019"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "dance-party-2019-party-on",
+    "youtubeId": "b-MXzZNhD0w",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 86,
+    "title": "Dance Party 2019 - Party On!",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "dance",
+      "party",
+      "2019"
+    ],
+    "segmentCount": 10
+  },
+  {
+    "id": "dance-party-2019-properties",
+    "youtubeId": "VtXSKMtHAA8",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 173,
+    "title": "Dance Party 2019 - Properties",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "dance",
+      "party",
+      "2019"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "dance-party-2019-warm-up",
+    "youtubeId": "tY09z2y8-xQ",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 167,
+    "title": "Dance Party 2019 - Warm Up",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "dance",
+      "party",
+      "2019"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "do-nice-people-finish-last-or-best-christine-porath",
+    "youtubeId": "py4P8b4t3DI",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 941,
+    "title": "Do Nice People Finish Last or Best?  | Christine Porath | TEDxUniversityofNevada",
+    "channel": "TED",
+    "tags": [
+      "ted-talks",
+      "nice",
+      "people",
+      "finish"
+    ],
+    "segmentCount": 18
+  },
+  {
+    "id": "donatello-mary-magdalene",
+    "youtubeId": "-UZuG3XpAd0",
+    "targetLang": "en",
+    "category": "science",
+    "level": "A2",
+    "durationSec": 246,
+    "title": "Donatello, Mary Magdalene",
+    "channel": "Khan Academy",
+    "tags": [
+      "science",
+      "donatello",
+      "mary",
+      "magdalene"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "ethics-ai-equal-access-and-algorithmic-bias",
+    "youtubeId": "tJQSyzBUAew",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 204,
+    "title": "Ethics & AI: Equal Access and Algorithmic Bias",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "ethics",
+      "equal",
+      "access"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "ethics-ai-privacy-the-future-of-work",
+    "youtubeId": "zNxw5gJtHLc",
+    "targetLang": "en",
+    "category": "career",
+    "level": "C1",
+    "durationSec": 207,
+    "title": "Ethics & AI: Privacy & the Future of Work",
+    "channel": "Code.org",
+    "tags": [
+      "career",
+      "ethics",
+      "privacy",
+      "future"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "events-with-r2d2",
+    "youtubeId": "hS1xTfIbanA",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 98,
+    "title": "Events with R2D2",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "events",
+      "r2d2",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "for-loops-in-the-bee-puzzle-of-course-4",
+    "youtubeId": "MZqrhK9av3M",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "C1",
+    "durationSec": 89,
+    "title": "For Loops in the Bee puzzle of Course 4",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "loops",
+      "puzzle",
+      "course"
+    ],
+    "segmentCount": 12
+  },
+  {
     "id": "frozen-hour-of-code-functions",
     "youtubeId": "gm3GPfUq0Wg",
     "targetLang": "en",
-    "category": "stories",
-    "level": "B2",
+    "category": "movies-tv",
+    "level": "C1",
     "durationSec": 101,
     "title": "Frozen - Hour of Code: FUNCTIONS",
     "channel": "Code.org",
@@ -769,6 +988,1023 @@
       "frozen",
       "hour",
       "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "frozen-hour-of-code-introduction-to-functions",
+    "youtubeId": "0eo0ESEX9DE",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "C1",
+    "durationSec": 98,
+    "title": "Frozen - Hour of Code Introduction to Functions",
+    "channel": "Code.org",
+    "tags": [
+      "career",
+      "frozen",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "frozen-hour-of-code-introduction-to-loops",
+    "youtubeId": "d7e48cYq7uc",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B2",
+    "durationSec": 77,
+    "title": "Frozen - Hour of Code Introduction to Loops",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "frozen",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "frozen-hour-of-code-introduction",
+    "youtubeId": "H1-paxNG4kw",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B2",
+    "durationSec": 181,
+    "title": "Frozen - Hour of Code Introduction",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "frozen",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-adding-colors",
+    "youtubeId": "QLabeWhw_O0",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B1",
+    "durationSec": 92,
+    "title": "Game Lab: Adding Colors",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "game",
+      "adding",
+      "colors"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-animating-with-sprites",
+    "youtubeId": "G666sFzAg5g",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B2",
+    "durationSec": 87,
+    "title": "Game Lab: Animating with Sprites",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "game",
+      "animating",
+      "sprites"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-intro-to-drawing",
+    "youtubeId": "PXn9gKiKKFo",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 159,
+    "title": "Game Lab: Intro To Drawing",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "game",
+      "intro",
+      "drawing"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-sprites",
+    "youtubeId": "aUHzpGt9nso",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B2",
+    "durationSec": 156,
+    "title": "Game Lab: Sprites",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "game",
+      "sprites",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-the-animation-tab",
+    "youtubeId": "DQPruYTJ0Fk",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "C1",
+    "durationSec": 187,
+    "title": "Game Lab: The Animation Tab",
+    "channel": "Code.org",
+    "tags": [
+      "movies-tv",
+      "game",
+      "animation",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-the-draw-loop",
+    "youtubeId": "G6QJeuHhqCM",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 178,
+    "title": "Game Lab: The Draw Loop",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "game",
+      "draw",
+      "loop"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "game-lab-velocity",
+    "youtubeId": "zcP94yMYqrI",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 162,
+    "title": "Game Lab: Velocity",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "game",
+      "velocity",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hello-world-do-what-you-want",
+    "youtubeId": "9RwiltjUy_0",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B1",
+    "durationSec": 156,
+    "title": "Hello World - Do What You Want",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "hello",
+      "world",
+      "want"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hello-world-programming-with-events",
+    "youtubeId": "--o_UfUnS84",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B1",
+    "durationSec": 110,
+    "title": "Hello World - Programming with Events",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "hello",
+      "world",
+      "programming"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hello-world-welcome-to-sprite-lab",
+    "youtubeId": "blePeROA7fA",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 150,
+    "title": "Hello World - Welcome to Sprite Lab",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "hello",
+      "world",
+      "welcome"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hour-of-code-bill-gates-explains-if-statements",
+    "youtubeId": "m2Ux2PnJe6E",
+    "targetLang": "en",
+    "category": "interviews",
+    "level": "B1",
+    "durationSec": 107,
+    "title": "Hour of Code - Bill Gates explains If statements",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "hour",
+      "code",
+      "bill"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hour-of-code-chris-bosh-teaches-repeat-until-stateme",
+    "youtubeId": "G2hdlhDYICw",
+    "targetLang": "en",
+    "category": "interviews",
+    "level": "B2",
+    "durationSec": 51,
+    "title": "Hour of Code - Chris Bosh teaches Repeat Until statements - audio fixed",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "hour",
+      "code",
+      "chris"
+    ],
+    "segmentCount": 10
+  },
+  {
+    "id": "hour-of-code-introduction",
+    "youtubeId": "bQilo5ecSX4",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 122,
+    "title": "Hour of Code - Introduction",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "hour",
+      "code",
+      "introduction"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hour-of-code-worldwide",
+    "youtubeId": "KsOIlDT145A",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B1",
+    "durationSec": 124,
+    "title": "Hour of Code - WORLDWIDE",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "hour",
+      "code",
+      "worldwide"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "hour-of-code-wrap-up",
+    "youtubeId": "98Wft30gUQE",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 80,
+    "title": "Hour of Code - Wrap Up",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "hour",
+      "code",
+      "wrap"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "how-computer-vision-works",
+    "youtubeId": "2hXG8v8p0KM",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C2",
+    "durationSec": 385,
+    "title": "How Computer Vision Works",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "computer",
+      "vision",
+      "works"
+    ],
+    "segmentCount": 14
+  },
+  {
+    "id": "how-computers-work-hardware-and-software",
+    "youtubeId": "xnyFYiK2rSY",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "C1",
+    "durationSec": 323,
+    "title": "How Computers Work: Hardware and Software",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "computers",
+      "work",
+      "hardware"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "how-teamwork-works",
+    "youtubeId": "qkw4pDV5Lec",
+    "targetLang": "en",
+    "category": "career",
+    "level": "B1",
+    "durationSec": 146,
+    "title": "How Teamwork Works",
+    "channel": "Code.org",
+    "tags": [
+      "career",
+      "teamwork",
+      "works",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "how-to-debug",
+    "youtubeId": "auv10y-dN4s",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 133,
+    "title": "How To Debug",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "debug",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "how-to-make-a-sprite",
+    "youtubeId": "wbTJpx3driA",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 77,
+    "title": "How To Make A Sprite",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "make",
+      "sprite",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "if-else-with-the-bee-in-code-studio",
+    "youtubeId": "8BaTjib4UEM",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 78,
+    "title": "If/Else with the Bee in Code Studio",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "else",
+      "code",
+      "studio"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "intro-to-programming",
+    "youtubeId": "eIndU6kmH58",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 143,
+    "title": "Intro to programming",
+    "channel": "Khan Academy",
+    "tags": [
+      "tech-coding",
+      "intro",
+      "programming",
+      "khanacademy"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "introducing-sprite-lab",
+    "youtubeId": "yd-9xZ275dM",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "C1",
+    "durationSec": 81,
+    "title": "Introducing Sprite Lab",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "introducing",
+      "sprite",
+      "codeorg"
+    ],
+    "segmentCount": 10
+  },
+  {
+    "id": "lesson-18-internet-unplugged-activity",
+    "youtubeId": "Zs26JgnWbTE",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "C2",
+    "durationSec": 58,
+    "title": "Lesson 18 - Internet - unplugged activity",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "lesson",
+      "internet",
+      "unplugged"
+    ],
+    "segmentCount": 11
+  },
+  {
+    "id": "loops-with-the-artist-in-course-2",
+    "youtubeId": "SRsuaRlsdl4",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 32,
+    "title": "Loops with the Artist in Course 2",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "loops",
+      "artist",
+      "course"
+    ],
+    "segmentCount": 5
+  },
+  {
+    "id": "makinde-adeagbo-teaches-while-loops",
+    "youtubeId": "F8H-41bpJ6E",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A2",
+    "durationSec": 38,
+    "title": "Makinde Adeagbo teaches While Loops",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "makinde",
+      "adeagbo",
+      "teaches"
+    ],
+    "segmentCount": 9
+  },
+  {
+    "id": "malala-challenges-girls-to-do-the-hour-of-code",
+    "youtubeId": "cFdncBMDtP8",
+    "targetLang": "en",
+    "category": "interviews",
+    "level": "C1",
+    "durationSec": 25,
+    "title": "Malala challenges girls to do the Hour of Code",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "malala",
+      "challenges",
+      "girls"
+    ],
+    "segmentCount": 4
+  },
+  {
+    "id": "minecraft-hour-of-code-congratulations-2",
+    "youtubeId": "xn2dCH1uAVI",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "A2",
+    "durationSec": 57,
+    "title": "Minecraft Hour of Code: Congratulations",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-hour-of-code-congratulations",
+    "youtubeId": "asOQzfBC0Yk",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 75,
+    "title": "Minecraft Hour of Code - Congratulations!",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-hour-of-code-events",
+    "youtubeId": "4eL3v0-FMkA",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "A2",
+    "durationSec": 92,
+    "title": "Minecraft Hour of Code: Events",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-hour-of-code-functions",
+    "youtubeId": "iBmzp4a_2N4",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 57,
+    "title": "Minecraft Hour of Code - Functions",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-hour-of-code-hero-s-journey",
+    "youtubeId": "vD0cVvXEKdo",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "A1",
+    "durationSec": 172,
+    "title": "Minecraft Hour of Code - Hero's Journey",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-hour-of-code-introduction",
+    "youtubeId": "Fzwa6Pm03Zk",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 128,
+    "title": "Minecraft Hour of Code: Introduction",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-hour-of-code-loops",
+    "youtubeId": "sLYfDCl9JWA",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B2",
+    "durationSec": 79,
+    "title": "Minecraft Hour of Code: Loops",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "minecraft",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-voyage-aquatic-conditionals",
+    "youtubeId": "j8TWTqBNV7g",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "A1",
+    "durationSec": 94,
+    "title": "Minecraft: Voyage Aquatic Conditionals",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "minecraft",
+      "voyage",
+      "aquatic"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-voyage-aquatic-congratulations",
+    "youtubeId": "JZjUGd8Dk_Y",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 62,
+    "title": "Minecraft: Voyage Aquatic Congratulations",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "minecraft",
+      "voyage",
+      "aquatic"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-voyage-aquatic-introduction",
+    "youtubeId": "92sMXSm4dIg",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "A2",
+    "durationSec": 86,
+    "title": "Minecraft: Voyage Aquatic Introduction",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "minecraft",
+      "voyage",
+      "aquatic"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "minecraft-voyage-aquatic-repeat-until",
+    "youtubeId": "_97FJL9Ljdc",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "A2",
+    "durationSec": 85,
+    "title": "Minecraft: Voyage Aquatic Repeat Until",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "minecraft",
+      "voyage",
+      "aquatic"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "my-robotic-friends-unplugged-activity",
+    "youtubeId": "xaW3PAzHxCU",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 70,
+    "title": "My Robotic Friends - unplugged activity",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "robotic",
+      "friends",
+      "unplugged"
+    ],
+    "segmentCount": 9
+  },
+  {
+    "id": "nested-loops-with-the-artist-in-course-4",
+    "youtubeId": "zRwifFUFJC8",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 35,
+    "title": "Nested Loops with the artist in Course 4",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "nested",
+      "loops",
+      "artist"
+    ],
+    "segmentCount": 5
+  },
+  {
+    "id": "outbreak-simulator-introduction",
+    "youtubeId": "ZHA2_dOktVY",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 125,
+    "title": "Outbreak Simulator: Introduction",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "outbreak",
+      "simulator",
+      "introduction"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "poem-art-events",
+    "youtubeId": "XGwYYUEb6jQ",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B1",
+    "durationSec": 72,
+    "title": "Poem Art - Events",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "poem",
+      "events",
+      "codeorg"
+    ],
+    "segmentCount": 11
+  },
+  {
+    "id": "president-obama-asks-america-to-learn-computer-scien",
+    "youtubeId": "6XvmhE1J9PY",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 78,
+    "title": "President Obama asks America to learn computer science",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "president",
+      "obama",
+      "asks"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "president-obama-does-the-hour-of-code",
+    "youtubeId": "AI_dayIQWV4",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 89,
+    "title": "President Obama does the Hour of Code",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "president",
+      "obama",
+      "does"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "president-obama-kicks-off-the-hour-of-code-2014",
+    "youtubeId": "JDw1ii7aKwg",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 70,
+    "title": "President Obama kicks off the Hour of Code 2014",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "president",
+      "obama",
+      "kicks"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "programming-with-rey-and-bb-8-grade-2-5",
+    "youtubeId": "SJgje3OuTJY",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A2",
+    "durationSec": 45,
+    "title": "Programming with Rey and BB-8: Grade 2-5",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "programming",
+      "grade",
+      "codeorg"
+    ],
+    "segmentCount": 8
+  },
+  {
+    "id": "programming-with-rey-and-bb-8-grade-k-1",
+    "youtubeId": "G8ZOXOOYcCQ",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A1",
+    "durationSec": 45,
+    "title": "Programming with Rey and BB-8: Grade K-1",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "programming",
+      "grade",
+      "codeorg"
+    ],
+    "segmentCount": 8
+  },
+  {
+    "id": "repeat-blocks-course-a-b",
+    "youtubeId": "DgL1-axtxmU",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B1",
+    "durationSec": 65,
+    "title": "Repeat Blocks: Course A-B",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "repeat",
+      "blocks",
+      "course"
+    ],
+    "segmentCount": 5
+  },
+  {
+    "id": "repeat-blocks-with-bb-8",
+    "youtubeId": "sDg32zIlHrM",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "A2",
+    "durationSec": 62,
+    "title": "Repeat Blocks with BB-8",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "repeat",
+      "blocks",
+      "codeorg"
+    ],
+    "segmentCount": 6
+  },
+  {
+    "id": "saloni-teaches-if-else-statements-with-scrat-the-squ",
+    "youtubeId": "QM8fAy47kHc",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "B2",
+    "durationSec": 50,
+    "title": "Saloni teaches If-Else statements with Scrat the Squirrel from Ice Age",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "saloni",
+      "teaches",
+      "else"
+    ],
+    "segmentCount": 9
+  },
+  {
+    "id": "sprites-in-action",
+    "youtubeId": "VUmZ2IsFAGo",
+    "targetLang": "en",
+    "category": "movies-tv",
+    "level": "B1",
+    "durationSec": 106,
+    "title": "Sprites In Action",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "sprites",
+      "action",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "teamwork-dealing-with-disagreements",
+    "youtubeId": "6GgrUeVT-xs",
+    "targetLang": "en",
+    "category": "career",
+    "level": "C1",
+    "durationSec": 80,
+    "title": "Teamwork - Dealing with Disagreements",
+    "channel": "Code.org",
+    "tags": [
+      "career",
+      "teamwork",
+      "dealing",
+      "disagreements"
+    ],
+    "segmentCount": 8
+  },
+  {
+    "id": "text-and-prompts",
+    "youtubeId": "3TQ6ybjSm6c",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 151,
+    "title": "Text and Prompts",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "text",
+      "prompts",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "the-harvester-k-1",
+    "youtubeId": "k74wMtOEUWo",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A2",
+    "durationSec": 48,
+    "title": "The Harvester K-1",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "harvester",
+      "codeorg"
+    ],
+    "segmentCount": 6
+  },
+  {
+    "id": "the-harvester",
+    "youtubeId": "Ns8GMU6Y_C8",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A2",
+    "durationSec": 69,
+    "title": "The Harvester",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "harvester",
+      "codeorg"
+    ],
+    "segmentCount": 11
+  },
+  {
+    "id": "the-hour-of-code-2014-worldwide",
+    "youtubeId": "rH7AjDMz_dc",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 122,
+    "title": "The Hour of Code 2014 - WORLDWIDE",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "hour",
+      "code",
+      "2014"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "the-hour-of-code-is-here",
+    "youtubeId": "FC5FbmsH4fw",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A2",
+    "durationSec": 143,
+    "title": "The Hour of Code is Here",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "hour",
+      "code",
+      "here"
     ],
     "segmentCount": 12
   },
@@ -790,238 +2026,259 @@
     "segmentCount": 12
   },
   {
-    "id": "minecraft-hour-of-code-hero-s-journey",
-    "youtubeId": "vD0cVvXEKdo",
+    "id": "the-problem-solving-process-with-zipline",
+    "youtubeId": "z7RaFPT3DTE",
     "targetLang": "en",
-    "category": "stories",
-    "level": "A2",
-    "durationSec": 172,
-    "title": "Minecraft Hour of Code - Hero's Journey",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 243,
+    "title": "The Problem Solving Process with Zipline",
     "channel": "Code.org",
     "tags": [
-      "stories",
-      "minecraft",
-      "hour",
-      "code"
+      "daily-life",
+      "problem",
+      "solving",
+      "process"
     ],
     "segmentCount": 12
   },
   {
-    "id": "minecraft-hour-of-code-functions",
-    "youtubeId": "iBmzp4a_2N4",
+    "id": "think-fast-talk-smart-matt-abrahams-tedxmontavistahi",
+    "youtubeId": "o3K_HbpWNpg",
     "targetLang": "en",
-    "category": "stories",
-    "level": "B1",
-    "durationSec": 57,
-    "title": "Minecraft Hour of Code - Functions",
-    "channel": "Code.org",
+    "category": "career",
+    "level": "A1",
+    "durationSec": 979,
+    "title": "Think fast. Talk smart | Matt Abrahams | TEDxMontaVistaHighSchool",
+    "channel": "TED",
     "tags": [
-      "stories",
-      "minecraft",
-      "hour",
-      "code"
+      "career",
+      "think",
+      "fast",
+      "talk"
     ],
-    "segmentCount": 12
+    "segmentCount": 18
   },
   {
-    "id": "minecraft-hour-of-code-congratulations",
-    "youtubeId": "asOQzfBC0Yk",
-    "targetLang": "en",
-    "category": "stories",
-    "level": "A2",
-    "durationSec": 75,
-    "title": "Minecraft Hour of Code - Congratulations!",
-    "channel": "Code.org",
-    "tags": [
-      "stories",
-      "minecraft",
-      "hour",
-      "code"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "app-lab-make-it-interactive",
-    "youtubeId": "fypSGGZZfzM",
+    "id": "unplugged-20hr-wrap-up",
+    "youtubeId": "Rbi7keldjZY",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 137,
-    "title": "App Lab - Make It Interactive",
+    "level": "C1",
+    "durationSec": 79,
+    "title": "Unplugged - 20hr Wrap Up",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "make",
-      "interactive",
-      "codeorg"
+      "unplugged",
+      "20hr",
+      "wrap"
     ],
     "segmentCount": 12
   },
   {
-    "id": "app-lab-getting-started",
-    "youtubeId": "wAuYr1IntQs",
+    "id": "unplugged-abstraction-with-mad-libs",
+    "youtubeId": "FGpzpYD9ZVs",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 168,
-    "title": "App Lab - Getting Started",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 82,
+    "title": "Unplugged - Abstraction with Mad Libs",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "getting",
-      "started",
-      "codeorg"
+      "daily-life",
+      "unplugged",
+      "abstraction",
+      "libs"
     ],
     "segmentCount": 12
   },
   {
-    "id": "app-lab-share-your-app",
-    "youtubeId": "EWWXjOI8MNE",
+    "id": "unplugged-computational-thinking",
+    "youtubeId": "injJWiSA0pw",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C2",
+    "durationSec": 95,
+    "title": "Unplugged - Computational Thinking",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "unplugged",
+      "computational",
+      "thinking"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "unplugged-conditionals-with-cards-2",
+    "youtubeId": "yr6g0AWE7yw",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 61,
+    "title": "Unplugged - Conditionals with Cards",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "unplugged",
+      "conditionals",
+      "cards"
+    ],
+    "segmentCount": 8
+  },
+  {
+    "id": "unplugged-conditionals-with-cards",
+    "youtubeId": "UymN4lTL50s",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
+    "level": "B2",
     "durationSec": 105,
-    "title": "App Lab - Share Your App",
+    "title": "Unplugged - Conditionals with Cards",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "share",
-      "codeorg"
+      "unplugged",
+      "conditionals",
+      "cards"
     ],
     "segmentCount": 12
   },
   {
-    "id": "app-lab-design-mode",
-    "youtubeId": "ILtK0xEsoPs",
+    "id": "unplugged-for-loop-fun",
+    "youtubeId": "mX857v5B4gE",
     "targetLang": "en",
     "category": "tech-coding",
     "level": "B1",
-    "durationSec": 116,
-    "title": "App Lab - Design Mode",
+    "durationSec": 183,
+    "title": "Unplugged: For Loop Fun",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "design",
-      "mode",
+      "unplugged",
+      "loop",
       "codeorg"
     ],
     "segmentCount": 12
   },
   {
-    "id": "app-lab-images-and-sounds",
-    "youtubeId": "SGQayvro64w",
+    "id": "unplugged-functional-suncatchers",
+    "youtubeId": "NAViNTHS3LU",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "B2",
+    "durationSec": 53,
+    "title": "Unplugged - Functional Suncatchers",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "unplugged",
+      "functional",
+      "suncatchers"
+    ],
+    "segmentCount": 8
+  },
+  {
+    "id": "unplugged-getting-loopy",
+    "youtubeId": "JoKTqHCni0M",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 106,
-    "title": "App Lab - Images and Sounds",
+    "level": "A2",
+    "durationSec": 142,
+    "title": "Unplugged - Getting Loopy",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "images",
-      "sounds",
-      "codeorg"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "03-circuits-v6",
-    "youtubeId": "ZoqMiFKspAA",
-    "targetLang": "en",
-    "category": "science",
-    "level": "B1",
-    "durationSec": 285,
-    "title": "03 Circuits v6",
-    "channel": "Code.org",
-    "tags": [
-      "science",
-      "circuits",
-      "codeorg"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "how-computers-work-hardware-and-software",
-    "youtubeId": "xnyFYiK2rSY",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 323,
-    "title": "How Computers Work: Hardware and Software",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "computers",
-      "work",
-      "hardware"
-    ],
-    "segmentCount": 12
-  },
-  {
-    "id": "the-harvester",
-    "youtubeId": "Ns8GMU6Y_C8",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 69,
-    "title": "The Harvester",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "harvester",
-      "codeorg"
+      "unplugged",
+      "getting",
+      "loopy"
     ],
     "segmentCount": 11
   },
   {
-    "id": "programming-with-rey-and-bb-8-grade-2-5",
-    "youtubeId": "SJgje3OuTJY",
+    "id": "unplugged-graph-paper-programming-2",
+    "youtubeId": "4e3fi_ls8CA",
     "targetLang": "en",
-    "category": "tech-coding",
+    "category": "daily-life",
     "level": "B1",
-    "durationSec": 45,
-    "title": "Programming with Rey and BB-8: Grade 2-5",
+    "durationSec": 68,
+    "title": "Unplugged - Graph Paper Programming",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "programming",
-      "grade",
-      "codeorg"
+      "daily-life",
+      "unplugged",
+      "graph",
+      "paper"
     ],
-    "segmentCount": 8
+    "segmentCount": 9
   },
   {
-    "id": "the-harvester-k-1",
-    "youtubeId": "k74wMtOEUWo",
+    "id": "unplugged-graph-paper-programming",
+    "youtubeId": "Y_paSrH2ffw",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 48,
-    "title": "The Harvester K-1",
+    "level": "B2",
+    "durationSec": 90,
+    "title": "Unplugged - Graph Paper Programming",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "harvester",
-      "codeorg"
+      "unplugged",
+      "graph",
+      "paper"
     ],
-    "segmentCount": 6
+    "segmentCount": 11
   },
   {
-    "id": "programming-with-rey-and-bb-8-grade-k-1",
-    "youtubeId": "G8ZOXOOYcCQ",
+    "id": "unplugged-relay-programming",
+    "youtubeId": "l5MKkXbzOsk",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 45,
-    "title": "Programming with Rey and BB-8: Grade K-1",
+    "level": "C1",
+    "durationSec": 111,
+    "title": "Unplugged - Relay Programming",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "programming",
-      "grade",
-      "codeorg"
+      "unplugged",
+      "relay",
+      "programming"
     ],
-    "segmentCount": 8
+    "segmentCount": 11
+  },
+  {
+    "id": "unplugged-songwriting-with-parameters",
+    "youtubeId": "5iDCKkI6y2Y",
+    "targetLang": "en",
+    "category": "music",
+    "level": "A2",
+    "durationSec": 66,
+    "title": "Unplugged - Songwriting with Parameters",
+    "channel": "Code.org",
+    "tags": [
+      "tech-coding",
+      "unplugged",
+      "songwriting",
+      "parameters"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "unplugged-tangram-algorithms",
+    "youtubeId": "gW_aPXjgBTc",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 50,
+    "title": "Unplugged - Tangram Algorithms",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "unplugged",
+      "tangram",
+      "algorithms"
+    ],
+    "segmentCount": 10
   },
   {
     "id": "unplugged-the-big-event",
@@ -1041,104 +2298,170 @@
     "segmentCount": 9
   },
   {
-    "id": "conditionals-if-and-if-else-statements",
-    "youtubeId": "sO4UYCbTxxo",
+    "id": "unplugged-variables-in-envelopes",
+    "youtubeId": "DI7DprN4FtE",
     "targetLang": "en",
     "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 72,
-    "title": "Conditionals: If and If/Else Statements",
+    "level": "C1",
+    "durationSec": 103,
+    "title": "Unplugged - Variables in Envelopes",
     "channel": "Code.org",
     "tags": [
       "tech-coding",
-      "conditionals",
-      "else",
-      "statements"
+      "unplugged",
+      "variables",
+      "envelopes"
     ],
-    "segmentCount": 9
+    "segmentCount": 12
   },
   {
-    "id": "repeat-blocks-course-a-b",
-    "youtubeId": "DgL1-axtxmU",
+    "id": "unplugged-what-is-computer-science",
+    "youtubeId": "HsXaVV6fFDY",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 65,
-    "title": "Repeat Blocks: Course A-B",
+    "category": "daily-life",
+    "level": "A1",
+    "durationSec": 125,
+    "title": "Unplugged - What is Computer Science?",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "repeat",
-      "blocks",
-      "course"
+      "daily-life",
+      "unplugged",
+      "computer",
+      "science"
     ],
-    "segmentCount": 5
+    "segmentCount": 12
   },
   {
-    "id": "conditionals-if-statements",
-    "youtubeId": "KpMTXwlU270",
+    "id": "web-development-intro-to-css",
+    "youtubeId": "EP9QMdoXvXE",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 43,
-    "title": "Conditionals: If Statements",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 210,
+    "title": "Web Development: Intro to CSS",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "conditionals",
-      "statements",
-      "codeorg"
-    ],
-    "segmentCount": 4
-  },
-  {
-    "id": "events-with-r2d2",
-    "youtubeId": "hS1xTfIbanA",
-    "targetLang": "en",
-    "category": "tech-coding",
-    "level": "B1",
-    "durationSec": 98,
-    "title": "Events with R2D2",
-    "channel": "Code.org",
-    "tags": [
-      "tech-coding",
-      "events",
-      "r2d2",
+      "daily-life",
+      "development",
+      "intro",
       "codeorg"
     ],
     "segmentCount": 12
   },
   {
-    "id": "minecraft-voyage-aquatic-introduction",
-    "youtubeId": "92sMXSm4dIg",
+    "id": "web-development-intro-to-html",
+    "youtubeId": "Hjl6gbg9kmk",
     "targetLang": "en",
-    "category": "tech-coding",
-    "level": "A2",
-    "durationSec": 86,
-    "title": "Minecraft: Voyage Aquatic Introduction",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 93,
+    "title": "Web Development: Intro to HTML",
     "channel": "Code.org",
     "tags": [
-      "tech-coding",
-      "minecraft",
-      "voyage",
-      "aquatic"
+      "daily-life",
+      "development",
+      "intro",
+      "html"
     ],
     "segmentCount": 12
   },
   {
-    "id": "minecraft-voyage-aquatic-conditionals",
-    "youtubeId": "j8TWTqBNV7g",
+    "id": "web-development-intro-to-web-lab",
+    "youtubeId": "itx0RYOnoBs",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 155,
+    "title": "Web Development: Intro to Web Lab",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "development",
+      "intro",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "web-development-using-a-stylesheet",
+    "youtubeId": "VgBVKlpLqsE",
+    "targetLang": "en",
+    "category": "music",
+    "level": "B1",
+    "durationSec": 71,
+    "title": "Web Development: Using a Stylesheet",
+    "channel": "Code.org",
+    "tags": [
+      "music",
+      "development",
+      "using",
+      "stylesheet"
+    ],
+    "segmentCount": 11
+  },
+  {
+    "id": "welcome-to-our-hour-of-code-on-khan-academy",
+    "youtubeId": "CYmL-Up_ZNc",
     "targetLang": "en",
     "category": "tech-coding",
     "level": "A2",
-    "durationSec": 94,
-    "title": "Minecraft: Voyage Aquatic Conditionals",
-    "channel": "Code.org",
+    "durationSec": 136,
+    "title": "Welcome to our Hour of Code on Khan Academy",
+    "channel": "Khan Academy",
     "tags": [
       "tech-coding",
-      "minecraft",
-      "voyage",
-      "aquatic"
+      "welcome",
+      "hour",
+      "code"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "what-do-computers-do",
+    "youtubeId": "92TaQRBwPSs",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 164,
+    "title": "What Do Computers Do?",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "computers",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "what-is-the-internet",
+    "youtubeId": "Dxcc6ycZ73M",
+    "targetLang": "en",
+    "category": "tech-coding",
+    "level": "A2",
+    "durationSec": 224,
+    "title": "What is the Internet?",
+    "channel": "Code.org",
+    "tags": [
+      "stories",
+      "internet",
+      "codeorg"
+    ],
+    "segmentCount": 12
+  },
+  {
+    "id": "why-ai-matters-with-deb-raji",
+    "youtubeId": "dWRnCXbUDgA",
+    "targetLang": "en",
+    "category": "daily-life",
+    "level": "C1",
+    "durationSec": 123,
+    "title": "Why AI Matters with Deb Raji",
+    "channel": "Code.org",
+    "tags": [
+      "daily-life",
+      "matters",
+      "raji",
+      "codeorg"
     ],
     "segmentCount": 12
   }

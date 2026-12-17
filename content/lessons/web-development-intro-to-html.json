@@ -1,0 +1,126 @@
+{
+  "id": "web-development-intro-to-html",
+  "youtubeId": "Hjl6gbg9kmk",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 93,
+  "title": "Web Development: Intro to HTML",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "development",
+    "intro",
+    "html"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.74,
+      "end": 11.5,
+      "text": "In this video, you're going to learn about using HTML to add structure to your web pages.",
+      "translations": {
+        "fa": "در این ویدیو استفاده از HTML برای اضافه کردن ساختار به صفحات وب را یاد می‌گیرید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12,
+      "end": 18.98,
+      "text": "HTML stands for hypertext markup language and it's found on all websites across the internet.",
+      "translations": {
+        "fa": "HTML مخفف «زبان نشانه‌گذاری فرامتنی» است و در تمام وب‌سایت‌ها در سراسر اینترنت پیدا می‌شود."
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.02,
+      "end": 21.58,
+      "text": "There are a bunch of different HTML structures you",
+      "translations": {
+        "fa": "مجموعه‌ای از ساختارهای مختلف HTML وجود دارد"
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.62,
+      "end": 27.48,
+      "text": "can use on your web page including: headers, lists, paragraphs, links and images.",
+      "translations": {
+        "fa": "که می‌توانید از آنها در صفحات وب‌تان استفاده کنید، از جمله: سَرتیترها، لیست‌ها، پاراگراف‌ها، پیوندها و تصاویر."
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.84,
+      "end": 33.16,
+      "text": "Let's take a look at how to create a paragraph in HTML.",
+      "translations": {
+        "fa": "بیایید نگاهی به نحوه‌ی ایجاد یک پاراگراف در HTML بیندازیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.2,
+      "end": 39.14,
+      "text": "The sentence we wrote for our web page would look better if it was distinctly different from the title of the webpage.",
+      "translations": {
+        "fa": "جمله‌ای که برای صفحه وب‌مان نوشتیم اگر به طور مشخصی با عنوان صفحه متفاوت باشد بهتر به نظر می‌رسد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 39.18,
+      "end": 45.66,
+      "text": "To separate the two, you need to let the computer know that all this text is a part of a paragraph and not the title.",
+      "translations": {
+        "fa": "اگر به طور مشخصی با عنوان صفحه متفاوت باشد بهتر به نظر می‌رسد. برای جدا کردن این دو مورد، باید به کامپیوتر اطلاع بدهیم که تمام این متن بخشی از یک پاراگراف است و نه عنوان."
+      }
+    },
+    {
+      "id": 8,
+      "start": 45.7,
+      "end": 48.28,
+      "text": "You can do this by creating a paragraph element.",
+      "translations": {
+        "fa": "تمام این متن بخشی از یک پاراگراف است و نه عنوان. می‌توانید این کار را با ایجاد یک عنصر پاراگراف انجام بدهید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.32,
+      "end": 56.1,
+      "text": "Most elements are made up of three main parts: the opening tag, the contents to be displayed and a closing tag.",
+      "translations": {
+        "fa": "اکثر عناصر از سه بخش اصلی تشکیل شدند: تگِ باز، محتویاتی که قرار است نمایش داده شوند و تگِ بسته."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.14,
+      "end": 61.16,
+      "text": "Tags are a part of HTML language and they signal to the computer the start and end of the element.",
+      "translations": {
+        "fa": "تگ‌ها بخشی از زبان HTML هستند و شروع و پایان یک عنصر، که در این مورد پاراگراف است"
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.2,
+      "end": 63.3,
+      "text": "In this case it's \"paragraph\".",
+      "translations": {
+        "fa": "را به کامپیوتر نشان میدهند."
+      }
+    },
+    {
+      "id": 12,
+      "start": 63.34,
+      "end": 68,
+      "text": "Tags let the computer know what we want to display on the screen and what we don't want to display.",
+      "translations": {
+        "fa": "تگ‌ها به کامپیوتر اجازه می‌دهند که بداند چه چیزی را می‌خواهیم روی صفحه نمایش بدهیم و چه چیزی را نمی‌خواهیم."
+      }
+    }
+  ]
+}

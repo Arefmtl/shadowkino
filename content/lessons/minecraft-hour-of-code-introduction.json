@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-hour-of-code-introduction",
+  "youtubeId": "Fzwa6Pm03Zk",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B1",
+  "durationSec": 128,
+  "title": "Minecraft Hour of Code: Introduction",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "minecraft",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.44,
+      "end": 9.38,
+      "text": "Hi, my name is Jens and I'm the lead creative designer of Minecraft.",
+      "translations": {
+        "fa": "سلام، اسم من جینس است. من مدیر طراحی خلاقانه ماینکرافت هستم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.42,
+      "end": 12.66,
+      "text": "In the next hour, you'll make your own Minecraft game.",
+      "translations": {
+        "fa": "در یک ساعت آینده، شما بازی ماینکرافت خود را می سازید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.7,
+      "end": 16.35,
+      "text": "This looks like Minecraft but the world has stopped.",
+      "translations": {
+        "fa": "این شبیه ماینکرافت است اما جهان متوقف شده است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.39,
+      "end": 21.76,
+      "text": "The sheep aren't moving, the chickens aren't laying eggs, and zombies are just standing still.",
+      "translations": {
+        "fa": "گوسفندان حرکت نمی کنند، مرغها تخم نمی گذارند، و زومبی ها بی حرکتند"
+      }
+    },
+    {
+      "id": 5,
+      "start": 21.8,
+      "end": 25.79,
+      "text": "It's up to you to add the code to make the Minecraft world work.",
+      "translations": {
+        "fa": "این منوط به شماست که کدهایی اضافه کنید که جهان ماینکرافت را به حرکت در آورید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 25.83,
+      "end": 29.06,
+      "text": "My name is Melissa and I am a user researcher at Minecraft.",
+      "translations": {
+        "fa": "اسم من ملیساست من محقق کاربران در ماینکرفات هستم."
+      }
+    },
+    {
+      "id": 7,
+      "start": 29.1,
+      "end": 32.33,
+      "text": "(So do you want them to do all that stuff forever?",
+      "translations": {
+        "fa": "(بنابراین آیا می خواهید که آنها همه این کارها را برای"
+      }
+    },
+    {
+      "id": 8,
+      "start": 32.37,
+      "end": 36.76,
+      "text": "Yes.) What I'm really interested in is how people think and interact with technology and so",
+      "translations": {
+        "fa": "همیشه انجام دهند؟ بله.) چیزی که من واقعاً به آن علاقه دارم این است که مردم چگونه فکر می کنند و با فناوری تعامل دارند و"
+      }
+    },
+    {
+      "id": 9,
+      "start": 36.8,
+      "end": 41.48,
+      "text": "this job is the perfect job for me to put together the computer engineering with the",
+      "translations": {
+        "fa": "بنابراین این شغل برای من عالی است که مهندسی کامپیوتر را با روان شناسی"
+      }
+    },
+    {
+      "id": 10,
+      "start": 41.52,
+      "end": 44.66,
+      "text": "psychology: how people think and behave.",
+      "translations": {
+        "fa": "ترکیب می کند: مردم چطور فکر و فتار می کنند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 44.7,
+      "end": 48.04,
+      "text": "You'll see your screen is split into three main parts.",
+      "translations": {
+        "fa": "شما می بینید که صفحه نمایش به سه قسمت تقسیم شده است."
+      }
+    },
+    {
+      "id": 12,
+      "start": 48.08,
+      "end": 51.82,
+      "text": "1) On the left is the Minecraft game.",
+      "translations": {
+        "fa": "1) بخش چپ بازی ماینکرافت است."
+      }
+    }
+  ]
+}

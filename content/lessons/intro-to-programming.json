@@ -1,0 +1,126 @@
+{
+  "id": "intro-to-programming",
+  "youtubeId": "eIndU6kmH58",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 143,
+  "title": "Intro to programming",
+  "channel": "Khan Academy",
+  "tags": [
+    "tech-coding",
+    "intro",
+    "programming",
+    "khanacademy"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.5,
+      "end": 3.47,
+      "text": "Welcome to our programming tutorials on Khan Academy.",
+      "translations": {
+        "fa": "به آموزش برنامه نویسی در خان آکادمی خوش آمدید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 3.51,
+      "end": 6.32,
+      "text": "Are you completely new to computer programming?",
+      "translations": {
+        "fa": "آیا کاملا در برنامه نویسی کامپیوتر مبتدی هستید؟"
+      }
+    },
+    {
+      "id": 3,
+      "start": 6.36,
+      "end": 7.87,
+      "text": "Well, don't worry.",
+      "translations": {
+        "fa": "بسیار خوب، نگران نباشید. شما مثل ۹۹.۵٪ مردم دنیا هستید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 7.91,
+      "end": 11.02,
+      "text": "That means that you're like 99.5% of the world.",
+      "translations": {
+        "fa": "بسیار خوب، نگران نباشید. شما مثل ۹۹.۵٪ مردم دنیا هستید. و ما اینجا هستیم تا به شما کمک کنیم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 11.06,
+      "end": 12.51,
+      "text": "And we're here to help.",
+      "translations": {
+        "fa": "و ما اینجا هستیم تا به شما کمک کنیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 12.55,
+      "end": 15.84,
+      "text": "I bet you're wondering what programming actually is.",
+      "translations": {
+        "fa": "من شرط می بندم شما دوست دارید بدانید برنامه نویسی واقعا چیست؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 15.88,
+      "end": 20.25,
+      "text": "When we write a program, we're giving the computer a series of commands that kind of look",
+      "translations": {
+        "fa": "وقتی یک برنامه می نویسید، به کامپیوتر یک سری دستور می دهید. که این دستورها شبیه مدل عجیب و غریبی از زبانی که به آن صحبت می کنید (انگلیسی) هستند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 20.29,
+      "end": 22.93,
+      "text": "like a weird form of English.",
+      "translations": {
+        "fa": "که این دستورها شبیه مدل عجیب و غریبی از زبانی که به آن صحبت می کنید (انگلیسی) هستند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 22.97,
+      "end": 27.77,
+      "text": "You can just think of a computer as a really obedient dog, listening to your commands and doing",
+      "translations": {
+        "fa": "شما می توانید فرض کنید که کامپیوتر مثل یک سگ بسیار حرف گوش کن است، که به دستورات شما گوش می دهد و هرچه به او بگویید انجام می دهد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 27.81,
+      "end": 35.66,
+      "text": "whatever you tell it to do, Thankfully, programming isn't this obscure skill that only special people can do.",
+      "translations": {
+        "fa": "که به دستورات شما گوش می دهد و هرچه به او بگویید انجام می دهد. خوشبختانه برنامه نویسی مهارت آنچنان پیچیده ای نیست که فقط عده کمی از افراد قادر به انجامش باشند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 35.7,
+      "end": 37.52,
+      "text": "It's something that we can all learn.",
+      "translations": {
+        "fa": "چیزی است که همه ما می توانیم یاد بگیریم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 37.56,
+      "end": 42.8,
+      "text": "Kids, teens, adults from all over the world are learning programming today.",
+      "translations": {
+        "fa": "امروزه کودکان، نوجوانان، بزرگسالان از همه دنیا برنامه نویسی یاد میگیرند."
+      }
+    }
+  ]
+}

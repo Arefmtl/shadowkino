@@ -1,0 +1,144 @@
+{
+  "id": "computer-science-is-changing-everything",
+  "youtubeId": "QvyTEx1wyOY",
+  "targetLang": "en",
+  "category": "career",
+  "level": "C2",
+  "durationSec": 335,
+  "title": "Computer Science is Changing Everything",
+  "channel": "Code.org",
+  "tags": [
+    "career",
+    "computer",
+    "science",
+    "changing"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.57,
+      "end": 12.54,
+      "text": "Computer Science is Changing Everything I think the 19th century was about the Industrial",
+      "translations": {
+        "fa": "علوم رایانه همه چیز را تغییر میدهد! من فکر میکنم قرن نوزدهم میلادی، درباره"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.58,
+      "end": 19.62,
+      "text": "Revolution, about electricity, about disrupting the agricultural society and making it more advanced.",
+      "translations": {
+        "fa": "انقلاب صنعتی، درباره الکتریسیته،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.66,
+      "end": 24.5,
+      "text": "The 20th century was about physics and engineering to do more things easier in",
+      "translations": {
+        "fa": "قرن بیستم درباره فیزیک و مهندسی برای"
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.54,
+      "end": 30.3,
+      "text": "our everyday life from refrigerators to washing machines.",
+      "translations": {
+        "fa": "آسان کردن زندگی روزمره بوده است. از یخچال گرفته تا ماشین لباسشویی"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.34,
+      "end": 35.58,
+      "text": "And the 21st century is definitely the digital age. It's the Internet.",
+      "translations": {
+        "fa": "قرن بیست و یکم، عصر دیجیتال است! پدیدهای به نام اینترنت"
+      }
+    },
+    {
+      "id": 6,
+      "start": 41.94,
+      "end": 45.22,
+      "text": "Even if you want to become a race car driver or play",
+      "translations": {
+        "fa": "حتی اگر بخواهید یک راننده ماشین مسابقه شوید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 45.26,
+      "end": 53.59,
+      "text": "baseball or build a house, all of these things have been turned upside down by software.",
+      "translations": {
+        "fa": "یا بیس بال بازی کنید، یا خانه بسازید، تمامی اینها به لطف نرم افزارها زیر و رو شدهاند"
+      }
+    },
+    {
+      "id": 8,
+      "start": 53.63,
+      "end": 60.56,
+      "text": "AGRICULTURE The lettucebot is a robot that can sense its environment.",
+      "translations": {
+        "fa": "کشاورزی Luttucebot رباتی است که میتواند محیط اطرافش را حس می کند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 60.6,
+      "end": 68.3,
+      "text": "Every single hour this lettucebot is seeing 1.5 million plants, and it's taking individual action on those plants.",
+      "translations": {
+        "fa": "این ربات در هر ساعت یک و نیم میلیون گیاه را می بیند و برای هر گیاه عملیاتی جداگانه را انجام می دهد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 68.34,
+      "end": 72.75,
+      "text": "We enable lettuce growers to have higher yields in their field by helping",
+      "translations": {
+        "fa": "ما کاهو کاران را قادر می سازیم تا بازده بیشتری از زمین هایشان داشته باشند با کمک"
+      }
+    },
+    {
+      "id": 11,
+      "start": 72.79,
+      "end": 77.96,
+      "text": "make it cheaper, by helping produce food in a more sustainable way, and that wasn't previously",
+      "translations": {
+        "fa": "کردن در ارزان تر کردن محصولات، تولید کردن مواد غذایی به صورت پایدارتر که قبلا بدون"
+      }
+    },
+    {
+      "id": 12,
+      "start": 78,
+      "end": 81.93,
+      "text": "possible without computer science and technology.",
+      "translations": {
+        "fa": "علوم کامپیوتر و تکنولوژی امکان پذیر نبود."
+      }
+    },
+    {
+      "id": 13,
+      "start": 81.97,
+      "end": 86.5,
+      "text": "FASHION I have a really fun job where we build Polyvore,",
+      "translations": {
+        "fa": "صنعت مُد شغل جالب من ساختن شرکت Polyvore است"
+      }
+    },
+    {
+      "id": 14,
+      "start": 86.54,
+      "end": 94.76,
+      "text": "which kind of combines all my favorite things, so programming, as well as fashion, art, design, and shopping!",
+      "translations": {
+        "fa": "که تقریبا ترکیبی از چیزهای مورد علاقه ی من است، مانند برنامه نویسی، مُد، هنر، طراحی و خرید کردن!"
+      }
+    }
+  ]
+}

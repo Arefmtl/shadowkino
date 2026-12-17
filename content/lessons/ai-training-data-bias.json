@@ -1,0 +1,126 @@
+{
+  "id": "ai-training-data-bias",
+  "youtubeId": "x2mRoFNm22g",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C2",
+  "durationSec": 161,
+  "title": "AI: Training Data & Bias",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "training",
+    "data",
+    "bias"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.36,
+      "end": 11.76,
+      "text": "Machine learning is only as good as the training data you put into it.",
+      "translations": {
+        "fa": "کیفیت یادگیری ماشینی بستگی به داده‌های آموزشی‌ای دارد که در اختیار آن می‌گذارید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.8,
+      "end": 15.94,
+      "text": "So, it's super important to use high quality data, and lots of it.",
+      "translations": {
+        "fa": "بنابراین استفاده از داده‌ها با کیفیت بالا و با حجم زیاد، اهمیت زیادی دارد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.76,
+      "end": 22.08,
+      "text": "But if data is important, it's worth asking where does training data come from?",
+      "translations": {
+        "fa": "ولی اگر داده‌ها مهم هستند، جا داره بپرسیم این داده‌های آموزشی از کجا می‌آیند؟"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.28,
+      "end": 27.98,
+      "text": "Often, computers are collecting training data from people like you and me, without any effort on our part.",
+      "translations": {
+        "fa": "کامپیوترها اغلب داده‌های آموزشی را از افرادی مثل من و شما جمع آوری می‌کنند، آن هم بدون هیچ تلاشی از سوی ما."
+      }
+    },
+    {
+      "id": 5,
+      "start": 28.44,
+      "end": 31.6,
+      "text": "A video streaming service might keep track of what you watch, then it can recognize patterns",
+      "translations": {
+        "fa": "یک سرویس پخش ویدیو ممکن است چیزی که تماشا می‌کنید را پیگیری کند،بعد می‌تواند الگوهای موجود در آن داده‌ها را تشخیص دهد تا"
+      }
+    },
+    {
+      "id": 6,
+      "start": 31.66,
+      "end": 36.12,
+      "text": "in that data to recommend what you might want to watch next.",
+      "translations": {
+        "fa": "یک سرویس پخش ویدیو ممکن است چیزی که تماشا می‌کنید را پیگیری کند،بعد می‌تواند الگوهای موجود در آن داده‌ها را تشخیص دهد تا شاید چیزی که می‌خواهید بعداً تماشا کنید را به شما پیشنهاد کند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.42,
+      "end": 43.32,
+      "text": "Other times, you're directly asked to help, like when a website asks you to spot street signs and photos,",
+      "translations": {
+        "fa": "در مواقع دیگر، مستقیماً از خودتان درخواست کمک می‌کند، مثل وقتی که یک وب‌سایت از شما می‌خواهد تابلوهای خیابان و تصاویر را ببینید،"
+      }
+    },
+    {
+      "id": 8,
+      "start": 43.78,
+      "end": 49.4,
+      "text": "You're providing training data to help a machine learn to see, and maybe even one day drive.",
+      "translations": {
+        "fa": "دارید داده‌های آموزشی‌ای را در اختیار آن می‌گذارید که به یک ماشین کمک می‌کند دیدن را یاد بگیرد و شاید حتی یک روز رانندگی کند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 52.32,
+      "end": 56.48,
+      "text": "Medical researchers can use medical images as training data to teach",
+      "translations": {
+        "fa": "محققان پزشکی می‌توانند از تصاویر پزشکی به عنوان داده‌های آموزشی استفاده کنند تا به کامپیوترها نحوه شناسایی و تشخیص بیماری‌ها را آموزش دهند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.52,
+      "end": 60.02,
+      "text": "computers how to recognize and diagnose diseases.",
+      "translations": {
+        "fa": "تا به کامپیوترها نحوه شناسایی و تشخیص بیماری‌ها را آموزش دهند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 60.3,
+      "end": 65.6,
+      "text": "Machine Learning needs hundreds and thousands of images, and training direction from a doctor",
+      "translations": {
+        "fa": "یادگیری ماشینی به صدها و هزاران تصویر و راهنمایی آموزشی از سوی پزشک نیاز دارد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 65.64,
+      "end": 70.04,
+      "text": "who knows what to look for, before it can correctly identify disease.",
+      "translations": {
+        "fa": "پزشکی که می‌داند قبل از تشخیص درست بیماری، باید دنبال چه چیزی باشد."
+      }
+    }
+  ]
+}

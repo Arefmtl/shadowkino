@@ -1,0 +1,126 @@
+{
+  "id": "web-development-intro-to-web-lab",
+  "youtubeId": "itx0RYOnoBs",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 155,
+  "title": "Web Development: Intro to Web Lab",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "development",
+    "intro",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.38,
+      "end": 10.33,
+      "text": "My name is Mei'lani. I'm a curriculum development intern here at Code.org and",
+      "translations": {
+        "fa": "من مِیلانی هستم و اینجا در code.org کارآموز توسعه برنامه درسی‌"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.37,
+      "end": 13.76,
+      "text": "I'm also a computer science student at Cascadia College.",
+      "translations": {
+        "fa": "و در کالج کاسکِیدیا هم دانشجوی رشته علوم کامپیوتر هستم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.54,
+      "end": 21.42,
+      "text": "I always liked the fact that I can make whatever I want with computer science.",
+      "translations": {
+        "fa": "من همیشه این واقعیت را دوست داشتم که با علم کامپیوتر می‌توانم هر چیزی که می‌خواهم را بسازم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.46,
+      "end": 26.76,
+      "text": "I've been able to make really cool websites that are about topics and really passionate about.",
+      "translations": {
+        "fa": "من تا حالا توانستم وب‌سایت‌های خیلی جالبی درباره موضوعاتی که واقعاً به آنها علاقه دارم بسازم"
+      }
+    },
+    {
+      "id": 5,
+      "start": 26.8,
+      "end": 32.04,
+      "text": "And I just really enjoyed that there's so many different ways to express myself through such an outlet.",
+      "translations": {
+        "fa": "و واقعاً از اینکه راه‌های مختلفی برای بُروز دادن خودم از طریق چنین خروجی‌ای وجود دارد، لذت می‌برم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.64,
+      "end": 37.3,
+      "text": "Websites are everywhere and they're the primary way many people",
+      "translations": {
+        "fa": "وب‌سایت‌ها همه جا هستند و برای خیلی از مردم،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.34,
+      "end": 44.3,
+      "text": "get their news, keep up with friend's activities, learn new information and share the details of their lives.",
+      "translations": {
+        "fa": "راه اصلیِ دریافت اخبار، پیگیری فعالیت‌های دوستان‌شان، یادگیری اطلاعات جدید و اشتراک‌گذاری جزئیات زندگی‌شان هستند."
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.34,
+      "end": 46.72,
+      "text": "Right now, you might be a consumer of websites",
+      "translations": {
+        "fa": "ممکن است شما در حال حاضر کاربر وب‌سایت‌هایی باشید"
+      }
+    },
+    {
+      "id": 9,
+      "start": 46.76,
+      "end": 51.01,
+      "text": "created by others, but you're about to learn how to be a website creator with",
+      "translations": {
+        "fa": "که توسط دیگران ایجاد شدند ولی دوست دارید یاد بگیرید که چطور خالقِ وب‌سایت خودتان"
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.05,
+      "end": 54.6,
+      "text": "the power to make and share something brand new with the entire world.",
+      "translations": {
+        "fa": "با قدرت ایجاد و اشتراک‌گذاری چیزی کاملاً جدید با جهان باشید."
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.04,
+      "end": 59.14,
+      "text": "To do this, you'll be using Web Lab, a unique tool that allows you to create your own",
+      "translations": {
+        "fa": "برای انجام این کار از Web Lab استفاده خواهیم کرد؛ ابزاری منحصر به فرد که اجازه میدهد وب‌سایت‌های خودتان را"
+      }
+    },
+    {
+      "id": 12,
+      "start": 59.18,
+      "end": 63.44,
+      "text": "websites with many of the same capabilities as a professional web developer.",
+      "translations": {
+        "fa": "با خیلی از قابلیت‌های مشابه یک توسعه‌دهندۀ وب حرفه‌ای، ایجاد کنید."
+      }
+    }
+  ]
+}

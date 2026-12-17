@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-sprites",
+  "youtubeId": "aUHzpGt9nso",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B2",
+  "durationSec": 156,
+  "title": "Game Lab: Sprites",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "game",
+    "sprites",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.98,
+      "end": 12.98,
+      "text": "If you want to animate a single shape in Game Lab, you can quickly end up with a lot of variables to manage.",
+      "translations": {
+        "fa": "اگر می‌خواهید یک شکل را در Game Lab متحرک کنید، شاید فورا ببینید که متغیرهای زیادی برای مدیریت دارید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.02,
+      "end": 17.96,
+      "text": "You'll need one to store the shapes 'X' position, one to store the 'Y' position,",
+      "translations": {
+        "fa": "یک متغیر برای ذخیره کردن موقعیت X شکل، یکی برای ذخیره موقعیت Y،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 18,
+      "end": 22.79,
+      "text": "one for width, one for height and as you add fills, strokes, and",
+      "translations": {
+        "fa": "یکی برای عرض، یکی برای ارتفاع و با اضافه شدن افکت های Stroke (حاشیه) و Fill (پُر کردن داخل)"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.83,
+      "end": 26.84,
+      "text": "other characteristics, you'll need even more variables.",
+      "translations": {
+        "fa": "و ویژگی‌های دیگر به متغیرهای حتی بیشتری نیاز خواهید داشت."
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.14,
+      "end": 32.52,
+      "text": "If you want to animate additional shapes, you'll need to create a whole other set of variables.",
+      "translations": {
+        "fa": "اگر می‌خواهید اشکال بیشتری را متحرک کنید، باید مجموعه دیگری از متغیرها را ایجاد کنید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.56,
+      "end": 37.96,
+      "text": "All this can quickly lead to problems with organization and clarity in your code.",
+      "translations": {
+        "fa": "همه این‌ها می‌تواند به سرعت منجر به مشکلاتی در سازماندهی و وضوح در کُد شما شوند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 38,
+      "end": 42.68,
+      "text": "So, what's an elegant and manageable way to keep track of all these variables?",
+      "translations": {
+        "fa": "خب، چطور می‌شود تمام این متغیرها را به خوبی مدیریت کرد؟"
+      }
+    },
+    {
+      "id": 8,
+      "start": 43.38,
+      "end": 47.66,
+      "text": "The solution is to start animating with sprites.",
+      "translations": {
+        "fa": "راه حل، شروع متحرک‌سازی با اسپرایت‌هاست."
+      }
+    },
+    {
+      "id": 9,
+      "start": 47.7,
+      "end": 51.92,
+      "text": "Think of a sprite like a character that lives inside your animations.",
+      "translations": {
+        "fa": "به یک اسپرایت به چشم شخصیتی نگاه کنید که داخل انیمیشن‌های شما زندگی می‌کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.96,
+      "end": 56.48,
+      "text": "At first, a sprite will pretty much just be a rectangle,",
+      "translations": {
+        "fa": "یک اسپرایت در ابتدا تقریباً فقط یه مربع است"
+      }
+    },
+    {
+      "id": 11,
+      "start": 56.52,
+      "end": 62.08,
+      "text": "but the beauty of a sprite is what it has going on behind the scenes.",
+      "translations": {
+        "fa": "ولی زیباییِ آن در چیزی‌ست که پشت پرده اتفاق میفتد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 62.12,
+      "end": 69.1,
+      "text": "When you make a sprite, it comes with properties, which are variables that store the characteristics of a sprite.",
+      "translations": {
+        "fa": "وقتی یک اسپرایت درست می‌کنید، ویژگی‌هایی دارد که همان متغیرهایی هستند که خصوصیات اسپرایت را ذخیره می‌کنند."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "frozen-hour-of-code-introduction-to-functions",
+  "youtubeId": "0eo0ESEX9DE",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "C1",
+  "durationSec": 98,
+  "title": "Frozen - Hour of Code Introduction to Functions",
+  "channel": "Code.org",
+  "tags": [
+    "career",
+    "frozen",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.27,
+      "end": 5.2,
+      "text": "One of the most important concepts in computer science is how to define new commands. How",
+      "translations": {
+        "fa": "یکی از مهمترین مفاهیم در علم کامپیوتر نحوه تعیین کردن دستورات جدید و اضافه کردن کلمات خودتان به یک زبان کامپیوتر است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.24,
+      "end": 11.24,
+      "text": "to add your own words to a computer language. Most computer languages have only about 100",
+      "translations": {
+        "fa": "یکی از مهمترین مفاهیم در علم کامپیوتر نحوه تعیین کردن دستورات جدید و اضافه کردن کلمات خودتان به یک زبان کامپیوتر است. اغلب زبان‌های کامپیوتر تنها حدود صد کلمه یا دستور دارند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.28,
+      "end": 16.96,
+      "text": "words or commands. And really, the art and magic is in defining your own new words out",
+      "translations": {
+        "fa": "اغلب زبان‌های کامپیوتر تنها حدود صد کلمه یا دستور دارند و هنر و جادوی واقعی، تعیین کلمات جدید خودتان از طریق این بلوک‌های ساخت و ساز است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 17,
+      "end": 22.86,
+      "text": "of these building blocks. We do this all the time in sports. For example, in basketball,",
+      "translations": {
+        "fa": "و هنر و جادوی واقعی، تعیین کلمات جدید خودتان از طریق این بلوک‌های ساخت و ساز است. ما این کار را همیشه در ورزش‌ انجام می‌دهیم. مثلا در بسکتبال،"
+      }
+    },
+    {
+      "id": 5,
+      "start": 22.9,
+      "end": 27.96,
+      "text": "you start by learning how to dribble, how to do a layup, how to rebound. Once you've",
+      "translations": {
+        "fa": "با یادگیری نحوه دریبل، سه گام و ریباند شروع می‌کنیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 28,
+      "end": 31.94,
+      "text": "learned these really basic moves, you learn new moves and put together these building",
+      "translations": {
+        "fa": "وقتی این حرکات پایه را یاد گرفتید، حرکات جدید را یاد می‌گیرید و این بلوک‌های سازنده را"
+      }
+    },
+    {
+      "id": 7,
+      "start": 31.98,
+      "end": 36.36,
+      "text": "blocks like a \"pick and roll\" or a \"give and go.\" You can then go from there to do more",
+      "translations": {
+        "fa": "وقتی این حرکات پایه را یاد گرفتید، حرکات جدید را یاد می‌گیرید و این بلوک‌های سازنده را برای انجام حرکاتی مثل «پیک اَند رول» (سد و چرخش) یا «گیو اَند گو» (پاس برو) کنار هم می‌گذارید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 36.4,
+      "end": 41.75,
+      "text": "complex plays. And once you learn that play and give it a name, everybody on the team",
+      "translations": {
+        "fa": "بعد می‌توانید سراغ حرکات پیچیده‌تر بروید. وقتی بازی را یاد گرفتید و روی آن اسم گذاشتید آن وقت هم‌تیمی‌هایتان می‌دانند چطور آن را انجام بدهند."
+      }
+    },
+    {
+      "id": 9,
+      "start": 41.79,
+      "end": 47.37,
+      "text": "knows how to do it. Similarly, once you've taught a computer how to do an action once",
+      "translations": {
+        "fa": "بعد می‌توانید سراغ حرکات پیچیده‌تر بروید. وقتی بازی را یاد گرفتید و روی آن اسم گذاشتید آن وقت هم‌تیمی‌هایتان می‌دانند چطور آن را انجام بدهند. به همین ترتیب، وقتی یک بار به کامپیوتر یاد بدهید چطور یک عمل را"
+      }
+    },
+    {
+      "id": 10,
+      "start": 47.41,
+      "end": 52.68,
+      "text": "using this sequence of commands, you can make up your own name for that action so it's easy",
+      "translations": {
+        "fa": "با استفاده از توالی فرمان‌ها انجام بدهد، می‌توانید اسم خودتان را برای آن عمل انتخاب کنید، تا بعداً تکرار آن راحت باشد."
+      }
+    },
+    {
+      "id": 11,
+      "start": 52.72,
+      "end": 58.21,
+      "text": "to repeat it later. When you define your own command and give it a name, that's called",
+      "translations": {
+        "fa": "با استفاده از توالی فرمان‌ها انجام بدهد، می‌توانید اسم خودتان را برای آن عمل انتخاب کنید، تا بعداً تکرار آن راحت باشد. وقتی دستور خودتان را تعریف می‌کنید و روی آن اسم می‌گذارید، به آن یک «تابع» گفته می‌شود."
+      }
+    },
+    {
+      "id": 12,
+      "start": 58.25,
+      "end": 63.36,
+      "text": "a function. When programming with blocks, you would use functions if there are a set",
+      "translations": {
+        "fa": "وقتی دستور خودتان را تعریف می‌کنید و روی آن اسم می‌گذارید، به آن یک «تابع» گفته می‌شود. هنگام برنامه‌نویسی با بلوک‌ها، اگر یک سری عمل باشند که بخواهید به دفعات از آن‌ها استفاده کنید، از توابع استفاده می‌کنید."
+      }
+    }
+  ]
+}

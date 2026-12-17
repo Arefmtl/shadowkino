@@ -1,0 +1,126 @@
+{
+  "id": "hour-of-code-wrap-up",
+  "youtubeId": "98Wft30gUQE",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 80,
+  "title": "Hour of Code - Wrap Up",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "hour",
+    "code",
+    "wrap"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.1,
+      "end": 2.96,
+      "text": "(Bobak - NASA Engineer) Hey guys, We're here at NASA's jet propulsion lab",
+      "translations": {
+        "fa": "بابک مهندس ﴿ناسا﴾ - سلام، ما در آزمایشگاه رانش رو به جلو جت ناسا هستیم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3,
+      "end": 7.96,
+      "text": "in the room where we control the Curiosity rover, which is on Mars right now exploring the planet.",
+      "translations": {
+        "fa": "در این اتاق ما کنترل مریخ نورد \"کنجکاوی\" را انجام می دهیم کنجکاوی در حال حاضر به کاوش در سیاره مریخ مشغول است"
+      }
+    },
+    {
+      "id": 3,
+      "start": 8,
+      "end": 12.66,
+      "text": "The rover navigates Mars using a computer program that works a lot like the last puzzle you just solved.",
+      "translations": {
+        "fa": "این مریخ نورد با استفاده از یک برنامه کامپیوتری هدایت می شود این برنامه کامپیوتری مانند بازی پازل میماند"
+      }
+    },
+    {
+      "id": 4,
+      "start": 12.7,
+      "end": 18.16,
+      "text": "The last bit of code you created, lays out instructions that can tell any robot how to find its way through a",
+      "translations": {
+        "fa": "آخرین کد ایجاد شده به این ربات دستورالعمل میدهد که چگونه راه خود را پیدا کند حتی در"
+      }
+    },
+    {
+      "id": 5,
+      "start": 18.2,
+      "end": 21.96,
+      "text": "non-branching maze or tunnel of any complexity or length.",
+      "translations": {
+        "fa": "پیچیده ترین و طولانی ترین تونل ممکن"
+      }
+    },
+    {
+      "id": 6,
+      "start": 22,
+      "end": 26.96,
+      "text": "It could be a zombie, a bird, a self-driving car or even a Mars rover.",
+      "translations": {
+        "fa": "این کار را میتوان روی یک انسان زنده، یک پرنده، یک ماشین و یا روی یک کاوشگر مریخ انجام داد"
+      }
+    },
+    {
+      "id": 7,
+      "start": 27,
+      "end": 31.12,
+      "text": "The code you wrote can get it where it needs to go.",
+      "translations": {
+        "fa": "کدی که شما نوشته اید می تواند آن موجود را به جایی که می خواهد ببرد"
+      }
+    },
+    {
+      "id": 8,
+      "start": 32.74,
+      "end": 34.86,
+      "text": "(Tess - Google Engineer) You may not think that you learned a lot in your first hour of code.",
+      "translations": {
+        "fa": "تس - مهندس گوگل - شما ممکن است فکر کنید که چیز زیادی در اولین ساعت کد نیا موخته اید"
+      }
+    },
+    {
+      "id": 9,
+      "start": 34.9,
+      "end": 37.26,
+      "text": "But actually, these basic concepts you just learned",
+      "translations": {
+        "fa": "اما در واقع، این مفاهیم اساسی که شما یاد گرفته اید"
+      }
+    },
+    {
+      "id": 10,
+      "start": 37.3,
+      "end": 41.16,
+      "text": "are at the heart of every program or app that you'll ever create.",
+      "translations": {
+        "fa": "در قلب هر برنامه یا نرم افزاری که شما بسازید وجود دارد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 41.2,
+      "end": 48.56,
+      "text": "So we've learned about Repeat loops, Repeat-Until statements IF statements, the IF-ELSE block But hey! Guess What?",
+      "translations": {
+        "fa": "ما در مورد حلقه های تکرار یاد گرفته ایم - عبارت تکرار تا IF-ELSE و همچنین عبارت اما میدانستید که ٱموزش"
+      }
+    },
+    {
+      "id": 12,
+      "start": 48.6,
+      "end": 51.46,
+      "text": "Don't stop here. There's tons of other stuff to learn!",
+      "translations": {
+        "fa": "در اینجا متوقف نمی شود و بسیاری از چیزهای دیگر برای یادگیری وجود دارد"
+      }
+    }
+  ]
+}

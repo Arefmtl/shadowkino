@@ -1,0 +1,54 @@
+{
+  "id": "malala-challenges-girls-to-do-the-hour-of-code",
+  "youtubeId": "cFdncBMDtP8",
+  "targetLang": "en",
+  "category": "interviews",
+  "level": "C1",
+  "durationSec": 25,
+  "title": "Malala challenges girls to do the Hour of Code",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "malala",
+    "challenges",
+    "girls"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.32,
+      "end": 6.66,
+      "text": "Every girl deserves a complete education And every girl deserves to take part in creating the technology",
+      "translations": {
+        "fa": "هر دختری شایسته یک آموزش کامل است و هر دختری شایسته شرکت در ایجاد فن آوری است"
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.7,
+      "end": 10.18,
+      "text": "that will change our world and change who runs it",
+      "translations": {
+        "fa": "که جهان ما و کسی که آن را اداره می کند را تغییر خواهد داد"
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.22,
+      "end": 17.44,
+      "text": "I challenge girls in every single country to learn one Hour of Code You can do it even if you don't have a computer",
+      "translations": {
+        "fa": "من دختران را در هر کشوری به چالش یادگیری «یک ساعت برنامه نویسی» دعوت میکنم شما می توانید این کار را انجام دهید، حتی اگر رایانه ندارید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 17.48,
+      "end": 24.51,
+      "text": "Code.org congratulates Malala on winning the Nobel peace price",
+      "translations": {
+        "fa": "Code.org به Malala به خاطر بردن جایزه صلح نوبل تبریک می‌گوید"
+      }
+    }
+  ]
+}

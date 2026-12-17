@@ -9,8 +9,22 @@ export type TargetLanguageCode = z.infer<typeof TargetLanguageCodeSchema>;
 export const LessonSourceTypeSchema = z.enum(["youtube", "local"]);
 export type LessonSourceType = z.infer<typeof LessonSourceTypeSchema>;
 
-export const CefrLevelSchema = z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]);
+export const CEFR_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+export const CefrLevelSchema = z.enum(CEFR_LEVELS);
 export type CefrLevel = z.infer<typeof CefrLevelSchema>;
+
+export type DurationBucket = "all" | "short" | "medium" | "standard" | "long";
+
+export function matchesDurationBucket(
+  durationSec: number,
+  bucket: DurationBucket
+): boolean {
+  if (bucket === "short") return durationSec < 120;
+  if (bucket === "medium") return durationSec >= 120 && durationSec < 300;
+  if (bucket === "standard") return durationSec >= 300 && durationSec < 600;
+  if (bucket === "long") return durationSec >= 600;
+  return true;
+}
 
 export const PracticeModeSchema = z.enum([
   "watch",
@@ -29,6 +43,8 @@ export const LESSON_CATEGORIES = [
   "stories",
   "daily-life",
   "music",
+  "movies-tv",
+  "interviews",
 ] as const;
 
 export const LessonCategorySchema = z.enum(LESSON_CATEGORIES);

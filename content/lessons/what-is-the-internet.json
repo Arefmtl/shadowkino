@@ -1,0 +1,125 @@
+{
+  "id": "what-is-the-internet",
+  "youtubeId": "Dxcc6ycZ73M",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "A2",
+  "durationSec": 224,
+  "title": "What is the Internet?",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "internet",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7,
+      "end": 8.76,
+      "text": "What is the internet?",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.8,
+      "end": 12.62,
+      "text": "The internet is like a popular thing.",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 3,
+      "start": 13,
+      "end": 14.55,
+      "text": "Some satellites up there.",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 4,
+      "start": 14.59,
+      "end": 19.38,
+      "text": "I picture it in my head with like waves of internet going to the phone.",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 5,
+      "start": 19.42,
+      "end": 20.94,
+      "text": "Somebody told me a cloud once.",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 6,
+      "start": 20.98,
+      "end": 23.86,
+      "text": "The internet is a lot like plumbing it's always moving.",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 7,
+      "start": 23.9,
+      "end": 27.09,
+      "text": "Most people don't have any idea where the internet came from and",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 8,
+      "start": 27.13,
+      "end": 32.92,
+      "text": "doesn't matter, they don't need to. It's sort of like asking who invented the ballpoint pen, or the flush toilet",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 9,
+      "start": 33.14,
+      "end": 37.26,
+      "text": "or the zipper. These are all things we just use every day we don't even think about the fact",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 10,
+      "start": 37.3,
+      "end": 39.72,
+      "text": "that one day somebody invented them.",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 11,
+      "start": 39.76,
+      "end": 45.04,
+      "text": "So the internet is just like that. Many, many years ago in the early 1970s",
+      "translations": {
+        "fa": ""
+      }
+    },
+    {
+      "id": 12,
+      "start": 45.08,
+      "end": 51.02,
+      "text": "my partner Bob Kahn and I began working on the design of what we now call the internet.",
+      "translations": {
+        "fa": ""
+      }
+    }
+  ]
+}

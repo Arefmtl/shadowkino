@@ -18,6 +18,8 @@ const CATEGORY_GRADIENTS: Record<LessonCategory, string> = {
   stories: "from-amber-500/80 via-rose-500/75 to-purple-700/85",
   "daily-life": "from-teal-500/80 via-emerald-500/75 to-lime-600/80",
   music: "from-fuchsia-600/80 via-pink-500/75 to-rose-600/85",
+  "movies-tv": "from-red-600/80 via-rose-600/75 to-slate-900/85",
+  interviews: "from-cyan-600/80 via-blue-600/75 to-indigo-800/85",
 };
 
 interface LessonThumbnailProps {

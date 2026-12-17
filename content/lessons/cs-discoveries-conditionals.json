@@ -1,0 +1,126 @@
+{
+  "id": "cs-discoveries-conditionals",
+  "youtubeId": "TuLIK7DcPWs",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 127,
+  "title": "CS Discoveries: Conditionals",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "discoveries",
+    "conditionals",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.82,
+      "end": 12.56,
+      "text": "The world around us is constantly changing and we do our best to adapt to different conditions.",
+      "translations": {
+        "fa": "دنیای اطراف ما دائماً در حال تغییر است و ما تمام تلاشمان را می‌کنیم تا با شرایط مختلف سازگار شویم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.6,
+      "end": 15.9,
+      "text": "If it's sunny outside wearing sunglasses is a good choice.",
+      "translations": {
+        "fa": "اگر هوا آفتابی باشد، عینک آفتابی زدن انتخاب مناسبی‌ است،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.94,
+      "end": 19,
+      "text": "But if it's raining you'll need to put on a raincoat.",
+      "translations": {
+        "fa": "ولی اگر باران ببارد،باید بارانی بپوشید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.04,
+      "end": 23.68,
+      "text": "Just like humans, computer programs also change depending on different conditions.",
+      "translations": {
+        "fa": "کامپیوترها هم درست مثل انسان‌ها در شرایط مختلف تغییر می‌کنند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.72,
+      "end": 27.9,
+      "text": "To make our programs responsive we use conditional statements.",
+      "translations": {
+        "fa": "ما برای پاسخگو کردن برنامه‌هایمان از عبارات شرطی استفاده می‌کنیم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 27.94,
+      "end": 34.56,
+      "text": "Conditional statements are commands that run a specific block of code only if something is true.",
+      "translations": {
+        "fa": "عبارات شرطی دستوراتی هستند که یک بلوک کد خاص را فقط «اگر» چیزی درست باشد، اجرا می‌کنند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.6,
+      "end": 37.74,
+      "text": "The simplest conditional is an if statement.",
+      "translations": {
+        "fa": "ساده‌ترین عبارت شرطی، گزاره‌ی «if» است."
+      }
+    },
+    {
+      "id": 8,
+      "start": 37.78,
+      "end": 44.44,
+      "text": "An if statement uses a boolean expression to ask a true or false question and then runs the code inside",
+      "translations": {
+        "fa": "گزاره‌ی if ‌از یک عبارت «Boolean» برای پرسیدن یک سوال درست یا غلط استفاده می‌کند و بعد کد را در داخل اجرا می‌کند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 44.48,
+      "end": 49,
+      "text": "if the boolean evaluates to true, like this.",
+      "translations": {
+        "fa": "و بعد کد را در داخل اجرا می‌کند و اگر پاسخ «درست» باشد کد را اجرا می‌کند، این شکلی:"
+      }
+    },
+    {
+      "id": 10,
+      "start": 49.04,
+      "end": 52.8,
+      "text": "Let's look at an example of conditionals in action.",
+      "translations": {
+        "fa": "بیایید در عمل به یک نمونه از شرط ها نگاه کنیم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 54.18,
+      "end": 56.82,
+      "text": "First we'll create a sprite.",
+      "translations": {
+        "fa": "اول باید یک اسپرایت ایجاد کنیم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 57.42,
+      "end": 61.72,
+      "text": "Then we'll use the draw function to draw the background",
+      "translations": {
+        "fa": "بعد از تابع «ترسیم» (draw) برای ترسیم پس‌زمینه استفاده می‌کنیم"
+      }
+    }
+  ]
+}

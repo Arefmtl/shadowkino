@@ -1,0 +1,117 @@
+{
+  "id": "web-development-using-a-stylesheet",
+  "youtubeId": "VgBVKlpLqsE",
+  "targetLang": "en",
+  "category": "music",
+  "level": "B1",
+  "durationSec": 71,
+  "title": "Web Development: Using a Stylesheet",
+  "channel": "Code.org",
+  "tags": [
+    "music",
+    "development",
+    "using",
+    "stylesheet"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.62,
+      "end": 10.7,
+      "text": "Now we know how to create rule sets in CSS, but where do we put them?",
+      "translations": {
+        "fa": "حالا می‌دانیم چطور مجموعه قوانین را در CSS ایجاد کنیم، ولی آن‌ها را باید کجا قرار بدهیم؟"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.74,
+      "end": 13.92,
+      "text": "And how will our web page know how to apply these rules?",
+      "translations": {
+        "fa": "و صفحه وب‌مان از کجا می‌داند چطور این قوانین را اعمال کند؟"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.58,
+      "end": 20.06,
+      "text": "All of our CSS rules will live in a file separate from the HTML.",
+      "translations": {
+        "fa": "تمام قوانین CSS ما در یک فایل، جدا از HTML، زندگی می‌کنند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.1,
+      "end": 23.96,
+      "text": "We'll refer to this file is the style sheet for the web page.",
+      "translations": {
+        "fa": "ما به این فایل «شیوه‌نامه‌ی صفحه وب» می‌گوییم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.78,
+      "end": 28.42,
+      "text": "The file name usually ends in dot CSS.",
+      "translations": {
+        "fa": "نام فایل معمولاً به .CSS ختم می‌شود."
+      }
+    },
+    {
+      "id": 6,
+      "start": 30,
+      "end": 34.2,
+      "text": "Now our style sheet exists, but the web page doesn't know about it yet.",
+      "translations": {
+        "fa": "حالا شیوه‌نامه‌مان وجود دارد، ولی صفحه وب هنوز از آن اطلاع ندارد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 34.24,
+      "end": 40.04,
+      "text": "We need to add a link element in HTML file telling it about the style sheet.",
+      "translations": {
+        "fa": "باید یک عنصر پیوند به فایل HTML اضافه کنیم که در مورد شیوه‌نامه به صفحه وب بگوید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 40.08,
+      "end": 45.98,
+      "text": "When the browser goes to load the contents of the web page, it will see that link element for the style",
+      "translations": {
+        "fa": "وقتی مرورگر شروع به بارگیری محتویات وب می‌کند عنصر پیوند به شیوه‌نامه را می‌بیند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 46.02,
+      "end": 51.02,
+      "text": "sheet and use those style rules to figure out how page should be displayed.",
+      "translations": {
+        "fa": "و از آن قوانین سبک‌دهی برای تعیین نحوه‌ی نمایش صفحه استفاده می‌کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.06,
+      "end": 55.84,
+      "text": "To add a link to the stylesheet, we add the link tag.",
+      "translations": {
+        "fa": "برای اضافه کردن پیوند به شیوه‌نامه، تگ پیوند راو اضافه می‌کنیم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 56.54,
+      "end": 65.81,
+      "text": "Inside the tag, we specify that the link is to a style sheet and and the name of the CSS file.",
+      "translations": {
+        "fa": "در داخل تگ، اینکه این پیوند به یک شیوه‌نامه هست را مشخص و نامِ فایل CSS را اضافه می‌کنیم."
+      }
+    }
+  ]
+}

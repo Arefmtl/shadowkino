@@ -1,0 +1,126 @@
+{
+  "id": "sprites-in-action",
+  "youtubeId": "VUmZ2IsFAGo",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B1",
+  "durationSec": 106,
+  "title": "Sprites In Action",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "sprites",
+    "action",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.83,
+      "end": 11.45,
+      "text": "Now that you've learned how to use Sprite Lab, you're going to want to make your program react",
+      "translations": {
+        "fa": "حالا که یادگرفتید چگونه از آزمایشگاه تصاویر دوبعدی استفاده کنید قرار است کاری کنید که برنامه تان وقتی کسی با آن بازی می کند واکنش نشان دهد"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.49,
+      "end": 12.87,
+      "text": "when someone plays with it.",
+      "translations": {
+        "fa": "برنامه تان وقتی کسی با آن بازی می کند واکنش نشان دهد برای این کار شما از"
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.33,
+      "end": 15.75,
+      "text": "To do that, you're going to use events.",
+      "translations": {
+        "fa": "برای این کار شما از بلوک وقایع استفاده می کنید بلوکهایی مثل \"زمانی که کلیک شد\""
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.22,
+      "end": 21.42,
+      "text": "Blocks like `when clicked` and `while touches` are called event blocks.",
+      "translations": {
+        "fa": "بلوک وقایع استفاده می کنید بلوکهایی مثل \"زمانی که کلیک شد\" و \"درحالیکه لمس می شود\" بلوک وقایع نامیده می شوند کدی که به یک بلوک واقعه وصل است"
+      }
+    },
+    {
+      "id": 5,
+      "start": 21.8,
+      "end": 29.06,
+      "text": "The code connected to an event block runs when the approprite input, like a click or a tap, is detected.",
+      "translations": {
+        "fa": "کدی که به یک بلوک واقعه وصل است زمانی که یک ورودی مناسب مثل یک کلیک یا ضربه شناسایی می شود اجرا می شود. به عنوان مثال،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 31.99,
+      "end": 36.51,
+      "text": "For example, if you attach this `change size by` block",
+      "translations": {
+        "fa": "یک کلیک یا ضربه شناسایی می شود اجرا می شود. به عنوان مثال، اگر بلوک تغییر اندازه را به"
+      }
+    },
+    {
+      "id": 7,
+      "start": 36.55,
+      "end": 45.77,
+      "text": "to the `when Alien 1 clicked` event the sprite will change size when it's clicked.",
+      "translations": {
+        "fa": "واقعه وقتی که کلیک شد وصل کنید وقتی که کلیک می شود اندازه تصویر تغییر می کند توجه داشته باشید که بلوک وقایع"
+      }
+    },
+    {
+      "id": 8,
+      "start": 49.69,
+      "end": 53,
+      "text": "Notice that event blocks don't snap into your main program.",
+      "translations": {
+        "fa": "توجه داشته باشید که بلوک وقایع داخل برنامه اصلی شما نمی شود"
+      }
+    },
+    {
+      "id": 9,
+      "start": 53.04,
+      "end": 55.72,
+      "text": "Instead, they create little programs of their own.",
+      "translations": {
+        "fa": "و درعوض، برنامه های کوچک خود را ایجاد می کند. به یادداشته باشید که حتی اگر"
+      }
+    },
+    {
+      "id": 10,
+      "start": 57.4,
+      "end": 63.37,
+      "text": "Remember that even if the event only happens one time, behaviors will go until you stop.",
+      "translations": {
+        "fa": "را ایجاد می کند. به یادداشته باشید که حتی اگر واقعه یک بار اتفاق افتاد آن رفتار تاوقتی شما به آن بگویید متوقف شود ادامه می یابد."
+      }
+    },
+    {
+      "id": 11,
+      "start": 65.21,
+      "end": 70.17,
+      "text": "You can use a `stops` block if you don't want multiple events to combine behaviors.",
+      "translations": {
+        "fa": "شما می توانید از بلوک توقف استفاده کنید اگر نمی خواهید از بلوکهای متعدد برای ترکیب رفتار استفاده کنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 92.39,
+      "end": 96.82,
+      "text": "Using events, you can create imaginative programs and interactive worlds.",
+      "translations": {
+        "fa": "با استفاده از وقایع می توانید برنامه های تخیلی بسازید و با جهان تعامل داشته باشید"
+      }
+    }
+  ]
+}

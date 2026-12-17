@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-what-is-computer-science",
+  "youtubeId": "HsXaVV6fFDY",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "A1",
+  "durationSec": 125,
+  "title": "Unplugged - What is Computer Science?",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "unplugged",
+    "computer",
+    "science"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.51,
+      "end": 9.88,
+      "text": "What do you want to be when you grow up Olivia?",
+      "translations": {
+        "fa": "وقتی بزرگ شدی میخوای چی کاره بشی اولیویا؟ - هوممم، یک فضانورد."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.92,
+      "end": 10.88,
+      "text": "Umm, an astronaut!",
+      "translations": {
+        "fa": "وقتی بزرگ شدی میخوای چی کاره بشی اولیویا؟ - هوممم، یک فضانورد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.92,
+      "end": 13.94,
+      "text": "Do you happen to know what a computer programmer is?",
+      "translations": {
+        "fa": "آیا برای شما اتفاق افتاده که بدانید برنامه نویس کامپیوتر چه کاری انجام می دهد؟"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.98,
+      "end": 16.56,
+      "text": "Yeahh, umm, no. Umm, what what?",
+      "translations": {
+        "fa": "اِاِاِ، نه. هوممم، صبر کنید، چی؟"
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.6,
+      "end": 18.96,
+      "text": "I'm not really sure how to explain it.",
+      "translations": {
+        "fa": "هوممم، صبر کنید، چی؟ من واقعا نمیدانم که چطور آن را توضیح بدهم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 19,
+      "end": 20.87,
+      "text": "Computer programming is pretty simple.",
+      "translations": {
+        "fa": "(Makinde - مهندس در Pinterest) برنامه نویسی کامپیوتر واقعا ساده است."
+      }
+    },
+    {
+      "id": 7,
+      "start": 20.91,
+      "end": 22.77,
+      "text": "It's a set of instructions, like a recipe.",
+      "translations": {
+        "fa": "مجموعه ای از دستورالعمل هاست، مثل یک دستور غذا."
+      }
+    },
+    {
+      "id": 8,
+      "start": 22.81,
+      "end": 27.07,
+      "text": "You have to follow them step by step to get the end result you want.",
+      "translations": {
+        "fa": "شما باید گام به گام آن ها را انجام بدهید تا به نتیجه نهایی که می خواهید برسید. علوم رایانه در واقع"
+      }
+    },
+    {
+      "id": 9,
+      "start": 27.11,
+      "end": 31.4,
+      "text": "Computer science is a way to impact the world.",
+      "translations": {
+        "fa": "علوم رایانه در واقع راهی برای تحت تاثیر قرار دادن جهان است."
+      }
+    },
+    {
+      "id": 10,
+      "start": 31.44,
+      "end": 36.89,
+      "text": "It can be music videos, it can be games, detect whether or not someone is related to someone else.",
+      "translations": {
+        "fa": "می تواند به صورت موزیک ویدیو باشد، یا به صورت بازی. (تس - مهندس گوگل) تشخیص این که آیا کسی با شخص دیگری در ارتباط هست یا نه. شما می توانید، شما می فهمید، دوستان دیگر افراد را پیدا کنید،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 36.93,
+      "end": 38.38,
+      "text": "Find you know, people's friends.",
+      "translations": {
+        "fa": "شما می توانید، شما می فهمید، دوستان دیگر افراد را پیدا کنید،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 38.42,
+      "end": 41.85,
+      "text": "You can do all sorts of other crazy things that actually save lives.",
+      "translations": {
+        "fa": "شما می توانید کارهای عجیب زیادی را انجام دهید، مثلا به طور عملی زندگی افرادی را نجات دهید."
+      }
+    }
+  ]
+}

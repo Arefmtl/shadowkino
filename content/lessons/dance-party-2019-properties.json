@@ -1,0 +1,126 @@
+{
+  "id": "dance-party-2019-properties",
+  "youtubeId": "VtXSKMtHAA8",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 173,
+  "title": "Dance Party 2019 - Properties",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "dance",
+    "party",
+    "2019"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.42,
+      "end": 15.36,
+      "text": "My name is Maria, I'm a junior at the University of Washington, and I'm an Amazon future engineer.",
+      "translations": {
+        "fa": "من ماریا هستم، دانشجوی سال سوم دانشگاه واشنگتن، و یکی از مهندسان آمازون در آینده."
+      }
+    },
+    {
+      "id": 2,
+      "start": 16.96,
+      "end": 19.96,
+      "text": "I love computer science because it incorporates problem-solving",
+      "translations": {
+        "fa": "من عاشق علوم کامپیوترم چون دربرگیرنده حل مسئله و"
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.1,
+      "end": 24.34,
+      "text": "and critical thinking, and after putting hours of work into something,",
+      "translations": {
+        "fa": "تفکر نقادانه هست و پس از ساعت‌ها کار روی چیزی،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.6,
+      "end": 28.44,
+      "text": "you can get something really cool and rewarding out of it.",
+      "translations": {
+        "fa": "می‌شه نتیجه بسیار جالب و مفیدی ازش به دست آورد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 32.78,
+      "end": 36.34,
+      "text": "So far, you've had a chance to play with some different types of dancers,",
+      "translations": {
+        "fa": "تا الان این فرصت رو داشتید که با رقصنده‌های مختلف بازی کنید،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 37.42,
+      "end": 41.68,
+      "text": "and you've programmed them to do different types of dance moves.",
+      "translations": {
+        "fa": "و اونها رو طوری برنامه‌نویسی کردید که حرکات رقص مختلفی انجام بدن."
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.92,
+      "end": 44.24,
+      "text": "But how do these moves really work?",
+      "translations": {
+        "fa": "اما واقعاً این حرکات چطور کار می‌کنن؟"
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.62,
+      "end": 48.72,
+      "text": "Every dance move is made up of a series of images called frames.",
+      "translations": {
+        "fa": "هر حرکت رقص از مجموعه‌ای از تصاویر به نام فریم تشکیل شده."
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.76,
+      "end": 52.66,
+      "text": "Each frame is slightly different from the one before it.",
+      "translations": {
+        "fa": "هر فریم کمی با فریم قبلی متفاوته."
+      }
+    },
+    {
+      "id": 10,
+      "start": 52.92,
+      "end": 55.94,
+      "text": "When your program runs, your computer shows one frame after another.",
+      "translations": {
+        "fa": "با اجرای برنامه، کامپیوتر فریم‌ها رو یکی پس از دیگری نشون می‌ده."
+      }
+    },
+    {
+      "id": 11,
+      "start": 56.72,
+      "end": 59.88,
+      "text": "They're shown so fast, that it looks like the dancer is moving.",
+      "translations": {
+        "fa": "سرعت نمابش اونها اونقدر سریعه که انگار رقصنده در حال حرکته."
+      }
+    },
+    {
+      "id": 12,
+      "start": 60.38,
+      "end": 62.96,
+      "text": "This is the secret behind all animation.",
+      "translations": {
+        "fa": "این راز پشت همه انیمیشن‌هاست."
+      }
+    }
+  ]
+}

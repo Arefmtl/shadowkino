@@ -1,0 +1,126 @@
+{
+  "id": "unplugged-20hr-wrap-up",
+  "youtubeId": "Rbi7keldjZY",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "C1",
+  "durationSec": 79,
+  "title": "Unplugged - 20hr Wrap Up",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "unplugged",
+    "20hr",
+    "wrap"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 9.06,
+      "end": 15.57,
+      "text": "So now it's time to step back and take a birds eye view of everything you've done in these past nineteen lessons.",
+      "translations": {
+        "fa": "حالا وقت آن رسیده که به عقب برگردیم و نگاهی گذارا بر آن چه که در 19 درس گذشته انجام داده اید بیندازیم. اکنون زمان بسیار خوبی برای گفتن این موضوع به دانش آموزان است"
+      }
+    },
+    {
+      "id": 2,
+      "start": 15.61,
+      "end": 20.77,
+      "text": "This is a great time to call out to students that what they've just done is a huge achievement.",
+      "translations": {
+        "fa": "اکنون زمان بسیار خوبی برای گفتن این موضوع به دانش آموزان است که آن چه آن ها انجام داده اند یک دستاورد بزرگ است. آن ها در این آموزش ها بیشتر آن چه را که"
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.81,
+      "end": 26.07,
+      "text": "They've learned more over these lessons than most adults know about computer science.",
+      "translations": {
+        "fa": "آن ها در این آموزش ها بیشتر آن چه را که اکثر بزرگسالان تا به حال در مورد علوم رایانه می دانند یاد گرفته اند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 26.11,
+      "end": 30.3,
+      "text": "Discuss as a class or in small groups about their favorite lessons.",
+      "translations": {
+        "fa": "به صورت یک کلاس یا در گروه های کوچکی در مورد درس های مورد علاقه خود بحث کنید. هنگامی که نگاهی به چیزهایی که یاد گرفته اید می اندازید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.34,
+      "end": 36.03,
+      "text": "Once you take a look back at everything you've learned, this is where your students' creativity can shine.",
+      "translations": {
+        "fa": "هنگامی که نگاهی به چیزهایی که یاد گرفته اید می اندازید این جایی است که در آن خلاقیت دانش آموزانتان می تواند بدرخشد. آن ها به دو گروه تقسیم کنید تا یک درس برای یادگیری بدون رایانه برای خود ایجاد کنند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 36.07,
+      "end": 40.92,
+      "text": "Split them into groups and have them create an unplugged lesson of their own.",
+      "translations": {
+        "fa": "آن ها به دو گروه تقسیم کنید تا یک درس برای یادگیری بدون رایانه برای خود ایجاد کنند. به هر گروه مفاهیم کلیدی مانند توابع و الگوریتم را اختصاص بدهید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 40.96,
+      "end": 45.9,
+      "text": "Assign each group a key concept, like functions or algorithms and have lots of craft materials",
+      "translations": {
+        "fa": "به هر گروه مفاهیم کلیدی مانند توابع و الگوریتم را اختصاص بدهید. و مقدار زیادی از مواد اولیه هنری برای استفاده به دستشان بدهید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 45.94,
+      "end": 48.36,
+      "text": "on hand for them to use.",
+      "translations": {
+        "fa": "و مقدار زیادی از مواد اولیه هنری برای استفاده به دستشان بدهید. هر گروه درس یادگیری بدون رایانه جدید خود را ارائه نماید"
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.4,
+      "end": 52.84,
+      "text": "Have each group present their new unplugged activity or even set aside another day to",
+      "translations": {
+        "fa": "هر گروه درس یادگیری بدون رایانه جدید خود را ارائه نماید و یا حتی برای یک روز دیگر را تعیین کنید"
+      }
+    },
+    {
+      "id": 10,
+      "start": 52.88,
+      "end": 55.98,
+      "text": "do a few of the student created activities.",
+      "translations": {
+        "fa": "برای انجام تعدادی از فعالیت های که توسط دانش آموزان ایجاد شده است. از هر کسی که این جا در Code.org هست،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 56.02,
+      "end": 61.17,
+      "text": "From everyone here at Code.org, we hope you've had a TON of fun during this course.",
+      "translations": {
+        "fa": "از هر کسی که این جا در Code.org هست، ما امیدواریم که شما یک تن تفریح و سرگرمی در این دوره داشته اید"
+      }
+    },
+    {
+      "id": 12,
+      "start": 61.21,
+      "end": 66.83,
+      "text": "And whether your dream is to create the best new app, use programming to help cure diseases,",
+      "translations": {
+        "fa": "و به رویایتان برای ایجاد برنامه جدید و بهتر برسید، از برنامه نویسی برای کمک به درمان بیماران استفاده کنید،"
+      }
+    }
+  ]
+}

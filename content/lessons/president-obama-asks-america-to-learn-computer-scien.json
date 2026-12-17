@@ -1,0 +1,126 @@
+{
+  "id": "president-obama-asks-america-to-learn-computer-scien",
+  "youtubeId": "6XvmhE1J9PY",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 78,
+  "title": "President Obama asks America to learn computer science",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "president",
+    "obama",
+    "asks"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.6,
+      "end": 5.76,
+      "text": "Hi everybody. This week I'm proud to join the students, teachers, businesses and",
+      "translations": {
+        "fa": ".سلام به همه این هفته من افتخار می کنم که بپیوندم به دانش آموزان، معلمان، شرکتها و"
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.8,
+      "end": 11.43,
+      "text": "non-profit organizations taking big new steps to support computer science in America's schools.",
+      "translations": {
+        "fa": "سازمان های غیر انتفاعی که با برداشتن گام های بزرگ و جدید در جهت پشتیبانی از .علوم کامپیوتر در مدارس آمریکا هستند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.47,
+      "end": 16.96,
+      "text": "Learning these skills isn't just important for your future, it's important for our country's future.",
+      "translations": {
+        "fa": "،یادگیری این مهارت ها نه تنها برای آینده شما مهم هست .بلکه برای آینده کشورمان هم مهم هست"
+      }
+    },
+    {
+      "id": 4,
+      "start": 17,
+      "end": 21.26,
+      "text": "If we want America to stay on the cutting edge, we need young Americans, like you,",
+      "translations": {
+        "fa": "،اگر می خواهیم امریکا دربالاترین جایگاههای عرصه نوآوری باقی بماند ،ما نیازمند جوانان آمریکایی هستیم، مانند شما"
+      }
+    },
+    {
+      "id": 5,
+      "start": 21.3,
+      "end": 26.18,
+      "text": "to master the tools and technology that will change the way we do just about everything.",
+      "translations": {
+        "fa": "تا درابزار و فن آوری هایی مهارت پیدا کنند .که روش کار ما را در همه زمینه ها تغییر خواهد داد"
+      }
+    },
+    {
+      "id": 6,
+      "start": 26.22,
+      "end": 29.96,
+      "text": "That's why I'm asking you to get involved.",
+      "translations": {
+        "fa": ".به همین دلیل از شما می خواهم که همکاری کنید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 30,
+      "end": 32.96,
+      "text": "Don't just buy a new video game, make one.",
+      "translations": {
+        "fa": "،فقط یک بازی ویدیویی جدید نخرید .یکی هم بسازید"
+      }
+    },
+    {
+      "id": 8,
+      "start": 33,
+      "end": 36.96,
+      "text": "Don't just download the latest app, help design it.",
+      "translations": {
+        "fa": "،جدیدترین نرم افزار را فقط دانلود نکنید .در طراحی آن کمک کنید"
+      }
+    },
+    {
+      "id": 9,
+      "start": 37,
+      "end": 39.96,
+      "text": "Don't just play on your phone, program it.",
+      "translations": {
+        "fa": "،فقط روی گوشی تلفن همراه خود بازی نکنید .برای آن برنامه نویسی کنید"
+      }
+    },
+    {
+      "id": 10,
+      "start": 40,
+      "end": 46.01,
+      "text": "No one's born a computer scientist, but with a little hard work, and some math and science,",
+      "translations": {
+        "fa": "،هیچ کس یک دانشمند علوم کامپیوتر به دنیا نیامده است اما با کمی کوشش، و کمی ریاضی و علوم"
+      }
+    },
+    {
+      "id": 11,
+      "start": 46.05,
+      "end": 48.76,
+      "text": "just about anyone can become one.",
+      "translations": {
+        "fa": ".این برای هر کسی امکان پذیراست"
+      }
+    },
+    {
+      "id": 12,
+      "start": 48.8,
+      "end": 51.06,
+      "text": "This week is your chance to give it a shot.",
+      "translations": {
+        "fa": ".این هفته فرصت شماست تا این را امتحان کنید"
+      }
+    }
+  ]
+}

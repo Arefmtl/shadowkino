@@ -59,7 +59,12 @@
     "emptySearch": "هیچ درسی با این فیلتر پیدا نشد.",
     "startPractice": "شروع مرور درس",
     "loadMore": "نمایش درس‌های بیشتر ({remaining} مورد دیگر)",
-    "showingCount": "نمایش {shown} از {total} درس"
+    "showingCount": "نمایش {shown} از {total} درس",
+    "durationAll": "همه زمان‌ها",
+    "durationShort": "زیر ۲ دقیقه",
+    "durationMedium": "۲ تا ۵ دقیقه",
+    "durationStandard": "۵ تا ۱۰ دقیقه",
+    "durationLong": "بالای ۱۰ دقیقه"
   },
   "about": {
     "badge": "پروژه متن‌باز و رایگان (مجوز MIT)",
@@ -159,7 +164,7 @@
   },
   "footer": {
     "openSource": "متن‌باز تحت مجوز MIT — داده‌ها کاملاً در مرورگر شما می‌مانند.",
-    "version": "نسخه ۱.۰ (متن‌باز)",
+    "version": "نسخه ۱.۰.۱ (متن‌باز)",
     "exploreTitle": "کاوش",
     "projectTitle": "پروژه",
     "builtBy": "طراحی و توسعه توسط",
@@ -172,7 +177,9 @@
     "tech-coding": "برنامه‌نویسی و فناوری",
     "stories": "داستان و زندگی‌نامه",
     "daily-life": "سبک زندگی و تمرکز",
-    "music": "موسیقی و ترانه"
+    "music": "موسیقی و ترانه",
+    "movies-tv": "فیلم و سریال",
+    "interviews": "مصاحبه و مکالمه"
   },
   "lessonPicker": {
     "trigger": "تغییر ویدیو",

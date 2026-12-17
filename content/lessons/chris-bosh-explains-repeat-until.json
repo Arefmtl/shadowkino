@@ -1,0 +1,72 @@
+{
+  "id": "chris-bosh-explains-repeat-until",
+  "youtubeId": "jsUN0NV5RfQ",
+  "targetLang": "en",
+  "category": "interviews",
+  "level": "B2",
+  "durationSec": 25,
+  "title": "Chris Bosh explains REPEAT UNTIL",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "chris",
+    "bosh",
+    "explains"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 2.96,
+      "text": "Every athlete knows that you get good by practicing,",
+      "translations": {
+        "fa": "هر ورزشکاری می داند که با تمرین زیاد و"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3,
+      "end": 7.36,
+      "text": "by repeating the same moves until you get really good, or until you reach your goal.",
+      "translations": {
+        "fa": "با تکرار یک حرکت است که شما واقعا پیشرفت می کنید و به هدف خود می رسید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.4,
+      "end": 12.16,
+      "text": "When I was in high school, I wouldn't leave practice until I made 10 free throws in a row.",
+      "translations": {
+        "fa": "وقتی که من در دبیرستان بودم تمرین را ترک نمی کردم تا زمانی که 10 گل در یک ردیف زده باشم"
+      }
+    },
+    {
+      "id": 4,
+      "start": 12.2,
+      "end": 16.46,
+      "text": "Similarly, when you get to a computer program and repeat a command",
+      "translations": {
+        "fa": "به همین ترتیب، هنگامی که شما به یک برنامه کامپیوتری یک دستور تکرار"
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.5,
+      "end": 20.96,
+      "text": "you can give it an exact number of times to repeat, or you can define a goal,",
+      "translations": {
+        "fa": "میدهید، شما می توانید تعداد دقیق تکرار را مشخص کنید و یا برای آن یک هدف تعریف کنید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 21,
+      "end": 25.15,
+      "text": "and tell it to repeat the command until it reaches some goal.",
+      "translations": {
+        "fa": "به طوری که دستور را تکرار کند تا زمانی که به آن هدف برسد"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "hello-world-do-what-you-want",
+  "youtubeId": "9RwiltjUy_0",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 156,
+  "title": "Hello World - Do What You Want",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "hello",
+    "world",
+    "want"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.13,
+      "end": 12.67,
+      "text": "Congratulations, you've just learned the basics of computer science.",
+      "translations": {
+        "fa": "تبریک، حالا دیگه مبانی علوم کامپیوتر رو یاد گرفتید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.18,
+      "end": 16.55,
+      "text": "Now you can use Sprite Lab to create whatever you want.",
+      "translations": {
+        "fa": "حالا می‌تونید با آزمایشگاه اسپرایت هر چیزی که دوست دارید، بسازید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 18.98,
+      "end": 21.52,
+      "text": "You'll see a button that says costumes.",
+      "translations": {
+        "fa": "دکمه لباس رو می‌بینید؟"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.56,
+      "end": 27.36,
+      "text": "When you click on it, you can choose new Sprite costumes from a library.",
+      "translations": {
+        "fa": "وقتی روی اون کلیک کنید، می‌تونید از کتابخونه، لباس‌های جدید برای اسپرایت انتخاب کنید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 29.28,
+      "end": 32.78,
+      "text": "You can also draw your own.",
+      "translations": {
+        "fa": "همچنین می‌تونید خودتون لباس طراحی کنید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 36.91,
+      "end": 40.53,
+      "text": "Once you have a costume you like, go back to your code.",
+      "translations": {
+        "fa": "بعد از انتخاب لباس مدنظر به کُدتون برگردید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.37,
+      "end": 44.75,
+      "text": "Now select that costume for your Sprite.",
+      "translations": {
+        "fa": "حالا اون لباس رو برای اسپریت خود انتخاب کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 46.88,
+      "end": 51.75,
+      "text": "If you look in the tool box, you'll find some brand new blocks that you haven't seen before.",
+      "translations": {
+        "fa": "اگه به جعبه ابزار نگاه کنید، بلوک‌های جدیدی رو می‌بینید که تابه‌حال ندیدین."
+      }
+    },
+    {
+      "id": 9,
+      "start": 52.43,
+      "end": 56.1,
+      "text": "For example, there are lots of behavior blocks",
+      "translations": {
+        "fa": "برای مثال، کلی بلوک «رفتار» هست که"
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.14,
+      "end": 60.6,
+      "text": "that will allow you to get your sprite moving in fun and interesting ways.",
+      "translations": {
+        "fa": "باعث می‌شه اسپرایت‌تون حرکات جذاب و جالب بزنه."
+      }
+    },
+    {
+      "id": 11,
+      "start": 62.56,
+      "end": 68.77,
+      "text": "You can use the when touches event block to control what happens when two sprites bump into each other.",
+      "translations": {
+        "fa": "می‌تونید از بلوک رویداد «هنگام لمس» برای کنترل اتفاقات موقع برخورد دو اسپرایت استفاده کنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 72.95,
+      "end": 81.58,
+      "text": "Look for the create effect block, this powerful block can be used to make a whole bunch of sprites that burst",
+      "translations": {
+        "fa": "دنبال بلوک «ایجاد افکت» بگردید، از این بلوک قدرتمند می‌شه برای ساختن یک دسته کامل از اسپرایت‌ها استفاده کرد"
+      }
+    }
+  ]
+}

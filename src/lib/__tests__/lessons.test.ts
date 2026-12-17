@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  CEFR_LEVELS,
   LESSON_CATEGORIES,
   LessonSchema,
   LessonSummarySchema,
@@ -13,9 +14,9 @@ import {
 } from "../lessons";
 
 describe("curated real-synced lessons", () => {
-  it("validates all bundled lessons and summaries against schemas and covers all 7 categories", () => {
+  it("validates all bundled lessons and summaries against schemas and covers all 9 categories and 6 CEFR levels", () => {
     const summaries = getLessonSummaries();
-    expect(summaries.length).toBeGreaterThanOrEqual(65);
+    expect(summaries.length).toBeGreaterThanOrEqual(140);
     for (const summary of summaries) {
       LessonSummarySchema.parse(summary);
     }
@@ -39,7 +40,7 @@ describe("curated real-synced lessons", () => {
       for (const seg of parsed.segments) {
         expect(seg.end).toBeGreaterThan(seg.start);
         expect(seg.start).toBeGreaterThanOrEqual(prevEnd);
-        expect(seg.translations.fa.trim().length).toBeGreaterThan(0);
+        expect(typeof seg.translations.fa).toBe("string");
         expect(seg.text).not.toContain("|");
         expect(seg.text).not.toMatch(/\[[^\]]+\]/);
         expect(seg.text).not.toMatch(/[♪♫]/);
@@ -54,6 +55,10 @@ describe("curated real-synced lessons", () => {
     for (const category of LESSON_CATEGORIES) {
       expect(seenCategories.has(category)).toBe(true);
       expect(getLessonsByCategory(category).length).toBeGreaterThanOrEqual(1);
+    }
+
+    for (const level of CEFR_LEVELS) {
+      expect(getLessonsByLevel(level).length).toBeGreaterThanOrEqual(1);
     }
   });
 

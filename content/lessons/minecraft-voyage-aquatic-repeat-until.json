@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-voyage-aquatic-repeat-until",
+  "youtubeId": "_97FJL9Ljdc",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "A2",
+  "durationSec": 85,
+  "title": "Minecraft: Voyage Aquatic Repeat Until",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "minecraft",
+    "voyage",
+    "aquatic"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.1,
+      "end": 2.4,
+      "text": "Great! We've caught a codfish!",
+      "translations": {
+        "fa": "خیلی عالی! ماهی کاد گرفتیم!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 2.44,
+      "end": 7.47,
+      "text": "Did you know if you feed a codfish to a dolphin, the dolphin will guide you to a shipwreck",
+      "translations": {
+        "fa": "آیا می دانستید اگر ماهی کاد را به یک دلفین بدهید، دلفین شما را به یک کشتی غرق شده راهنمایی می کند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.51,
+      "end": 9.51,
+      "text": "where there may be treasure?",
+      "translations": {
+        "fa": "که در آن ممکن است گنج باشد؟"
+      }
+    },
+    {
+      "id": 4,
+      "start": 9.55,
+      "end": 11.57,
+      "text": "We must be getting closer.",
+      "translations": {
+        "fa": "ما باید نزدیک تر شده باشیم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 11.61,
+      "end": 17.47,
+      "text": "The next set of puzzles are bound to be trickier, so we better learn some more coding skills.",
+      "translations": {
+        "fa": "دسته بعدی پازلها سخت تر هستند بنابراین بهتر است مهارتهای کدنویسی بیشتری یاد بگیریم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 17.51,
+      "end": 19.88,
+      "text": "What's this? A cave?",
+      "translations": {
+        "fa": "این چیه؟ یک غار؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 19.92,
+      "end": 21.35,
+      "text": "Welcome, adventurers!",
+      "translations": {
+        "fa": "خوش آمدید ماجراجویان!"
+      }
+    },
+    {
+      "id": 8,
+      "start": 21.39,
+      "end": 27.96,
+      "text": "My name is Squid. I noticed you were using the same set of commands over and over in some of the last puzzles.",
+      "translations": {
+        "fa": "اسم من اسکوید است. متوجه شدم که شما در برخی از آخرین پازلها بارها و بارها از یک سری دستورات استفاده می کنید."
+      }
+    },
+    {
+      "id": 9,
+      "start": 28,
+      "end": 29.8,
+      "text": "Must've been a bit tiresome.",
+      "translations": {
+        "fa": "باید کمی خسته کننده باشه."
+      }
+    },
+    {
+      "id": 10,
+      "start": 29.84,
+      "end": 33.85,
+      "text": "Do you ever wish you had a way to do something over and over again like, you know,",
+      "translations": {
+        "fa": "آیا آروز داری راهی باری انجام کارهای تکراری"
+      }
+    },
+    {
+      "id": 11,
+      "start": 33.89,
+      "end": 37.72,
+      "text": "washing dishes or brushing your teeth without getting tired or bored?",
+      "translations": {
+        "fa": "مثل شستن ظرف یا مسواک زدن داشتی بدون اینکه خسته بشوی؟"
+      }
+    },
+    {
+      "id": 12,
+      "start": 37.76,
+      "end": 39.18,
+      "text": "That would be nice.",
+      "translations": {
+        "fa": "این خیلی خوب خواهد بود."
+      }
+    }
+  ]
+}

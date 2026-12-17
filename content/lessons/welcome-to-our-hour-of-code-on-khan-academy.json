@@ -1,0 +1,126 @@
+{
+  "id": "welcome-to-our-hour-of-code-on-khan-academy",
+  "youtubeId": "CYmL-Up_ZNc",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "A2",
+  "durationSec": 136,
+  "title": "Welcome to our Hour of Code on Khan Academy",
+  "channel": "Khan Academy",
+  "tags": [
+    "tech-coding",
+    "welcome",
+    "hour",
+    "code"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.63,
+      "end": 4.47,
+      "text": "- Heyyaz! I'm Pamela, from the Khan Academy team.",
+      "translations": {
+        "fa": "سلام، من پاملا از گروه خان آکادمی هستن"
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.51,
+      "end": 8.21,
+      "text": "So you're here for Hour of Code, right?",
+      "translations": {
+        "fa": "پس، شما برای Hour of Code ایجایید، درسته؟ عالیه! من هنوز می توانم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 8.25,
+      "end": 13.92,
+      "text": "That's awesome! I can still remember my first hour of coding, when I was a little kid,",
+      "translations": {
+        "fa": "عالیه! من هنوز می توانم اولین ساعت برنامه نویسی ام را هنگامی که خیلی کوچک بودم به یاد بیاورم حالا من در مرحله"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.96,
+      "end": 19.58,
+      "text": "and now I'm on my 10,000th hour of coding, and it's still really, really fun.",
+      "translations": {
+        "fa": "حالا من در مرحله ۱۰۰/۰۰۰ امین ساعت کد زدن هستم و این کار هنوز هم لذت بخش است"
+      }
+    },
+    {
+      "id": 5,
+      "start": 19.62,
+      "end": 23.73,
+      "text": "There are tons of ways to learn to code, and there's so many things you can do with code,",
+      "translations": {
+        "fa": "هزاران روش یادگیری کد زدن وجود دارد و همین طور هزاران کار که با کد می توان انجام داد"
+      }
+    },
+    {
+      "id": 6,
+      "start": 23.77,
+      "end": 29.24,
+      "text": "like making games, if you like PAC-MAN, or Angry Birds, or Minecraft,",
+      "translations": {
+        "fa": "که با کد می توان انجام داد مثل درست کردن بازی، مانند Pac-man, Angry Birds یا Minecraft"
+      }
+    },
+    {
+      "id": 7,
+      "start": 29.28,
+      "end": 33.76,
+      "text": "or, if you like Science, you can use programming to visualize the way the Universe works",
+      "translations": {
+        "fa": "یا اگر به علوم علاقه دارید، می توانید با برنامه نویسی روش کارکردن جهان را شبیه سازی کنید"
+      }
+    },
+    {
+      "id": 8,
+      "start": 33.8,
+      "end": 36.08,
+      "text": "and help other people understand it better.",
+      "translations": {
+        "fa": "روش کارکردن جهان را شبیه سازی کنید و به بقیه کمک کنید آن را بهتر بفهمند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 36.12,
+      "end": 40.9,
+      "text": "If you like Medicine, you could help doctors understand what's going inside the human body,",
+      "translations": {
+        "fa": "و به بقیه کمک کنید آن را بهتر بفهمند یا اگر به پزشکی علاقه دارید، میتوانید به پزشکان در درک"
+      }
+    },
+    {
+      "id": 10,
+      "start": 40.94,
+      "end": 42.88,
+      "text": "because it's really crazy.",
+      "translations": {
+        "fa": "اتفاقات داخل بدن انسان کمک کنید"
+      }
+    },
+    {
+      "id": 11,
+      "start": 42.92,
+      "end": 45.71,
+      "text": "You could make robots, like self-driving cars.",
+      "translations": {
+        "fa": "یا میتوانید ربات درست کنید، مانند خوردوهای هوشمند،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 45.75,
+      "end": 46.8,
+      "text": "You could analyze data.",
+      "translations": {
+        "fa": "مانند خوردوهای هوشمند،"
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "what-do-computers-do",
+  "youtubeId": "92TaQRBwPSs",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 164,
+  "title": "What Do Computers Do?",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "computers",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.12,
+      "end": 11.03,
+      "text": "My name is May-Li Khoe and I'm a designer and an inventor so some of the things",
+      "translations": {
+        "fa": "اسم من مِی‌لی‌ کو و یک طراح و مخترع هستم. بعضی از چیزهایی که طراحی کردم، برای شرکت Apple بوده"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.07,
+      "end": 17.09,
+      "text": "I've designed have been at Apple and now I design products for kids to use so that they can have an easier time in",
+      "translations": {
+        "fa": "بعضی از چیزهایی که طراحی کردم، برای شرکت Apple بوده و الان هم محصولاتی را برای استفاده بچه‌ها طراحی می‌کنم تا اوقاتشان را در مدرسه راحت‌تر بگذرانند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 17.13,
+      "end": 22.97,
+      "text": "school my other jobs include DJing and dancing",
+      "translations": {
+        "fa": "تا اوقاتشان را در مدرسه راحت‌تر بگذرانند. ضمناً من دی جی و رقاص هم هستم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 25.25,
+      "end": 31.57,
+      "text": "as the pioneers of computer science explored how to design a thinking machine they realized that it had to",
+      "translations": {
+        "fa": "وقتی پیشگامان علم کامپیوتر در جستجوی راهی برای طراحی یک ماشین متفکر بودند، متوجه شدند که این ماشین باید چهار کار مختلف را انجام بدهد؛"
+      }
+    },
+    {
+      "id": 5,
+      "start": 31.61,
+      "end": 34.99,
+      "text": "perform four different tasks it would",
+      "translations": {
+        "fa": "متوجه شدند که این ماشین باید چهار کار مختلف را انجام بدهد؛"
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.03,
+      "end": 42.66,
+      "text": "need to take input store information process it and then output the results",
+      "translations": {
+        "fa": "باید اطلاعات ورودی را پردازش کند، اطلاعات را ذخیره کند، پردازششان کند و بعد نتایج را به عنوان خروجی تحویل بدهد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 42.7,
+      "end": 48.33,
+      "text": "now this might sound simple but these four things are common to all computers",
+      "translations": {
+        "fa": "پردازششان کند و بعد نتایج را به عنوان خروجی تحویل بدهد. این کار ممکن است ساده به نظر برسد، ولی این چهار عمل بین همه کامپیوتر‌ها مشترک هستند"
+      }
+    },
+    {
+      "id": 8,
+      "start": 48.37,
+      "end": 53.53,
+      "text": "that's what makes a computer a computer",
+      "translations": {
+        "fa": "و این چیزی‌ست که از یک کامپیوتر، کامپیوتر می‌سازد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 57.27,
+      "end": 64.5,
+      "text": "first we're going to talk about input this is my favorite because what input is is the stuff that the world does or",
+      "translations": {
+        "fa": "اول در مورد ورودی صحبت می‌کنم، این موضوع موردعلاقه من است چون ورودی، کارهایی‌ که دنیا یا شما انجام می‌دهید"
+      }
+    },
+    {
+      "id": 10,
+      "start": 64.54,
+      "end": 68.46,
+      "text": "that you do that makes the computer do stuff you can tell computer what to do",
+      "translations": {
+        "fa": "این موضوع موردعلاقه من است چون ورودی، کارهایی‌ که دنیا یا شما انجام می‌دهید که باعث می‌شود کامپیوتر کارهایی انجام بدهد. می‌توانید به کامپیوتر بگویید با صفحه کلید یا با ماوس چه کار کند"
+      }
+    },
+    {
+      "id": 11,
+      "start": 68.5,
+      "end": 74.58,
+      "text": "with keyboard you can tell them what to do with a mouse the microphone the camera and now if you're wearing a",
+      "translations": {
+        "fa": "می‌توانید به کامپیوتر بگویید با صفحه کلید یا با ماوس چه کار کند به کامپیوتر بگویید با میکروفون یا دوربین چه کار کند و این روزها اگر یک کامپیوتر به مچ خود بسته باشید،"
+      }
+    },
+    {
+      "id": 12,
+      "start": 74.62,
+      "end": 79.65,
+      "text": "computer on your wrist it might listen to your heartbeat or in your car it might be listening to what the car is",
+      "translations": {
+        "fa": "و این روزها اگر یک کامپیوتر به مچ خود بسته باشید، می‌تواند به ضربان قلب شما گوش بدهد یا کامپیوتر داخل ماشین‌تان می‌تواند به کارهای ماشین گوش بدهد"
+      }
+    }
+  ]
+}

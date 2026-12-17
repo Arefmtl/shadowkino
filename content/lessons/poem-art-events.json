@@ -1,0 +1,117 @@
+{
+  "id": "poem-art-events",
+  "youtubeId": "XGwYYUEb6jQ",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 72,
+  "title": "Poem Art - Events",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "poem",
+    "events",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.08,
+      "end": 3.58,
+      "text": "Sometimes a poem's mood shifts partway through the poem.",
+      "translations": {
+        "fa": "گاهی حالت شعر در طول مسیر از طریق شعر تغییر می کند"
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.09,
+      "end": 11.92,
+      "text": "What might start out as a happy sounding poem turns sad, or perhaps darkness turns to light.",
+      "translations": {
+        "fa": "آنچه شعری شاد به نظر می رسد غمناک می شود یا شاید تاریکی تبدیل به نور می شود"
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.85,
+      "end": 15.51,
+      "text": "And this activity you'll be working with events.",
+      "translations": {
+        "fa": "در این فعالیت شما با وقایع کار خواهید کرد شما از بلوک وقایع استفاده می کنید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 16.35,
+      "end": 22.06,
+      "text": "You can use this event block to change the course of your program when a specific line in your poem shows up.",
+      "translations": {
+        "fa": "وقایع کار خواهید کرد شما از بلوک وقایع استفاده می کنید تا مسیر برنامه خود را تغییر دهید وقتی خطی خاص در شعرتان خود را نشان می دهد"
+      }
+    },
+    {
+      "id": 5,
+      "start": 25.4,
+      "end": 28.9,
+      "text": "Notice that event blocks don't snap into your main program.",
+      "translations": {
+        "fa": "توجه داشته باشید که بلوکهای وقایع یک مرتبه داخل برنامه شما نشوند"
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.32,
+      "end": 32.32,
+      "text": "Instead, they create little programs of their own.",
+      "translations": {
+        "fa": "درعوض، آنها برنامه های کوچک خود را ایجاد کنند"
+      }
+    },
+    {
+      "id": 7,
+      "start": 32.99,
+      "end": 36.32,
+      "text": "Read through your poem and find a moment where the mood shifts.",
+      "translations": {
+        "fa": "شعر خود را بخوان و لحظه ای را بیاب که حالت تغییر می کند"
+      }
+    },
+    {
+      "id": 8,
+      "start": 36.91,
+      "end": 41.83,
+      "text": "Count what line that happens on. 123.",
+      "translations": {
+        "fa": "خطی را که این اتفاق می افتد بشمار یک دو سه"
+      }
+    },
+    {
+      "id": 9,
+      "start": 42.75,
+      "end": 47.63,
+      "text": "In your event block, enter the number of the line then program in",
+      "translations": {
+        "fa": "در بلوک وقایع خود شماره خط را وارد کن سپس برنامه ای بنویس که که وقتی آن خط خود را"
+      }
+    },
+    {
+      "id": 10,
+      "start": 47.67,
+      "end": 52.09,
+      "text": "something to reflect the shift in mood when that line shows up on the screen.",
+      "translations": {
+        "fa": "سپس برنامه ای بنویس که که وقتی آن خط خود را روی صفحه نشان می دهد تغییر حالت را نشان دهد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 56.64,
+      "end": 59.46,
+      "text": "When you press run, you can see what you coded.",
+      "translations": {
+        "fa": "وقتی که دکمه Run را فشار می دهید آنچه کدنویسی کرده اید را می بینید"
+      }
+    }
+  ]
+}

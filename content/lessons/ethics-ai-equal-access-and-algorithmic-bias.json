@@ -1,0 +1,126 @@
+{
+  "id": "ethics-ai-equal-access-and-algorithmic-bias",
+  "youtubeId": "tJQSyzBUAew",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 204,
+  "title": "Ethics & AI: Equal Access and Algorithmic Bias",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "ethics",
+    "equal",
+    "access"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 2.12,
+      "text": "No matter what field you end up going into,",
+      "translations": {
+        "fa": "فارغ از اینکه وارد چه حوزه‌ای شوید،"
+      }
+    },
+    {
+      "id": 2,
+      "start": 3.12,
+      "end": 7.16,
+      "text": "it's quite likely that AI is going to have some impact on what you're doing.",
+      "translations": {
+        "fa": "به احتمال بسیار زیاد هوش مصنوعی تأثیری روی کار شما داشته است."
+      }
+    },
+    {
+      "id": 3,
+      "start": 7.2,
+      "end": 9.48,
+      "text": "The potential for AI to help society is enormous!",
+      "translations": {
+        "fa": "پتانسیل هوش مصنوعی برای کمک به جامعه خیلی زیاد است!"
+      }
+    },
+    {
+      "id": 4,
+      "start": 9.52,
+      "end": 15.8,
+      "text": "It's something that is influencing a lot of very important decisions about real humans and their lives.",
+      "translations": {
+        "fa": "این چیزی‌ است که روی خیلی از تصمیمات بسیار مهم پیرامون انسان‌های واقعی و زندگی‌ آن‌ها تأثیر می‌گذارد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 15.84,
+      "end": 20.04,
+      "text": "It could be used in education, to be more of an equalizer between people. It could be used in",
+      "translations": {
+        "fa": "می‌شود از آن در آموزش و پرورش استفاده کرد تا بیشتر نقش یک برابرساز بین افراد را داشته باشد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 20.08,
+      "end": 24.68,
+      "text": "healthcare to develop new drugs. It could be used in science to develop new technologies.",
+      "translations": {
+        "fa": "می‌تواند در مراقبت‌های بهداشتی برای تولید داروهای جدید یا در حوزه‌ی علم برای توسعه فناوری‌های جدید مورد استفاده قرار بگیرد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 25.12,
+      "end": 30.76,
+      "text": "Like any technology its application will depend on how it is utilized.",
+      "translations": {
+        "fa": "و مثل هر فناوری دیگری، کاربردش به نحوه استفاده از آن بستگی دارد."
+      }
+    },
+    {
+      "id": 8,
+      "start": 30.8,
+      "end": 33.96,
+      "text": "At the same time, we need to think about the risks that are associated with doing",
+      "translations": {
+        "fa": "در عین حال ما باید در مورد خطرات مرتبط با انجام این کار هم فکر کنیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 34,
+      "end": 46.36,
+      "text": "that. The consequences are huge! The kind of artificial intelligence technology",
+      "translations": {
+        "fa": "در عین حال ما باید در مورد خطرات مرتبط با انجام این کار هم فکر کنیم. عواقب خیلی جدی‌ای دارد! نوعی از فناوری هوش مصنوعی که واقعاً روی برنامه‌هایی که امروز می‌بینیم تسلط دارد، «یادگیری ماشینی» است."
+      }
+    },
+    {
+      "id": 10,
+      "start": 46.4,
+      "end": 50.04,
+      "text": "that really dominates the applications we're seeing today is machine learning.",
+      "translations": {
+        "fa": "نوعی از فناوری هوش مصنوعی که واقعاً روی برنامه‌هایی که امروز می‌بینیم تسلط دارد، «یادگیری ماشینی» است."
+      }
+    },
+    {
+      "id": 11,
+      "start": 51.92,
+      "end": 55,
+      "text": "Machine learning depends entirely on the information that you feed it.",
+      "translations": {
+        "fa": "یادگیری ماشینی کاملاً بستگی به اطلاعاتی دارد که به خورد آن می‌دهید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 55.76,
+      "end": 61.96,
+      "text": "The problem is that with real world data, there's often information in there that you didn't intend",
+      "translations": {
+        "fa": "مشکل داده‌های دنیای واقعی این است که، اغلب اطلاعاتی در آن وجود دارند که شما نمی‌خواهید دخیل باشند،"
+      }
+    }
+  ]
+}

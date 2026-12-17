@@ -1,0 +1,126 @@
+{
+  "id": "how-teamwork-works",
+  "youtubeId": "qkw4pDV5Lec",
+  "targetLang": "en",
+  "category": "career",
+  "level": "B1",
+  "durationSec": 146,
+  "title": "How Teamwork Works",
+  "channel": "Code.org",
+  "tags": [
+    "career",
+    "teamwork",
+    "works",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 4.68,
+      "text": "We are working on, I think, the coolest product ever!",
+      "translations": {
+        "fa": "ما در حال کار روی چیزی‌ هستیم که به نظرم باحال‌ترین محصول تاریخ است!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.98,
+      "end": 8.92,
+      "text": "We make a version of Minecraft that people use in classrooms.",
+      "translations": {
+        "fa": "ما داریم نسخه‌ای از بازی «Minecraft» را می‌سازیم که بشود از آن در کلاس‌های درس استفاده کرد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.52,
+      "end": 15.3,
+      "text": "Hi, my name is Haro, and I'm a tech lead for a Minecraft Education edition.",
+      "translations": {
+        "fa": "سلام، اسم من هارو است و مدیر فنی نسخه آموزش Minecraft هستم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 15.56,
+      "end": 18.98,
+      "text": "My name is Cole, and I'm a Minecraft designer.",
+      "translations": {
+        "fa": "اسم من کول است و یک طراح Minecraft ام."
+      }
+    },
+    {
+      "id": 5,
+      "start": 19.4,
+      "end": 24.2,
+      "text": "I make mobs, I make blocks, I make different tools for content creators.",
+      "translations": {
+        "fa": "من ماب‌ ها، بلوک‌ها و ابزارهای مختلفی برای تولید‌کننده‌های محتوا می‌سازم."
+      }
+    },
+    {
+      "id": 6,
+      "start": 25.02,
+      "end": 28.32,
+      "text": "I make sure kids can play Minecraft at school.",
+      "translations": {
+        "fa": "من مطمئن میشوم که بچه‌ها بتوانند در مدرسه Minecraft بازی کنند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 28.44,
+      "end": 30.84,
+      "text": "- By yourself? - I couldn't do all this stuff alone.",
+      "translations": {
+        "fa": "- تنهایی؟! - نمی‌توانستم تمام این کارها را تنهایی انجام بدهم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 31.4,
+      "end": 35.02,
+      "text": "Everything that we create, we always create as a team.",
+      "translations": {
+        "fa": "ما همه چیز را در قالب یک تیم ایجاد می‌کنیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 35.3,
+      "end": 38.28,
+      "text": "If you wanna make something cool, you really can't do it by yourself.",
+      "translations": {
+        "fa": "اگر میخواهید چیز باحالی بسازید، واقعاً نمی‌شود تنها انجامش دهید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 38.32,
+      "end": 41.76,
+      "text": "You're gonna have to work with other people, so it's an important skill to learn now.",
+      "translations": {
+        "fa": "حتماً باید با بقیه کار کنید، پس این یک مهارت مهم است که حالا باید یادش بگیرید."
+      }
+    },
+    {
+      "id": 11,
+      "start": 47.66,
+      "end": 51.82,
+      "text": "You're gonna want to make a plan with your team, that explains all of your team goals,",
+      "translations": {
+        "fa": "باید با تیم‌تان برنامه‌ای بریزید که تمام اهداف تیم‌"
+      }
+    },
+    {
+      "id": 12,
+      "start": 51.86,
+      "end": 54.24,
+      "text": "and how you're gonna work together to make that happen.",
+      "translations": {
+        "fa": "و اینکه چطور می‌خواهید برای تحقق‌ش با هم همکاری کنید را شرح بدهد."
+      }
+    }
+  ]
+}

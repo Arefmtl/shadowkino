@@ -1,0 +1,108 @@
+{
+  "id": "introducing-sprite-lab",
+  "youtubeId": "yd-9xZ275dM",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "C1",
+  "durationSec": 81,
+  "title": "Introducing Sprite Lab",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "introducing",
+    "sprite",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.11,
+      "end": 11.48,
+      "text": "My name is Lesley Torres and I am a computer science student.",
+      "translations": {
+        "fa": "اسم من لسلی تورس است من دانش آموزعلوم کامپیوترم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.18,
+      "end": 16.51,
+      "text": "What I like about computer science is that it helps me develop my creativity,",
+      "translations": {
+        "fa": "من دانش آموزعلوم کامپیوترم چیزی که درباره علوم کامپیوتری دوست دارم این است که به من کمک می کند خلاقیتم را توسعه دهم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.55,
+      "end": 19.85,
+      "text": "and it also teaches me problem solving skills.",
+      "translations": {
+        "fa": "و همچنین مهارتهای حل مسئله را به من یاد می دهد"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.85,
+      "end": 29.91,
+      "text": "This is Sprite Lab, a place where you can build imaginative and fun apps, and other useful programs.",
+      "translations": {
+        "fa": "اینجا آزمایشگاه تصاویردوبعدی (sprite) است جایی که می توانید به اپلیکیشنهای خلاقانه و جالب و سایر برنامه های مفید رای بدهید این یک تصویراست"
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.53,
+      "end": 39.38,
+      "text": "This is a Sprite. A Sprite is something you can interact with, like a character in a game, or an object in a scene.",
+      "translations": {
+        "fa": "سایر برنامه های مفید رای بدهید این یک تصویراست تصویر (اسپرایت) چیزی است که می توانید با آن تعامل داشته باشید مثل یک شخصیت در بازی یا یک شیء در صحنه"
+      }
+    },
+    {
+      "id": 6,
+      "start": 39.42,
+      "end": 48.26,
+      "text": "With Sprite Lab, you can change different aspects of a Sprite, like its costume, location, and color.",
+      "translations": {
+        "fa": "یا یک شیء در صحنه با آزمایشگاه تصاویر، شما می توانید جنبه های مختلف یک تصویر مثل اندازه، موقعیت و رنگش را تغییر دهید. شما همچنین می توانید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 48.3,
+      "end": 51.41,
+      "text": "You can also change how a Sprite behaves on the screen.",
+      "translations": {
+        "fa": "رنگش را تغییر دهید. شما همچنین می توانید رفتار تصویر روی صحنه را تغییر دهید تصویر همچنین می تواند"
+      }
+    },
+    {
+      "id": 8,
+      "start": 51.92,
+      "end": 55.3,
+      "text": "Sprites can also interact with you or each other.",
+      "translations": {
+        "fa": "رفتار تصویر روی صحنه را تغییر دهید تصویر همچنین می تواند با شما و با هم تعامل داشته باشد"
+      }
+    },
+    {
+      "id": 9,
+      "start": 55.84,
+      "end": 64.2,
+      "text": "You can create a dance party, a virtual pet, or an entire world of creatures that do whatever you tell them to.",
+      "translations": {
+        "fa": "شما می توانید یک میهمانی رقص، یک حیوان خانگی مجازی یا جهانی از مصنوعات را ایجاد کنید که هرکاری که شما به آنها بگویید را اجرا می کنند"
+      }
+    },
+    {
+      "id": 10,
+      "start": 65.19,
+      "end": 71.09,
+      "text": "Now you can spend some time exploring Sprite Lab and see where your imagination leads you.",
+      "translations": {
+        "fa": "که هرکاری که شما به آنها بگویید را اجرا می کنند شما اکنون می توانید قدری وقت بگذارید و از آزمایشگاه تصاویر دیدن کنید و ببینید تصور شما، شما را به کجا می برد"
+      }
+    }
+  ]
+}

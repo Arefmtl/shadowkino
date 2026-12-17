@@ -1,0 +1,126 @@
+{
+  "id": "cs-discoveries-boolean-expressions",
+  "youtubeId": "_j9nvYKaOVE",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 142,
+  "title": "CS Discoveries: Boolean Expressions",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "discoveries",
+    "boolean",
+    "expressions"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.66,
+      "end": 13.2,
+      "text": "My name is Felicia Williams and I work at Facebook in augmented reality and virtual reality.",
+      "translations": {
+        "fa": "اسم من «فِلیسیا ویلیامز» است و در Facebook در حوزه‌ی واقعیت افزوده و واقعیت مجازی کار می‌کنم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.96,
+      "end": 19.3,
+      "text": "Augmented reality is going to really change the way that we think about using computers",
+      "translations": {
+        "fa": "واقعیت افزوده واقعاً طرز فکر ما را در مورد استفاده از کامپیوتر تغییر خواهد داد"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.34,
+      "end": 22.7,
+      "text": "and it's a really fun place to be right now.",
+      "translations": {
+        "fa": "و در حال حاضر مکان واقعاً سرگرم‌کننده‌ای‌ است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.8,
+      "end": 29.32,
+      "text": "Whether you're making an animation an app or a game it's often necessary for your computer program",
+      "translations": {
+        "fa": "چه در حال ساخت انیمیشن، اَپ یا بازی باشید، اغلب لازم است که برنامه کامپیوتری شما،"
+      }
+    },
+    {
+      "id": 5,
+      "start": 29.36,
+      "end": 33.32,
+      "text": "to test a condition to see if it's true or false.",
+      "translations": {
+        "fa": "شرایطی را آزمایش کند تا ببیند درست است یا نادرست."
+      }
+    },
+    {
+      "id": 6,
+      "start": 33.36,
+      "end": 39.4,
+      "text": "To do this we use a boolean expression, an expression that can only evaluate to either true or false.",
+      "translations": {
+        "fa": "برای انجام این کار از یک عبارت Boolean استفاده می کنیم، عبارتی که فقط می‌تواند درست یا نادرست ارزیابی شود."
+      }
+    },
+    {
+      "id": 7,
+      "start": 39.44,
+      "end": 43.42,
+      "text": "This is similar to asking the computer a yes-or-no question.",
+      "translations": {
+        "fa": "این مثل پرسیدن یک سوال بله یا خیر از کامپیوتر ا‌ست."
+      }
+    },
+    {
+      "id": 8,
+      "start": 43.46,
+      "end": 49.66,
+      "text": "Let's look at three types of expression that we can make with comparison operators.",
+      "translations": {
+        "fa": "بیایید به سه نوع عبارتی که می‌توانیم با عملگرهای مقایسه بسازیم، نگاهی بیندازیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 49.7,
+      "end": 56.82,
+      "text": "Two equal signs compares the values in each box and asks \"Are these two values equal to one another?\"",
+      "translations": {
+        "fa": "دو علامت مساوی، مقادیر موجود در هر کادر را مقایسه می‌کند و می‌پرسد «آیا این دو مقدار با هم برابرند؟»."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.86,
+      "end": 64.1,
+      "text": "The greater than sign compares two values and asks if the value on the left is greater than the value on the right.",
+      "translations": {
+        "fa": "علامت بزرگتر، دو مقدار را با هم مقایسه می‌کند و می‌پرسد «آیا مقدار سمت چپ از مقدار سمت راست بزرگتر است یا نه؟»."
+      }
+    },
+    {
+      "id": 11,
+      "start": 64.14,
+      "end": 67.74,
+      "text": "And finally the less than sign compares the two values and asks",
+      "translations": {
+        "fa": "و در نهایت، علامت کوچکتر، دو مقدار را با هم مقایسه می‌کند و می‌پرسد"
+      }
+    },
+    {
+      "id": 12,
+      "start": 67.78,
+      "end": 71.74,
+      "text": "if the value on the left is less than the value on the right.",
+      "translations": {
+        "fa": "«آیا مقدار سمت چپ، از مقدار سمت راست کوچکتر است؟»."
+      }
+    }
+  ]
+}

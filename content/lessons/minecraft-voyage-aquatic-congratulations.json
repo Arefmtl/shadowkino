@@ -1,0 +1,126 @@
+{
+  "id": "minecraft-voyage-aquatic-congratulations",
+  "youtubeId": "JZjUGd8Dk_Y",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B1",
+  "durationSec": 62,
+  "title": "Minecraft: Voyage Aquatic Congratulations",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "minecraft",
+    "voyage",
+    "aquatic"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.15,
+      "end": 1.68,
+      "text": "(Amy Lee33) Congratulations!",
+      "translations": {
+        "fa": "تبریک!"
+      }
+    },
+    {
+      "id": 2,
+      "start": 1.72,
+      "end": 4.31,
+      "text": "You did it! (Squid) Congratulations!",
+      "translations": {
+        "fa": "شما توانستید انجام دهید! تبریک!"
+      }
+    },
+    {
+      "id": 3,
+      "start": 4.35,
+      "end": 6,
+      "text": "(Netty) You did it!",
+      "translations": {
+        "fa": "شما توانستید انجام دهید!"
+      }
+    },
+    {
+      "id": 4,
+      "start": 6.04,
+      "end": 9.48,
+      "text": "Congratulations! (Tomohawk) Congratulations!",
+      "translations": {
+        "fa": "تبریک! تبریک!"
+      }
+    },
+    {
+      "id": 5,
+      "start": 9.52,
+      "end": 10.57,
+      "text": "(Amy Lee33) What a great day!",
+      "translations": {
+        "fa": "چه روز خوبی!"
+      }
+    },
+    {
+      "id": 6,
+      "start": 10.61,
+      "end": 14.76,
+      "text": "All the treasure hunting led us to build a Minecraft conduit.",
+      "translations": {
+        "fa": "تمام گنج یابی ما را به ساخت کانال ماینکرافت هدایت کرد."
+      }
+    },
+    {
+      "id": 7,
+      "start": 14.8,
+      "end": 19.08,
+      "text": "Nautilus shells, treasure chests, and I just love the color of prismarine.",
+      "translations": {
+        "fa": "صدف های ناتیلوس، صندوقچه های گنج، و من فقط عاشق رنگ منشوری هستم."
+      }
+    },
+    {
+      "id": 8,
+      "start": 19.12,
+      "end": 22.94,
+      "text": "And we learned how to code with loops and conditionals.",
+      "translations": {
+        "fa": "و یادگرفتیم چگونه با حلقه ها و شرطی ها کدنویسی کنیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 22.98,
+      "end": 26.22,
+      "text": "(Squid) Speaking of coding, there is one more level to this quest.",
+      "translations": {
+        "fa": "صحبت از کدنویسی شد، یک سطح دیگر برای این جستجو وجود دارد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 26.26,
+      "end": 28.34,
+      "text": "Are you up for it, adventurers?",
+      "translations": {
+        "fa": "آیا آماده ماجراجویی های آن هستید؟"
+      }
+    },
+    {
+      "id": 11,
+      "start": 28.38,
+      "end": 33.32,
+      "text": "(Netty) It’s a free play level and you can put your coding skills to use and build something incredible.",
+      "translations": {
+        "fa": "این یک سطح بازی آزاد است و شما می توانید از مهارتهای کدنویسی خود برای ساخت چیزی غیرقابل باور استفاده کنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 33.36,
+      "end": 39.23,
+      "text": "(Tomohawk) Hmmm...a place to hide your treasure, an underwater monument, a coral castle?",
+      "translations": {
+        "fa": "هامممم... مکانی برای مخفی کردن گنجتان یک بنای تاریخی زیر آب، یک قلعه مرجانی؟"
+      }
+    }
+  ]
+}

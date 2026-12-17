@@ -1,0 +1,126 @@
+{
+  "id": "cs-discoveries-if-else-statements",
+  "youtubeId": "6m6FFUJsOzo",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 116,
+  "title": "CS Discoveries: If/Else Statements",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "discoveries",
+    "else",
+    "statements"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.62,
+      "end": 12.68,
+      "text": "Conditionals like \"if\" statements are great for getting something to happen when a condition is true.",
+      "translations": {
+        "fa": "دستورات شرطی‌ مثل گزاره‌های «if» برای انجام یک کار، زمانی که یک شرط برقرار است، عالی‌ هستند."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.72,
+      "end": 16.72,
+      "text": "But what if the condition is false and we want something else to happen?",
+      "translations": {
+        "fa": "ولی اگر شرط برقرار نباشد و بخواهیم اتفاق دیگری بیفتد چطور؟"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.76,
+      "end": 20.22,
+      "text": "That's when the \"if-else\" statement comes in handy!",
+      "translations": {
+        "fa": "آن وقت است که عبارت «if-else» به کار میاید!"
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.54,
+      "end": 25.08,
+      "text": "At first an \"if-else\" statement looks a lot like a regular \"if\" statement.",
+      "translations": {
+        "fa": "در نگاه اول عبارت « if-else» شبیه یک عبارت « if» معمولی‌‌ است."
+      }
+    },
+    {
+      "id": 5,
+      "start": 25.12,
+      "end": 30.96,
+      "text": "But by clicking the plus button down here we can add another condition... the \"else\".",
+      "translations": {
+        "fa": "ولی با کلیک روی دکمه بعلاوه که این پایین است، می‌توانیم یک شرط دیگه را اضافه کنیم... «else»."
+      }
+    },
+    {
+      "id": 6,
+      "start": 31,
+      "end": 35.06,
+      "text": "The \"if-else\" statement will do one thing if the boolean expression is true",
+      "translations": {
+        "fa": "دستور « if-else» در صورت درست بودن عبارت بولین، یک کار را انجام میدهد"
+      }
+    },
+    {
+      "id": 7,
+      "start": 35.1,
+      "end": 39.22,
+      "text": "and will do something else if the boolean is false.",
+      "translations": {
+        "fa": "و در صورت نادرست بودنش، کار دیگه‌ای را."
+      }
+    },
+    {
+      "id": 8,
+      "start": 41,
+      "end": 45.52,
+      "text": "In this case we're going to create a sprite in the middle of the screen.",
+      "translations": {
+        "fa": "در این نمونه، می‌خواهیم یک اسپرایت در وسط صفحه ایجاد کنیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 45.56,
+      "end": 51.02,
+      "text": "Next we'll add a draw function followed by a white background.",
+      "translations": {
+        "fa": "بعد یک تابع ترسیم و یک پس‌زمینه‌ی سفید اضافه ‌کنیم."
+      }
+    },
+    {
+      "id": 10,
+      "start": 51.8,
+      "end": 55.88,
+      "text": "Now we'll add an \"if-else\" statement by dragging out the \"if\" statement block",
+      "translations": {
+        "fa": "حالا یک عبارت « if-else» را با بیرون کشیدن بلوک عبارت « if»"
+      }
+    },
+    {
+      "id": 11,
+      "start": 55.92,
+      "end": 60.22,
+      "text": "and clicking the little plus button to give us an \"else\".",
+      "translations": {
+        "fa": "و کلیک کردن روی دکمه‌ بعلاوه‌ی کوچک، اضافه می‌کنیم تا به ما یک « else» بدهد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 60.26,
+      "end": 66.44,
+      "text": "Let's give the conditional something to check like whether the right arrow button is being pressed.",
+      "translations": {
+        "fa": "بیایید به دستور شرطی یک چیزی بدهیم تا بررسی کند که آیا دکمه فلش سمت راست فشار داده شده یا خیر."
+      }
+    }
+  ]
+}

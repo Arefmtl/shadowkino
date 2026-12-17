@@ -1,0 +1,126 @@
+{
+  "id": "cs-discoveries-variables-part-1",
+  "youtubeId": "UG7Q1Sr0_F0",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 264,
+  "title": "CS Discoveries: Variables Part 1",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "discoveries",
+    "variables",
+    "part"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.12,
+      "end": 11.91,
+      "text": "Most apps keep track of pieces of information that change and update as you use the app.",
+      "translations": {
+        "fa": "اکثر برنامه‌ها اطلاعاتی که با استفاده از برنامه تغییر می‌کنند و به‌روز می‌شوند را پیگیری می‌کنند."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.01,
+      "end": 17.94,
+      "text": "For example a simple game can keep track of your score and the number of lines you have right as you play.",
+      "translations": {
+        "fa": "اکثر برنامه‌ها اطلاعاتی که با استفاده از برنامه تغییر می‌کنند و به‌روز می‌شوند را پیگیری می‌کنند. برای مثال، یک بازی ساده می‌تواند امتیاز شما و تعداد «جان» هایی که حین بازی دارید را پیگیری کند."
+      }
+    },
+    {
+      "id": 3,
+      "start": 18.55,
+      "end": 25.68,
+      "text": "Apps utilize the computer's memory to do this and learning how to use that memory when programming is a really powerful skill.",
+      "translations": {
+        "fa": "برنامه‌ها از حافظه کامپیوتر برای انجام این کار استفاده می‌کنند و یادگیری نحوه‌ی استفاده از این حافظه حین برنامه‌نویسی، یک مهارت واقعاً قدرتمند است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 26.17,
+      "end": 30.48,
+      "text": "The most common way to leverage a computer's memory is by creating a variable.",
+      "translations": {
+        "fa": "متداول‌ترین راه برای استفاده از حافظه کامپیوتر، ایجاد یک متغیر است."
+      }
+    },
+    {
+      "id": 5,
+      "start": 31.18,
+      "end": 35.8,
+      "text": "Now a variable is just a container for storing a value.",
+      "translations": {
+        "fa": "یک متغیر فقط یک محفظه برای ذخیره‌ی یک مقدار است"
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.84,
+      "end": 39.74,
+      "text": "And once created the variable is stored in the computer's memory",
+      "translations": {
+        "fa": "که بعد از ایجاد، در حافظه کامپیوتر ذخیره می‌شود"
+      }
+    },
+    {
+      "id": 7,
+      "start": 39.78,
+      "end": 44.64,
+      "text": "and it can be used and updated repeatedly throughout your program.",
+      "translations": {
+        "fa": "و می‌توانید آن را به طور مکرر در تمام برنامه‌تان مورد استفاده قرار بدهید و به‌روزرسانیش کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.68,
+      "end": 46.17,
+      "text": "As an example,",
+      "translations": {
+        "fa": "به عنوان مثال،"
+      }
+    },
+    {
+      "id": 9,
+      "start": 46.21,
+      "end": 52.5,
+      "text": "let's use variables to keep track of the score and the number of lives remaining in a hypothetical game",
+      "translations": {
+        "fa": "بیایید از متغیرها برای پیگیری امتیاز و تعداد جان‌های باقی‌مانده در یک بازی فرضی استفاده کنیم."
+      }
+    },
+    {
+      "id": 10,
+      "start": 52.74,
+      "end": 60.3,
+      "text": "Creating the variable is really easy you use the word var followed by a label that you want to give the variable you can choose",
+      "translations": {
+        "fa": "ایجاد متغیر واقعاً آسان است؛ کافیست از کلمه VAR و به دنبال آن برچسبی که می‌خواهید به متغیر بدهید استفاده کنید."
+      }
+    },
+    {
+      "id": 11,
+      "start": 60.49,
+      "end": 65.97,
+      "text": "Any label you want, but it helps to choose a word that describes the variable that you want to store",
+      "translations": {
+        "fa": "می‌توانید هر برچسبی که بخواهید انتخاب کنید، ولی بهتر است یک کلمه توصیف‌کننده را برای متغیری که می‌خواهید ذخیره کنید، انتخاب کنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 66.43,
+      "end": 70.28,
+      "text": "So let's label our first variable score to keep track of the score",
+      "translations": {
+        "fa": "خب، بیایید اولین متغیر را «امتیاز» نامگذاری کنیم تا امتیازها را پیگیری کند"
+      }
+    }
+  ]
+}

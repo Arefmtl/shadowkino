@@ -1,0 +1,126 @@
+{
+  "id": "hello-world-programming-with-events",
+  "youtubeId": "--o_UfUnS84",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B1",
+  "durationSec": 110,
+  "title": "Hello World - Programming with Events",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "hello",
+    "world",
+    "programming"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.05,
+      "end": 10.51,
+      "text": "Now that you've learned how to use Sprite Lab, you're going",
+      "translations": {
+        "fa": "حالا که طرز استفاده از «آزمایشگاه اسپرایت» رو میدونین"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.55,
+      "end": 13.72,
+      "text": "to want to make your program react when someone plays with it.",
+      "translations": {
+        "fa": "شاید بخواین موقع بازی کسی با برنامه‌تون، برنامه واکنش نشون بده."
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.51,
+      "end": 17.05,
+      "text": "To do that, you're going to use events.",
+      "translations": {
+        "fa": "برای این کار، باید از «رویدادها» استفاده کنید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 17.64,
+      "end": 23.1,
+      "text": "An event tells your program to listen for something to happen and then react right away.",
+      "translations": {
+        "fa": "رویداد به برنامه شما می‌گه که به چیزی گوش بده و بلافاصله واکنش نشون بده."
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.07,
+      "end": 31.53,
+      "text": "Some examples of events are listening for a mouse, click an arrow button, press or a tap on the screen",
+      "translations": {
+        "fa": "نمونه‌هایی از رویدادها مثل گوش دادن به ماوس، کلیک کردن روی دکمه پیکان، فشردن یا ضربه زدن روی صفحه هست."
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.87,
+      "end": 36.7,
+      "text": "blocks like when clicked are called event blocks.",
+      "translations": {
+        "fa": "به بلوک‌هایی مثل «هنگام کلیک» بلوک‌ «رویداد» گفته می‌شه."
+      }
+    },
+    {
+      "id": 7,
+      "start": 37.54,
+      "end": 42.29,
+      "text": "The code connected to an event block runs when the appropriate action is detected.",
+      "translations": {
+        "fa": "با تشخیص اقدام مناسب، کد متصل به بلوک رویداد اجرا می‌شه."
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.13,
+      "end": 49.79,
+      "text": "For example, if I attach this say block to the when clicked event,",
+      "translations": {
+        "fa": "برای مثال، اگر این بلوک «حرف زدن» رو به رویداد «هنگام کلیک» وصل کنم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 50.22,
+      "end": 54.67,
+      "text": "my sprite will say something when the user clicks or taps on it.",
+      "translations": {
+        "fa": "وقتی کاربر روی اسپرایت کلیک کنه یا ضربه بزنه، اسپرایت حرف می‌زنه."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.81,
+      "end": 60.64,
+      "text": "Notice that event blocks don't snap into your main program.",
+      "translations": {
+        "fa": "توجه داشته باشید که بلوک‌های رویداد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.14,
+      "end": 64.43,
+      "text": "Instead, they create little programs of their own.",
+      "translations": {
+        "fa": "وارد برنامه اصلی شما نمی‌شن."
+      }
+    },
+    {
+      "id": 12,
+      "start": 69.53,
+      "end": 75.24,
+      "text": "If you have multiple sprites, you can use additional events to tell an interactive story.",
+      "translations": {
+        "fa": "اگر چندتا اسپرایت دارید، می‌تونید از رویدادهای بیشتری برای گفتن یک داستان تعاملی استفاده کنید."
+      }
+    }
+  ]
+}

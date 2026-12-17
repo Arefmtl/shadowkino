@@ -1,0 +1,126 @@
+{
+  "id": "text-and-prompts",
+  "youtubeId": "3TQ6ybjSm6c",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 151,
+  "title": "Text and Prompts",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "text",
+    "prompts",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.54,
+      "end": 10.89,
+      "text": "You already know how Sprite Lab can be used to put sprites on the screen",
+      "translations": {
+        "fa": "شما همینک می دانید چطور می توان از آزمایشگاه حیوانات استفاده کرد تا حیوانات را روی صفحه قرار داد"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.16,
+      "end": 13.95,
+      "text": "and make them move or interact with the user.",
+      "translations": {
+        "fa": "و کاری کرد که آنها حرکت و با کاربر تعامل کنند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.7,
+      "end": 21.3,
+      "text": "If you want your program to tell a story or give the user some instructions, you'll need to add text.",
+      "translations": {
+        "fa": "اگر می خواهید که برنامه شما یک داستان بگوید یا دستورالعملهایی به کاربر بدهد شما باید متن اضافه کنید آزمایشگاه حیوانات"
+      }
+    },
+    {
+      "id": 4,
+      "start": 22.47,
+      "end": 27.24,
+      "text": "Sprite Lab has a print block that puts messages on the screen.",
+      "translations": {
+        "fa": "شما باید متن اضافه کنید آزمایشگاه حیوانات یک بلوک چاپ دارد که پیامها را روی صفحه قرار می دهد"
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.75,
+      "end": 30.54,
+      "text": "Let's drag it out and type in something to show.",
+      "translations": {
+        "fa": "بیائید آن را بیرون بکشیم و چیزی تایپ کنیم تا نشان دهیم بلوک چاپ"
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.07,
+      "end": 37.82,
+      "text": "Print blocks work great with event blocks, including the ones you've already learnt.",
+      "translations": {
+        "fa": "تا نشان دهیم بلوک چاپ با بلوک وقایع از جمله مواردی که تاکنون آموخته اید خوب کار می کند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 40.85,
+      "end": 46.4,
+      "text": "To make your text more interactive, you'll need to understand a little bit about variables.",
+      "translations": {
+        "fa": "برای اینکه متن خود را تعاملی تر سازید شما باید کمی درباره متغیرها بیاموزید"
+      }
+    },
+    {
+      "id": 8,
+      "start": 47.27,
+      "end": 53.54,
+      "text": "A variable is a container like a box, except instead of storing objects,",
+      "translations": {
+        "fa": "متغیر ظرفی مثل جعبه است غیراز اینکه به جای نگهداری اشیاء، می تواند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 53.84,
+      "end": 58.48,
+      "text": "it can store information like text or numbers.",
+      "translations": {
+        "fa": "اطلاعات ذخیره کند مثل متن یا اعداد درست مثل یک جعبه"
+      }
+    },
+    {
+      "id": 10,
+      "start": 58.73,
+      "end": 64.01,
+      "text": "Just like a box, it's important to label the variable to know what's inside.",
+      "translations": {
+        "fa": "مثل متن یا اعداد درست مثل یک جعبه مهم است که به متغیر برچسب بزنید تا بدانید داخل آن چه هست"
+      }
+    },
+    {
+      "id": 11,
+      "start": 65.21,
+      "end": 70.55,
+      "text": "To use the information inside the variable, you'll need to remember the label you gave it.",
+      "translations": {
+        "fa": "برای استفاده از اطلاعات داخل متغیر شما باید برچسبی که به آن زدید را به یاد داشته باشید"
+      }
+    },
+    {
+      "id": 12,
+      "start": 71.48,
+      "end": 75.72,
+      "text": "When a computer wants to collect information it uses a prompt.",
+      "translations": {
+        "fa": "وقتی که یک کامپیوتر می خواهد اطلاعات جمع کند، از پیامواره ای در"
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "unplugged-tangram-algorithms",
+  "youtubeId": "gW_aPXjgBTc",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 50,
+  "title": "Unplugged - Tangram Algorithms",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "unplugged",
+    "tangram",
+    "algorithms"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.21,
+      "end": 12.18,
+      "text": "Lesson 6 teaches algorithms and gets across how important it is to be as clear as possible.",
+      "translations": {
+        "fa": "(Amy Hirotaka - Code.org) درس شش الگوریتم را آموزش می دهد و در تمام طول این درس نشان می دهد که تا حد ممکن فهمیده شدن آن چه قدر مهم است."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.22,
+      "end": 14.01,
+      "text": "This lesson has two parts.",
+      "translations": {
+        "fa": "این درس دو بخش دارد. اولین درس از تنگرام استفاده می کند،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 14.05,
+      "end": 18.66,
+      "text": "The first uses tangrams which are puzzle pieces taht look like this.",
+      "translations": {
+        "fa": "اولین درس از تنگرام استفاده می کند، که قطعات پازل هستند و شبیه به این می باشند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 18.7,
+      "end": 23.24,
+      "text": "If you don't have tangrams, you or your students can cut them out by hand.",
+      "translations": {
+        "fa": "اگر شما تنگرام ندارید، شما و یا دانش آموزان شما می توانید آن ها را با دست برش بدهید. دانش آموزان باید به یک همکلاسی دیگر توضیح دهند، که چگونه"
+      }
+    },
+    {
+      "id": 5,
+      "start": 23.28,
+      "end": 27.67,
+      "text": "Students will have to explain to a fellow classmate how to arrange tangrams in a specific",
+      "translations": {
+        "fa": "دانش آموزان باید به یک همکلاسی دیگر توضیح دهند، که چگونه تنگرام ها را با یک الگوی خاص بچینند،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 27.71,
+      "end": 32.65,
+      "text": "pattern but the second student isn't able to see what the original pattern is.",
+      "translations": {
+        "fa": "این در حالی است که دانش آموز دوم نمی تواند الگوی اصلی را ببیند. در قسمت دوم فعالیت،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 32.69,
+      "end": 37.13,
+      "text": "In the second half of the activity, we ask students how many different ways they can",
+      "translations": {
+        "fa": "در قسمت دوم فعالیت، ما از دانش آموزان می خواهیم که تعداد روش های مختلفی را که می توانند یک تکه کاغذ را"
+      }
+    },
+    {
+      "id": 8,
+      "start": 37.17,
+      "end": 41.63,
+      "text": "fold a piece of paper to create sixteen identical rectangles.",
+      "translations": {
+        "fa": "تعداد روش های مختلفی را که می توانند یک تکه کاغذ را برای ایجاد 16 مستطیل یکسان تا کنند، نشان دهند. سپس، شما در مورد این که چگونه راه حل های مختلف"
+      }
+    },
+    {
+      "id": 9,
+      "start": 41.67,
+      "end": 45.99,
+      "text": "Then you'll discuss how multiple solutions can lead to the same end result and why some",
+      "translations": {
+        "fa": "سپس، شما در مورد این که چگونه راه حل های مختلف می توانند به نتیجه یکسانی منجر شوند، بحث و گفتگو می کنید و این که چرا برخی از راه حل ها در برخی از شرایط بهتر هستند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 46.03,
+      "end": 48.46,
+      "text": "solutions are better in certain situations.",
+      "translations": {
+        "fa": "و این که چرا برخی از راه حل ها در برخی از شرایط بهتر هستند."
+      }
+    }
+  ]
+}

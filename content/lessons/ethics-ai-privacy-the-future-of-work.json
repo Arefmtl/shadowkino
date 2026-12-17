@@ -1,0 +1,126 @@
+{
+  "id": "ethics-ai-privacy-the-future-of-work",
+  "youtubeId": "zNxw5gJtHLc",
+  "targetLang": "en",
+  "category": "career",
+  "level": "C1",
+  "durationSec": 207,
+  "title": "Ethics & AI: Privacy & the Future of Work",
+  "channel": "Code.org",
+  "tags": [
+    "career",
+    "ethics",
+    "privacy",
+    "future"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.44,
+      "end": 5.56,
+      "text": "I think ethics becomes more important as something becomes more impactful,",
+      "translations": {
+        "fa": "به نظرم وقتی چیزی تأثیرگذارتر می‌شود اصول خلاقی هم مهم‌تر می‌شوند،"
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.6,
+      "end": 16.04,
+      "text": "and as AI becomes more impactful, the more that we have to think about the ethics of AI.",
+      "translations": {
+        "fa": "و هر چقدر هوش مصنوعی تأثیرگذارتر می‌شود، بیشتر باید به اصول اخلاقیِ هوش مصنوعی فکر کنیم."
+      }
+    },
+    {
+      "id": 3,
+      "start": 18.8,
+      "end": 24.92,
+      "text": "Artificial intelligence is ultimately built by human beings. Human beings can have very",
+      "translations": {
+        "fa": "هوش مصنوعی در نهایت توسط انسان‌ها ساخته می‌شود. انسان‌ها می‌توانند انگیزه‌های خیلی متفاوتی برای ساختن یک چیز داشته باشند."
+      }
+    },
+    {
+      "id": 4,
+      "start": 24.96,
+      "end": 31.32,
+      "text": "diverse motives for why they make something. Unfortunately, there's a huge difference between",
+      "translations": {
+        "fa": "انسان‌ها می‌توانند انگیزه‌های خیلی متفاوتی برای ساختن یک چیز داشته باشند. متأسفانه تفاوت زیادی بین کسانی که در ایجاد این سیستم‌ها نقش دارند و افرادی که تحت تأثیر آن هستند وجود دارد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 31.36,
+      "end": 36.12,
+      "text": "those that are involved in creating these systems, and those that are impacted by these systems.",
+      "translations": {
+        "fa": "متأسفانه تفاوت زیادی بین کسانی که در ایجاد این سیستم‌ها نقش دارند و افرادی که تحت تأثیر آن هستند وجود دارد."
+      }
+    },
+    {
+      "id": 6,
+      "start": 37.12,
+      "end": 41.64,
+      "text": "So what we really want to think about long term, is where is the society we want to get to,",
+      "translations": {
+        "fa": "بنابراین چیزی که ما در بلندمدت باید به آن فکر کنیم این است که جامعه‌ای که می‌خواهیم به آن برسیم کجاست"
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.68,
+      "end": 43.96,
+      "text": "and how is technology going to help enable that?",
+      "translations": {
+        "fa": "و فناوری چطور می‌تواند در رسیدن به آن به ما کمک کند؟"
+      }
+    },
+    {
+      "id": 8,
+      "start": 45.84,
+      "end": 49.96,
+      "text": "If we think about that in the long term, we have a better chance of getting there,",
+      "translations": {
+        "fa": "اگه دید بلندمدتی به آن داشته باشیم، شانس بیشتری برای رسیدن به آن جامعه داریم"
+      }
+    },
+    {
+      "id": 9,
+      "start": 50,
+      "end": 53.48,
+      "text": "than if we just try to develop the technology and then see what happens.",
+      "translations": {
+        "fa": "اگه دید بلندمدتی به آن داشته باشیم، شانس بیشتری برای رسیدن به آن جامعه داریم تا اینکه فقط سعی کنیم فناوری را توسعه بدهیم و بعد ببینیم چه اتفاقی میفتد."
+      }
+    },
+    {
+      "id": 10,
+      "start": 56.48,
+      "end": 61.24,
+      "text": "I have always been extremely inspired by the opportunity that robotics presents,",
+      "translations": {
+        "fa": "من همیشه از فرصتی که علم رباتیک برای ما فراهم می‌کند تا"
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.28,
+      "end": 64.6,
+      "text": "to enable us to do work that was too dangerous for humans,",
+      "translations": {
+        "fa": "کارهایی را انجام دهیم که برای انسان‌ها خیلی خطرناک است و امکان‌پذیر نیست"
+      }
+    },
+    {
+      "id": 12,
+      "start": 64.64,
+      "end": 69.16,
+      "text": "not possible for humans, or is done more effectively by a machine.",
+      "translations": {
+        "fa": "کارهایی را انجام دهیم که برای انسان‌ها خیلی خطرناک است و امکان‌پذیر نیست یا به طور مؤثرتر توسط یک ماشین انجام می‌شود، الهام می‌گیرم."
+      }
+    }
+  ]
+}

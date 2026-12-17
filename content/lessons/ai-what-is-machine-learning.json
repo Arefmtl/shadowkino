@@ -1,0 +1,126 @@
+{
+  "id": "ai-what-is-machine-learning",
+  "youtubeId": "OeU5m6vRyCk",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 176,
+  "title": "AI: What is Machine Learning?",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "machine",
+    "learning",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.3,
+      "end": 11.98,
+      "text": "My name is Ale Flores, and I'm product manager at Alexa.",
+      "translations": {
+        "fa": "اسم من آله فلورز است من مدیر تولید در آلکس هستم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.5,
+      "end": 15.32,
+      "text": "My name is Dr. Chelsea Haupt. I work at the Allen Institute for Artificial Intelligence,",
+      "translations": {
+        "fa": "اسم من دکتر چلسی هاپت است. من در موسسه آلن برای هوش مصنوعی کار می کنم،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.36,
+      "end": 19.62,
+      "text": "and I work on an AI-powered academic search engine.",
+      "translations": {
+        "fa": "من بر یک موتور جستجوی دانشگاهی قدرت گرفته از هوش مصنوعی کار می کنم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 21.18,
+      "end": 25.98,
+      "text": "All around you, computers are making decisions, and those decisions affect",
+      "translations": {
+        "fa": "در اطراف شما، کامپیوترها دارند تصمیم می گیرند، و این تصمیمات"
+      }
+    },
+    {
+      "id": 5,
+      "start": 26.02,
+      "end": 34.32,
+      "text": "your daily life. When you do an internet search or scroll through your newsfeed, computers decide what you see.",
+      "translations": {
+        "fa": "بر زندگی روزمره شما تاثیر می گذارند. وقتی شما جستجوی اینترنتی می کنید یا فید خبری خود را جستجو می کنید کامپیوترها تصمیم می گیرند شما چه ببینید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 34.36,
+      "end": 39.02,
+      "text": "Computers can already recognize your face and understand your voice,",
+      "translations": {
+        "fa": "کامپیوترها همینک می توانند چهره شما را تشخیص دهند و صدای شما را درک کنند،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 39.06,
+      "end": 44.2,
+      "text": "soon they'll be driving cars and detecting diseases, even better than humans.",
+      "translations": {
+        "fa": "به زودی آنها رانندگی خواهند کرد و بیماریها را تشخیص می دهند، حتی بهتر از انسانها"
+      }
+    },
+    {
+      "id": 8,
+      "start": 44.48,
+      "end": 47.02,
+      "text": "So how is any of this possible?",
+      "translations": {
+        "fa": "خوب اینها چگونه ممکن است؟"
+      }
+    },
+    {
+      "id": 9,
+      "start": 47.52,
+      "end": 53.08,
+      "text": "You may have heard of something called AI or artificial intelligence.",
+      "translations": {
+        "fa": "شاید شما چیزی موسوم به AI یا هوش مصنوعی را شنیده باشید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.32,
+      "end": 56.9,
+      "text": "True artificial intelligence is decades away.",
+      "translations": {
+        "fa": "تا هوش مصنوعی واقعی دهه ها فاصله است."
+      }
+    },
+    {
+      "id": 11,
+      "start": 57.2,
+      "end": 61.48,
+      "text": "But a type of AI is here today, called Machine Learning.",
+      "translations": {
+        "fa": "اما نوعی هوش مصنوعی امروزه هست به نام یادگیری ماشینی."
+      }
+    },
+    {
+      "id": 12,
+      "start": 61.52,
+      "end": 65.32,
+      "text": "It's a type of AI you probably interact with every day, without knowing it.",
+      "translations": {
+        "fa": "این نوعی هوش مصنوعی است که شما احتمالاً هر روز بدون اینکه بدانید با آن تعامل دارید."
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "how-to-debug",
+  "youtubeId": "auv10y-dN4s",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "B1",
+  "durationSec": 133,
+  "title": "How To Debug",
+  "channel": "Code.org",
+  "tags": [
+    "tech-coding",
+    "debug",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.92,
+      "end": 2.76,
+      "text": "Programming's a game.",
+      "translations": {
+        "fa": "برنامه‌نویسی یک بازی‌ست؛"
+      }
+    },
+    {
+      "id": 2,
+      "start": 2.8,
+      "end": 5.88,
+      "text": "It's something that you and the computer are working towards together.",
+      "translations": {
+        "fa": "چیزیست که شما و کامپیوتر با هم در راستای آن کار می‌کنید،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 5.92,
+      "end": 7.88,
+      "text": "But you're gonna fail a lot.",
+      "translations": {
+        "fa": "ولی خیلی شکست می‌خورید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 7.92,
+      "end": 10.48,
+      "text": "Just get comfortable with failing because it happens.",
+      "translations": {
+        "fa": "و بهتر است به آن عادت کنید، چون اتفاق میفتد."
+      }
+    },
+    {
+      "id": 5,
+      "start": 10.52,
+      "end": 14.38,
+      "text": "When you program, you have to get it wrong because that's how you learn.",
+      "translations": {
+        "fa": "وقتی برنامه‌نویسی می‌کنید، باید اشتباه کنید، چون اینجوری‌ یاد می‌گیرید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 14.42,
+      "end": 18.2,
+      "text": "When you do make mistakes you're like \"Okay it's fine. I can fix this.\"",
+      "translations": {
+        "fa": "وقتی مرتکب اشتباه می‌شوید، با خودتان می‌گویید: «باشه، اشکالی نداره، می‌تونم درستش کنم.»"
+      }
+    },
+    {
+      "id": 7,
+      "start": 18.24,
+      "end": 19.54,
+      "text": "Everyone gets bugs.",
+      "translations": {
+        "fa": "همه با باگ مواجه می‌شوند،"
+      }
+    },
+    {
+      "id": 8,
+      "start": 19.58,
+      "end": 22.96,
+      "text": "Whether you're a beginner, intermediate, advanced...",
+      "translations": {
+        "fa": "چه برنامه نویس‌های مبتدی، چه متوسط‌ها و چه حرفه‌ای‌ها..."
+      }
+    },
+    {
+      "id": 9,
+      "start": 23,
+      "end": 24.92,
+      "text": "everyone gets bugs.",
+      "translations": {
+        "fa": "همه با باگ مواجه می‌شوند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 24.96,
+      "end": 28.68,
+      "text": "When a computer is not working the way it's supposed to, the way we want it to, we call that a bug.",
+      "translations": {
+        "fa": "وقتی یک کامپیوتر آنطور که باید و از آن انتظار داریم کار نمی‌کند، به آن باگ می‌گوییم."
+      }
+    },
+    {
+      "id": 11,
+      "start": 28.72,
+      "end": 34.16,
+      "text": "I get bugs. I totally get bugs.",
+      "translations": {
+        "fa": "برنامه‌های من دچار باگ می‌شوند. من قطعاً با باگ مواجه می‌شوم!"
+      }
+    },
+    {
+      "id": 12,
+      "start": 34.2,
+      "end": 35.94,
+      "text": "Everyone gets bugs!",
+      "translations": {
+        "fa": "برنامه‌های همه دچار باگ می‌شوند!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "dance-party-2019-measures",
+  "youtubeId": "0kygot_r3gc",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 105,
+  "title": "Dance Party 2019 - Measures",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "dance",
+    "party",
+    "2019"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 9.78,
+      "end": 12.58,
+      "text": "I'm Aloe Blacc, I'm a singer, songwriter, and entertainer",
+      "translations": {
+        "fa": "من آلوئه بلک هستم، خواننده، ترانه‌سرا و کمدین"
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.94,
+      "end": 19.56,
+      "text": "I think computer science is really important to learn, because computer science is the future.",
+      "translations": {
+        "fa": "از نظر من، یادگیری علم کامپیوتر بسیار مهمه، چون آینده ما به اون گره خورده."
+      }
+    },
+    {
+      "id": 3,
+      "start": 21,
+      "end": 27.56,
+      "text": "I think it's important for people to be in control of the technology, that is literally controlling their lives.",
+      "translations": {
+        "fa": "معتقدم که مردم باید کنترل فناوری رو به دست بگیرن چون زندگی‌شون تحت سلطه فناوری قرار گرفته."
+      }
+    },
+    {
+      "id": 4,
+      "start": 29.22,
+      "end": 33.5,
+      "text": "The Event we're going to use now will listen for a change in the song.",
+      "translations": {
+        "fa": "رویدادی که الان می‌خوایم ازش استفاده کنیم، با گوش دادن تغییر ایجاد می‌کنه."
+      }
+    },
+    {
+      "id": 5,
+      "start": 35.92,
+      "end": 39.2,
+      "text": "The change will trigger your dancer to do a new dance.",
+      "translations": {
+        "fa": "این تغییر باعث می‌شه رقصنده شما رقص جدیدی انجام بده."
+      }
+    },
+    {
+      "id": 6,
+      "start": 40,
+      "end": 45.36,
+      "text": "Professional dancers practice their choreography by counting the beats of the song.",
+      "translations": {
+        "fa": "رقصندگان حرفه‌ای رقصشون رو با شمردن ضربات آهنگ تمرین می‌کنن."
+      }
+    },
+    {
+      "id": 7,
+      "start": 47.78,
+      "end": 51.08,
+      "text": "In music, a measure refers to a certain number of beats.",
+      "translations": {
+        "fa": "در موسیقی، «میزان» به تعداد ضربات معینی اشاره داره."
+      }
+    },
+    {
+      "id": 8,
+      "start": 51.6,
+      "end": 54.7,
+      "text": "In most popular songs, a measure is 4 beats long.",
+      "translations": {
+        "fa": "در اکثر آهنگ‌های پرطرفدار، میزان 4 ضربه هست."
+      }
+    },
+    {
+      "id": 9,
+      "start": 56.2,
+      "end": 60.38,
+      "text": "To get your dancers to let loose, you'll need a green Event block.",
+      "translations": {
+        "fa": "برای رها کردن رقصندگان، به بلوک رویداد سبز نیاز دارید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 61.1,
+      "end": 64.16,
+      "text": "This Event block says, \"after 4 measures.\"",
+      "translations": {
+        "fa": "اسم این بلوک رویداد «بعد از 4 میزان» هست."
+      }
+    },
+    {
+      "id": 11,
+      "start": 66.22,
+      "end": 73.14,
+      "text": "If you drag out a purple \"Do Forever\" block, you can pick a dance for your dancer to do.",
+      "translations": {
+        "fa": "با بیرون کشیدن بلوک بنفش «انجام تا ابد»، می‌تونید رقصی رو برای رقصنده‌تون انتخاب کنید."
+      }
+    },
+    {
+      "id": 12,
+      "start": 73.22,
+      "end": 79.72,
+      "text": "Because it's under the \"after 4 measures\" event block, your dancer will wait for 4 measures of the song,",
+      "translations": {
+        "fa": "چون زیر بلوک رویداد «بعد از 4 میزان» قرار داره، رقصنده شما قبل از شروع رقص،"
+      }
+    }
+  ]
+}

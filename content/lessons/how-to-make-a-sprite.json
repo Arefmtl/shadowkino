@@ -1,0 +1,126 @@
+{
+  "id": "how-to-make-a-sprite",
+  "youtubeId": "wbTJpx3driA",
+  "targetLang": "en",
+  "category": "movies-tv",
+  "level": "B1",
+  "durationSec": 77,
+  "title": "How To Make A Sprite",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "make",
+    "sprite",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.22,
+      "end": 10.89,
+      "text": "It's time to dig in to some fun features of Sprite Lab.",
+      "translations": {
+        "fa": "وقت آن رسیده است که با برخی ویژگیهای جالب کلوب تصاویر دوبعدی (sprite) آشنا شویم اولین کاری که باید کرد این است که"
+      }
+    },
+    {
+      "id": 2,
+      "start": 10.93,
+      "end": 13.87,
+      "text": "The first thing to do is to setup a Sprite.",
+      "translations": {
+        "fa": "کلوب تصاویر دوبعدی (sprite) آشنا شویم اولین کاری که باید کرد این است که یک تصویر راه اندازی کنید. برای اضافه کردن یک تصویر"
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.91,
+      "end": 18.39,
+      "text": "To add a Sprite, you can use the \"make a new sprite\" block.",
+      "translations": {
+        "fa": "یک تصویر راه اندازی کنید. برای اضافه کردن یک تصویر می توانید از بلوک \"یک تصویر جدید بسازید\" استفاده کنید"
+      }
+    },
+    {
+      "id": 4,
+      "start": 19.48,
+      "end": 24.11,
+      "text": "This block lets you give your Sprite a costume and a location.",
+      "translations": {
+        "fa": "این بلوک به شما این امکان را می دهد که به تصویر خود لباس و موقعیتی بدهید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 24.15,
+      "end": 29.12,
+      "text": "If you want to change the Sprite's location, you can click the pin in the \"location\" block,",
+      "translations": {
+        "fa": "لباس و موقعیتی بدهید اگر می خواهید موقعیت تصویر را عوض کنید می توانید بر پین در بلوک موقعیت کلیک کنید"
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.16,
+      "end": 31.76,
+      "text": "and then click where you want it to go.",
+      "translations": {
+        "fa": "و سپس آن را جایی که می خواهید ببرید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 33.59,
+      "end": 36.02,
+      "text": "You can change the size of your Sprites too.",
+      "translations": {
+        "fa": "شما همچنین می توانید اندازه تصاویر خود را هم تغییر دهید برای کوچکتر ساختن تصویر می توانید از"
+      }
+    },
+    {
+      "id": 8,
+      "start": 36.06,
+      "end": 42.83,
+      "text": "To make a Sprite smaller, you can use the \"set size\" block and then type in a number that is less than 100.",
+      "translations": {
+        "fa": "برای کوچکتر ساختن تصویر می توانید از بلوک تنظیم اندازه استفاده کنید و سپس اندازه ای کمتر از 100 را در آن تایپ کنید. اگر دو یا بیشتر"
+      }
+    },
+    {
+      "id": 9,
+      "start": 42.87,
+      "end": 48.68,
+      "text": "If you have two or more Sprites with the same costume, this will change all of them at once.",
+      "translations": {
+        "fa": "کمتر از 100 را در آن تایپ کنید. اگر دو یا بیشتر تصویر با یک لباس دارید این کار یکباره همه آنها را تغییر می دهد"
+      }
+    },
+    {
+      "id": 10,
+      "start": 49.71,
+      "end": 53.57,
+      "text": "Now, let's get the sprite moving by using a behavior.",
+      "translations": {
+        "fa": "حالا بیایید با استفاده از یک رفتار تصویر را به حرکت درآوریم شما می توانید گزینه"
+      }
+    },
+    {
+      "id": 11,
+      "start": 53.61,
+      "end": 57.74,
+      "text": "You can start by giving the Sprite the \"spinning right\" behavior.",
+      "translations": {
+        "fa": "شما می توانید گزینه رفتار چرخش به سمت راست را به تصویربدهید"
+      }
+    },
+    {
+      "id": 12,
+      "start": 57.78,
+      "end": 64.16,
+      "text": "Once a behavior begins, it will run over and over again forever, or until you tell it to stop.",
+      "translations": {
+        "fa": "وقتی که این رفتار شروع می شود برای همیشه ادامه دارد تا وقتی که شما به آن بگویید توقف کند. و این همه مطلب بود."
+      }
+    }
+  ]
+}

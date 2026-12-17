@@ -1,0 +1,126 @@
+{
+  "id": "the-hour-of-code-2014-worldwide",
+  "youtubeId": "rH7AjDMz_dc",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 122,
+  "title": "The Hour of Code 2014 - WORLDWIDE",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "hour",
+    "code",
+    "2014"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.5,
+      "end": 5.92,
+      "text": "Last year, over 100 organizations joined forces to launch the largest education event in history.",
+      "translations": {
+        "fa": "سال گذشته، بیش از ۱۰۰ سازمان جمع شدند تا بزرگترین رویداد آموزشی را در تاریخ رقم بزنند."
+      }
+    },
+    {
+      "id": 2,
+      "start": 5.96,
+      "end": 10.1,
+      "text": "The Hour of Code! This is so cool!",
+      "translations": {
+        "fa": "یک ساعت برنامه نویسی! این خیلی باحاله!"
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.14,
+      "end": 12.26,
+      "text": "The Hour of Code (repeats)",
+      "translations": {
+        "fa": "یک ساعت برنامه نویسی"
+      }
+    },
+    {
+      "id": 4,
+      "start": 17.08,
+      "end": 20.07,
+      "text": "Your teacher says you guys are into it.",
+      "translations": {
+        "fa": "معلم شما می‌گوید شما به آن علاقه دارید"
+      }
+    },
+    {
+      "id": 5,
+      "start": 20.11,
+      "end": 23.05,
+      "text": "We are. It's very awesome.",
+      "translations": {
+        "fa": "داریم! این خیلی جالب است."
+      }
+    },
+    {
+      "id": 6,
+      "start": 26.3,
+      "end": 33,
+      "text": "Code.org has partnered with 30 public school districts across the country including New York, Chicago, and Denver",
+      "translations": {
+        "fa": "Code.org با 30 منطقه از مدارس عمومی در سراسر کشور همکاری دارد از جمله نیویورک، شیکاگو و دنور"
+      }
+    },
+    {
+      "id": 7,
+      "start": 33.04,
+      "end": 38.58,
+      "text": "to provide lessons in teacher training in writing The largest education event in history",
+      "translations": {
+        "fa": "تا درس‌هایی در رابطه با آموزش معلمین تهیه کند در نوشتن بزرگترین رویداد آموزشی تاریخ"
+      }
+    },
+    {
+      "id": 8,
+      "start": 38.62,
+      "end": 43.07,
+      "text": "Organizers set what they called an ambitious goal of reaching 10 million students this week",
+      "translations": {
+        "fa": "مؤسسین چیزی را که آن‌ها یک هدف بلند پروازانه می‌دانند، یعنی رسیدن به ۱۰ میلیون دانش آموز در این هفته تعیین کردند"
+      }
+    },
+    {
+      "id": 9,
+      "start": 43.56,
+      "end": 46.04,
+      "text": "Almost 15 million signed up",
+      "translations": {
+        "fa": "تقریبا 15 میلیون ثبت نام کردند"
+      }
+    },
+    {
+      "id": 10,
+      "start": 46.08,
+      "end": 50.7,
+      "text": "This week I'm proud to join the students, teachers, businesses, and non-profit organizations",
+      "translations": {
+        "fa": "این هفته من افتخار می کنم که به دانش آموزان، معلمان، کسب و کارها، و سازمان‌های غیر انتفاعی پیوستم"
+      }
+    },
+    {
+      "id": 11,
+      "start": 50.74,
+      "end": 54.66,
+      "text": "taking new steps to support computer science in America's schools",
+      "translations": {
+        "fa": "برداشتن گام‌‌های جدید برای حمایت از علوم رایانه در مدارس آمریکا"
+      }
+    },
+    {
+      "id": 12,
+      "start": 59.86,
+      "end": 61.54,
+      "text": "They've been so excited about it.",
+      "translations": {
+        "fa": "آن‌ها خیلی در این باره هیجان زده شده اند"
+      }
+    }
+  ]
+}

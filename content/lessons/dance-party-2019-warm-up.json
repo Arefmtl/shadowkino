@@ -1,0 +1,126 @@
+{
+  "id": "dance-party-2019-warm-up",
+  "youtubeId": "tY09z2y8-xQ",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 167,
+  "title": "Dance Party 2019 - Warm Up",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "dance",
+    "party",
+    "2019"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.82,
+      "end": 15.8,
+      "text": "Hi! My name is Miral Kotb, and i'm a dancer, software developer, and creator of iLuminate.",
+      "translations": {
+        "fa": "سلام! من میرال کُتب هستم، رقصنده، توسعه‌دهنده نرم‌افزار، و خالق iLuminate."
+      }
+    },
+    {
+      "id": 2,
+      "start": 18.22,
+      "end": 22.82,
+      "text": "Computer science relates to creativity in numerous ways, immeasurable really.",
+      "translations": {
+        "fa": "علم کامپیوتر به طرق مختلفی به خلاقیت مرتبطه که قابل اندازه‌گیری نیست."
+      }
+    },
+    {
+      "id": 3,
+      "start": 23.78,
+      "end": 28.04,
+      "text": "Once you have the abilityto write software, you can put ideas into anything.",
+      "translations": {
+        "fa": "وقتی بتونید نرم‌افزار بنویسید، دیگه می‌تونید همه ایده‌هاتون رو عملی کنید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 28.6,
+      "end": 34.72,
+      "text": "I do it with light suits. There's so much you can do, once you have the tools to write software.",
+      "translations": {
+        "fa": "من این کار رو با لباس سبک انجام می‌دم. وقتی ابزار نوشتن نرم‌افزار رو داشته باشید، کارهای زیادی می‌تونید انجام بدید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.76,
+      "end": 36.88,
+      "text": "The possibilities are really endless.",
+      "translations": {
+        "fa": "بی‌نهایت گزینه‌ وجود داره."
+      }
+    },
+    {
+      "id": 6,
+      "start": 39,
+      "end": 45.46,
+      "text": "Over the next hour, you're going to get started with computer science by programming your own dance party.",
+      "translations": {
+        "fa": "در طول یک ساعت آینده، با برنامه‌نویسی مهمونی رقص خودتون، وارد دنیای علم کامپیوتر می‌شید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 45.66,
+      "end": 50.3,
+      "text": "We've assembled some hip music, and a team of great dancers for you to play with.",
+      "translations": {
+        "fa": "ما چندتا موسیقی هیپ و رقصنده بزرگ رو گردآوری کردیم تا با اونها بازی کنید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 50.82,
+      "end": 54.92,
+      "text": "You'll be using blocks of code to choose different dancers, change their dance moves,",
+      "translations": {
+        "fa": "می‌تونید از بلوک‌های کد برای انتخاب رقصندگان مختلف، تغییر حرکات رقص اونها،"
+      }
+    },
+    {
+      "id": 9,
+      "start": 54.96,
+      "end": 60.06,
+      "text": "make them respond to the music, and make them interactive.",
+      "translations": {
+        "fa": "وادار کردن اونها به واکنش به موسیقی و تعامل اونها استفاده کنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 62.04,
+      "end": 65.38,
+      "text": "You'll see that your screen is split into 3 main parts.",
+      "translations": {
+        "fa": "می‌بینید که صفحه نمایش به 3 قسمت اصلی تقسیم شده."
+      }
+    },
+    {
+      "id": 11,
+      "start": 66.92,
+      "end": 70.3,
+      "text": "On the left is the play space, where your dancers will show up.",
+      "translations": {
+        "fa": "سمت چپ فضای بازی هست که رقصندگان شما ظاهر می‌شن."
+      }
+    },
+    {
+      "id": 12,
+      "start": 70.54,
+      "end": 77.12,
+      "text": "The middle area is a toolbox. New blocks of code will be available in this space, as you go through the lessons.",
+      "translations": {
+        "fa": "قسمت وسط، جعبه ابزار هست. در ادامه دروس، بلوک‌های جدید کد در این فضا قرار می‌گیرن."
+      }
+    }
+  ]
+}

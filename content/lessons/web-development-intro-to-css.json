@@ -1,0 +1,126 @@
+{
+  "id": "web-development-intro-to-css",
+  "youtubeId": "EP9QMdoXvXE",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 210,
+  "title": "Web Development: Intro to CSS",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "development",
+    "intro",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 10.32,
+      "end": 16.04,
+      "text": "I'm Dani and I'm a curriculum writer at Code.org. In college I took my interest",
+      "translations": {
+        "fa": "من دَنی ام و در code.org مولف برنامه‌ی درسی‌ هستم. من در کالج به ورزش علاقه‌مند شدم و آن را با علاقه‌م به علوم کامپیوتر ترکیب کردم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 16.08,
+      "end": 20.06,
+      "text": "in sports and combined it with my interest in computer science and I",
+      "translations": {
+        "fa": "من در کالج به ورزش علاقه‌مند شدم و آن را با علاقه‌م به علوم کامپیوتر ترکیب کردم"
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.1,
+      "end": 23.93,
+      "text": "worked on a robotics team and we actually competed internationally so",
+      "translations": {
+        "fa": "و روی یک تیم رباتیک کار کردم و در سطح بین‌المللی در سراسر دنیا رقابت کردیم،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.97,
+      "end": 27.86,
+      "text": "around the world. So I got to travel to Istanbul and Mexico and I love how it",
+      "translations": {
+        "fa": "و روی یک تیم رباتیک کار کردم و در سطح بین‌المللی در سراسر دنیا رقابت کردیم، اینجوری بود که توانستم به استانبول و مکزیک سفر کنم. چیزی که در مورد علوم کامپیوتر دوست دارم این است که هر رشته و علاقه‌ای که دارید، به هم مرتبط می‌کند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 27.9,
+      "end": 30.66,
+      "text": "connects every field and any interest you have.",
+      "translations": {
+        "fa": "چیزی که در مورد علوم کامپیوتر دوست دارم این است که هر رشته و علاقه‌ای که دارید، به هم مرتبط می‌کند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.36,
+      "end": 36.82,
+      "text": "As you've been building your websites, you've learn to use HTML to give it structure.",
+      "translations": {
+        "fa": "وقتی وب‌سایت خودتان را می‌ساختید، یاد گرفتید که از HTML برای ساختار دادن به آن استفاده کنید."
+      }
+    },
+    {
+      "id": 7,
+      "start": 36.86,
+      "end": 45,
+      "text": "We've learned to define headings, lists, paragraphs and images to make your website start to look the way you want.",
+      "translations": {
+        "fa": "یاد گرفتید که سرتیترها، فهرست‌ها، پاراگراف‌ها و تصاویر را تعریف کنیم تا وب‌سایت‌ کم‌کم آنطور که می‌خواهید به نظر برسد."
+      }
+    },
+    {
+      "id": 8,
+      "start": 45.04,
+      "end": 49.42,
+      "text": "But usually just giving a website structure isn't enough.",
+      "translations": {
+        "fa": "ولی معمولاً فقط ارائه‌ی ساختار وب‌سایت کافی نیست."
+      }
+    },
+    {
+      "id": 9,
+      "start": 49.46,
+      "end": 53.48,
+      "text": "You want to give it style to fully bring the content to life.",
+      "translations": {
+        "fa": "باید به آن سبک بدهید تا به طور کامل محتوا را زنده کنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.52,
+      "end": 60.56,
+      "text": "The same website about fitness could have a sleek and simple style or a quirky and eclectic style",
+      "translations": {
+        "fa": "این وب‌سایت که در مورد تناسب اندام است می‌تواند سبکی شیک و ساده یا سبکی غیرمعمول و گلچین‌شده داشته باشد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 60.6,
+      "end": 63.38,
+      "text": "and each would feel different to your user.",
+      "translations": {
+        "fa": "و هر کدام برای کاربر شما متفاوت به نظر خواهد آمد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 64.26,
+      "end": 70.66,
+      "text": "Web developers can control the style of a webpage using a language called CSS.",
+      "translations": {
+        "fa": "توسعه‌دهندگان وب می‌توانند سبک یک صفحه وب را با استفاده از زبانی به اسم CSS کنترل کنند."
+      }
+    }
+  ]
+}

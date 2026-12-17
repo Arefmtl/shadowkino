@@ -1,0 +1,126 @@
+{
+  "id": "cs-discoveries-conditionals-part-ii",
+  "youtubeId": "V_0ru3RBq08",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C2",
+  "durationSec": 127,
+  "title": "CS Discoveries: Conditionals part II",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "discoveries",
+    "conditionals",
+    "part"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.08,
+      "end": 12.01,
+      "text": "sometimes the decisions you will want your program to make have more than two possible outcomes",
+      "translations": {
+        "fa": "گاهی اوقات تصمیماتی که می‌خواهید برنامه‌تان بگیرد، بیشتر از دو نتیجه‌ی ممکن دارد."
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.05,
+      "end": 19.16,
+      "text": "let's continue our movie rating example where we want to check whether the highest rating you can go see alone is",
+      "translations": {
+        "fa": "بیایید مثال رده‌بندی فیلم‌مان را که در آن می‌خواهیم ببینیم آیا بالاترین رده‌بندی فیلمی که می‌توانید به تنهایی تماشا کنید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.2,
+      "end": 27.98,
+      "text": "an r-rated movie a pg-13 movie or just a g-rated movie to check between these three different cases we can add an",
+      "translations": {
+        "fa": "فیلمی با رده سنی بالای 17 سال است یا فیلمی بالای 13 سال یا فیلمی با رده سنی عمومی ادامه بدهیم. برای بررسی این سه حالت مختلف می‌توانیم"
+      }
+    },
+    {
+      "id": 4,
+      "start": 28.02,
+      "end": 35.81,
+      "text": "else--if statement an else--if statement is another condition but a program checks only if the previous if",
+      "translations": {
+        "fa": "یک عبارت «else - if» اضافه کنیم. عبارت «else - if» یک شرط دیگر است که برنامه آن را فقط اگر عباراتِ if قبلی اشتباه باشد، چک می‌کند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 35.85,
+      "end": 44.9,
+      "text": "statements were false so if age is greater than or equal to 17 right that user can see an r-rated movie",
+      "translations": {
+        "fa": "عبارت «else - if» یک شرط دیگر است که برنامه آن را فقط اگر عباراتِ if قبلی اشتباه باشد، چک می‌کند. بنابراین اگر سن بزرگتر یا مساوی 17 بود، بنویسد که کاربر می‌تواند به تنهایی فیلم مناسب 17 سال به بالا تماشا کند،"
+      }
+    },
+    {
+      "id": 6,
+      "start": 44.94,
+      "end": 54.08,
+      "text": "alone else if the age is greater than or equal to 13 right that the user can see a pg-13 movie alone",
+      "translations": {
+        "fa": "بنویسد که کاربر می‌تواند به تنهایی فیلم مناسب 17 سال به بالا تماشا کند، در غیر این صورت، اگر سن بزرگتر یا مساوی 13 بود، بنویسد کاربر می‌تواند به تنهایی یک فیلم مناسب 13 سال به بالا تماشا کند،"
+      }
+    },
+    {
+      "id": 7,
+      "start": 54.12,
+      "end": 61.82,
+      "text": "else rice if the user can see a g-rated movie alone the else condition becomes",
+      "translations": {
+        "fa": "و در غیر این‌ صورت بنویسد که کاربر می‌تواند به تنهایی یک فیلم با رده سنی عمومی تماشا کند. شرط «else» به شرط پیش‌فرض تبدیل می‌شود،"
+      }
+    },
+    {
+      "id": 8,
+      "start": 61.86,
+      "end": 68.42,
+      "text": "the default condition because when all the previous is San else if statements are false it will default to the else",
+      "translations": {
+        "fa": "شرط «else» به شرط پیش‌فرض تبدیل می‌شود، چون وقتی تمام عبارات «if» و « else» قبلی نادرست باشند، برنامه به صورت پیش‌فرض به عبارت else برمی‌گردد."
+      }
+    },
+    {
+      "id": 9,
+      "start": 68.46,
+      "end": 76.19,
+      "text": "statement be careful as you can struck longer sequences of else if statements if you mix up the order you might not",
+      "translations": {
+        "fa": "چون وقتی تمام عبارات «if» و « else» قبلی نادرست باشند، برنامه به صورت پیش‌فرض به عبارت else برمی‌گردد. هنگام ایجاد یک توالی طولانی از عبارات «else - if» مراقب باشید، چون اگر ترتیب را قاطی کنید ممکن است رفتار مورد نظر را دریافت نکنید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 76.23,
+      "end": 81.68,
+      "text": "get the behavior you intended in our example imagine we had switched the code",
+      "translations": {
+        "fa": "چون اگر ترتیب را قاطی کنید ممکن است رفتار مورد نظر را دریافت نکنید. فرض کنید در مثال خودمان، کد را طوری تغییر می‌دادیم که شرطِ اول بررسی کند"
+      }
+    },
+    {
+      "id": 11,
+      "start": 81.72,
+      "end": 86.51,
+      "text": "so that the first condition check if the user was old enough to see pg-13 movies",
+      "translations": {
+        "fa": "فرض کنید در مثال خودمان، کد را طوری تغییر می‌دادیم که شرطِ اول بررسی کند آیا سن کاربر برای تماشای فیلم‌های مناسب بالای 13 کافی‌ست یا نه."
+      }
+    },
+    {
+      "id": 12,
+      "start": 86.55,
+      "end": 96.32,
+      "text": "like this this would mean that everyone who is 13 or older would be told they can only see pg-13 movies even the",
+      "translations": {
+        "fa": "اینجوری. این یعنی به تمام افراد 13 سال یا بزرگتر، گفته می‌شود که فقط می‌توانند فیلم‌های مناسب بالای 13 تماشا کنند حتی بزرگسالان،"
+      }
+    }
+  ]
+}

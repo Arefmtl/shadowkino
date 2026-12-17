@@ -15,10 +15,13 @@ import { ImportLessonModal } from "@/components/custom/ImportLessonModal";
 import { LessonThumbnail } from "@/components/ui/LessonThumbnail";
 import { LevelBadge } from "@/components/ui/LevelBadge";
 import {
+  CEFR_LEVELS,
   type CefrLevel,
+  type DurationBucket,
   LESSON_CATEGORIES,
   type LessonCategory,
   type LessonSummary,
+  matchesDurationBucket,
 } from "@/core/types/lesson";
 import { Link, useRouter } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
@@ -175,9 +178,10 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
   );
   const [search, setSearch] = useState("");
   const [levelFilter, setLevelFilter] = useState<CefrLevel | "all">("all");
+  const [durationFilter, setDurationFilter] = useState<DurationBucket>("all");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
-  const filterScopeKey = `${tab}:${categoryFilter}:${levelFilter}:${search.trim()}`;
+  const filterScopeKey = `${tab}:${categoryFilter}:${levelFilter}:${durationFilter}:${search.trim()}`;
   const [paginationScope, setPaginationScope] = useState({
     key: filterScopeKey,
     count: PAGE_SIZE,
@@ -185,11 +189,19 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
   const effectiveVisibleCount =
     paginationScope.key === filterScopeKey ? paginationScope.count : visibleCount;
 
-  const availableLevels = useMemo(() => {
-    const levels = new Set<CefrLevel>();
-    allLessons.forEach((l) => levels.add(l.level));
-    return Array.from(levels);
+  const levelCounts = useMemo(() => {
+    const map = new Map<CefrLevel, number>();
+    for (const lvl of CEFR_LEVELS) map.set(lvl, 0);
+    for (const l of allLessons) {
+      map.set(l.level, (map.get(l.level) ?? 0) + 1);
+    }
+    return map;
   }, [allLessons]);
+
+  const availableLevels = useMemo(
+    () => CEFR_LEVELS.filter((lvl) => (levelCounts.get(lvl) ?? 0) > 0),
+    [levelCounts]
+  );
 
   const categoryCounts = useMemo(() => {
     const map = new Map<LessonCategory, number>();
@@ -209,6 +221,9 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
         return false;
       }
       if (levelFilter !== "all" && lesson.level !== levelFilter) return false;
+      if (!matchesDurationBucket(lesson.durationSec, durationFilter)) {
+        return false;
+      }
       if (!q) return true;
       return (
         lesson.title.toLowerCase().includes(q) ||
@@ -216,7 +231,7 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
         lesson.tags.some((tag) => tag.toLowerCase().includes(q))
       );
     });
-  }, [allLessons, tab, categoryFilter, favoriteIds, levelFilter, search]);
+  }, [allLessons, tab, categoryFilter, favoriteIds, levelFilter, durationFilter, search]);
 
   const groupedByCategory = useMemo(() => {
     return LESSON_CATEGORIES.map((cat) => ({
@@ -228,6 +243,7 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
   const showGrouped =
     categoryFilter === "all" &&
     levelFilter === "all" &&
+    durationFilter === "all" &&
     tab === "all" &&
     search.trim() === "";
 
@@ -342,9 +358,25 @@ export function LibraryBrowser({ lessons }: LibraryBrowserProps) {
                       : "bg-page text-secondary hover:text-primary"
                   )}
                 >
-                  {lvl}
+                  {lvl} ({levelCounts.get(lvl) ?? 0})
                 </button>
               ))}
+
+              <select
+                value={durationFilter}
+                onChange={(e) => {
+                  setDurationFilter(e.target.value as DurationBucket);
+                  setVisibleCount(PAGE_SIZE);
+                }}
+                aria-label={t("durationAll")}
+                className="min-h-[36px] shrink-0 rounded-xl border border-border bg-page px-2.5 py-1.5 text-xs font-semibold text-primary focus:border-accent focus:outline-none"
+              >
+                <option value="all">{t("durationAll")}</option>
+                <option value="short">{t("durationShort")}</option>
+                <option value="medium">{t("durationMedium")}</option>
+                <option value="standard">{t("durationStandard")}</option>
+                <option value="long">{t("durationLong")}</option>
+              </select>
             </div>
           </div>
         </div>

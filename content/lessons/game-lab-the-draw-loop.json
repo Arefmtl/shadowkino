@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-the-draw-loop",
+  "youtubeId": "G6QJeuHhqCM",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 178,
+  "title": "Game Lab: The Draw Loop",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "game",
+    "draw",
+    "loop"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 7.1,
+      "end": 11.63,
+      "text": "Animated movies create the impression that characters are moving smoothly, but",
+      "translations": {
+        "fa": "فیلم‌های انیمیشنی این تصور را ایجاد می‌کنند که شخصیت‌ها به نَرمی حرکت می‌کنند"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.67,
+      "end": 15.98,
+      "text": "if you slow them down enough, you'll realize there are lots of individual images.",
+      "translations": {
+        "fa": "ولی اگر سرعت آن‌ها را به اندازه کافی کاهش دهید، متوجه‌ی تعداد زیادی تصاویر جداگانه می‌شوید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.02,
+      "end": 20.16,
+      "text": "Each image is just a little bit different from the one before.",
+      "translations": {
+        "fa": "هر تصویر فقط کمی با تصویر قبلی متفاوت است."
+      }
+    },
+    {
+      "id": 4,
+      "start": 20.2,
+      "end": 24.28,
+      "text": "Speed them back up, and your eyes are tricked into thinking you're watching real life motion.",
+      "translations": {
+        "fa": "کافی‌ست دوباره سرعتشان را بالا ببرید تا چشم‌هایتان فریب بخورند و فکر کنید که در حال تماشای حرکت واقعی هستید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 25.44,
+      "end": 29.06,
+      "text": "A very simple example of this effect is a flip book.",
+      "translations": {
+        "fa": "یک مثال خیلی ساده از این اثر، «Flip Book‌» ها (کتاب‌های ورق‌زن) هستند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 29.1,
+      "end": 34.96,
+      "text": "The key to animation, whether on paper, or the computer, is that part of the drawing is changing over time.",
+      "translations": {
+        "fa": "کلید پویانمایی، چه روی کاغذ و چه روی کامپیوتر، این است که بخشی از طراحی در گذر زمان در حال تغییر است."
+      }
+    },
+    {
+      "id": 7,
+      "start": 36.58,
+      "end": 39.52,
+      "text": "An easy way to achieve a change is to use the random",
+      "translations": {
+        "fa": "یک راه ساده برای دستیابی به تغییر، استفاده از دستور اعداد تصادفی"
+      }
+    },
+    {
+      "id": 8,
+      "start": 39.56,
+      "end": 46.06,
+      "text": "number command to generate a new random location, size, or color for the shape we're drawing.",
+      "translations": {
+        "fa": "یک راه ساده برای دستیابی به تغییر، استفاده از دستور اعداد تصادفی برای ایجاد یک مکان، اندازه یا رنگ تصادفی جدید برای شکلی‌ست که رسم می‌کنیم."
+      }
+    },
+    {
+      "id": 9,
+      "start": 46.98,
+      "end": 53.78,
+      "text": "Here is a simple program that draws a single rectangle with a random 'X' position and a random 'Y' position.",
+      "translations": {
+        "fa": "اینجا یک برنامه ساده داریم که یک مربع را با موقعیت X و Y تصادفی ترسیم می‌کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.82,
+      "end": 60.46,
+      "text": "If we run and reset this program over and over again, we can see that it draws the rectangle in a new position each time.",
+      "translations": {
+        "fa": "اگر این برنامه را بارها و بارها اجرا و ریست کنیم، می‌بینیم که برنامه هر بار مربع را در یک موقعیت جدید رسم می‌کند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.96,
+      "end": 64.82,
+      "text": "But that's like a flip book with only one page!",
+      "translations": {
+        "fa": "ولی این مثل یک فلیپ‌بوک است که فقط یک صفحه دارد!"
+      }
+    },
+    {
+      "id": 12,
+      "start": 64.86,
+      "end": 70,
+      "text": "To create real animations, we need to be able to string these pages of the flip book together.",
+      "translations": {
+        "fa": "برای ایجاد انیمیشن‌های واقعی باید بتوانیم این صفحات فلیپ‌بوک را به هم وصل کنیم."
+      }
+    }
+  ]
+}

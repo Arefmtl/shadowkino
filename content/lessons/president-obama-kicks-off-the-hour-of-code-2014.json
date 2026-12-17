@@ -1,0 +1,126 @@
+{
+  "id": "president-obama-kicks-off-the-hour-of-code-2014",
+  "youtubeId": "JDw1ii7aKwg",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 70,
+  "title": "President Obama kicks off the Hour of Code 2014",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "president",
+    "obama",
+    "kicks"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.67,
+      "end": 6.28,
+      "text": "Hi everybody! Last year, students and teachers across our country celebrated Computer Science Education",
+      "translations": {
+        "fa": "سلام! سال گذشته، دانش‌آموزان و معلم‌ها در کشور ما هفته‌ی آموزش علوم کامپیوتر را جشن گرفتند. آن‌ها مهارت‌های جدید یاد گرفتند، برنامه و بازی نوشتند، و"
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.32,
+      "end": 8.68,
+      "text": "Week with an Hour of Code.",
+      "translations": {
+        "fa": "جشن گرفتند. آن‌ها مهارت‌های جدید یاد گرفتند، برنامه و بازی نوشتند، و"
+      }
+    },
+    {
+      "id": 3,
+      "start": 8.72,
+      "end": 13.61,
+      "text": "They learned new skills, programmed games and apps, and realized that while no one is",
+      "translations": {
+        "fa": "جشن گرفتند. آن‌ها مهارت‌های جدید یاد گرفتند، برنامه و بازی نوشتند، و فهمیدند در حالی که هیچ‌کس دانشمند کامپیوتر به دنیا نیامده، دانشمند کامپیوتر شدن"
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.65,
+      "end": 19.27,
+      "text": "born a computer scientist, becoming a computer scientist isn't as scary as it sounds.",
+      "translations": {
+        "fa": "فهمیدند در حالی که هیچ‌کس دانشمند کامپیوتر به دنیا نیامده، دانشمند کامپیوتر شدن آن‌قدر که به نظر می‌رسد ترسناک نیست! با تلاش و مقداری ریاضی و علم، همه می‌توانند این کار را بکنند."
+      }
+    },
+    {
+      "id": 5,
+      "start": 19.31,
+      "end": 22.69,
+      "text": "With hard work, and a little math and science, anyone can do it.",
+      "translations": {
+        "fa": "آن‌قدر که به نظر می‌رسد ترسناک نیست! با تلاش و مقداری ریاضی و علم، همه می‌توانند این کار را بکنند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.73,
+      "end": 27,
+      "text": "For this year's Computer Science Education Week, more than 48 million people have already",
+      "translations": {
+        "fa": "برای هفته‌ی آموزش علوم کامپیوتر امسال، بیش از ۴۵ میلیون نفر در حال حاضر شرکت کرده‌اند"
+      }
+    },
+    {
+      "id": 7,
+      "start": 27.04,
+      "end": 31.01,
+      "text": "participated, and we're hoping even more of you will get involved.",
+      "translations": {
+        "fa": "و ما امیدواریم افراد بیشتری از شما شرکت کنید. تنها مصرف کننده نباشید،"
+      }
+    },
+    {
+      "id": 8,
+      "start": 31.05,
+      "end": 33.56,
+      "text": "Don't just consume things, create things.",
+      "translations": {
+        "fa": "و ما امیدواریم افراد بیشتری از شما شرکت کنید. تنها مصرف کننده نباشید، خودتان چیزها را بسازید. یک ساعت وقت بگذارید تا چیزهای بیشتری درباره‌ی تکنولوژی که با تمام"
+      }
+    },
+    {
+      "id": 9,
+      "start": 33.6,
+      "end": 38.14,
+      "text": "Take an hour to learn more about the technology that touches every part of our lives.",
+      "translations": {
+        "fa": "خودتان چیزها را بسازید. یک ساعت وقت بگذارید تا چیزهای بیشتری درباره‌ی تکنولوژی که با تمام قسمت‌های زندگی ما در تماس است یاد بگیرید. این روشی است که شما می‌توانید خودتان را با مهارت‌هایی که برای"
+      }
+    },
+    {
+      "id": 10,
+      "start": 38.18,
+      "end": 41.45,
+      "text": "That's how you can prepare yourself with the skills you need for your future.",
+      "translations": {
+        "fa": "قسمت‌های زندگی ما در تماس است یاد بگیرید. این روشی است که شما می‌توانید خودتان را با مهارت‌هایی که برای آینده‌تان نیاز دارید آماده کنید. و هم‌چنین کمک کنید که کشورمان را برای آینده آماده کنیم. آمریکاهمیشه"
+      }
+    },
+    {
+      "id": 11,
+      "start": 41.49,
+      "end": 46.92,
+      "text": "And that's how you can help prepare our country for the future as well.",
+      "translations": {
+        "fa": "آینده‌تان نیاز دارید آماده کنید. و هم‌چنین کمک کنید که کشورمان را برای آینده آماده کنیم. آمریکاهمیشه"
+      }
+    },
+    {
+      "id": 12,
+      "start": 46.96,
+      "end": 50.7,
+      "text": "America has always been a nation of tinkerers, builders, and inventors.",
+      "translations": {
+        "fa": "آینده‌تان نیاز دارید آماده کنید. و هم‌چنین کمک کنید که کشورمان را برای آینده آماده کنیم. آمریکاهمیشه کشوری متشکل از متفکرین، سازندگان، و مخترعین بوده. ما همه‌چیز جهان را برای جهان آورده‌ایم."
+      }
+    }
+  ]
+}

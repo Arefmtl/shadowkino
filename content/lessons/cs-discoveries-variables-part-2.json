@@ -1,0 +1,126 @@
+{
+  "id": "cs-discoveries-variables-part-2",
+  "youtubeId": "luR8Al5CjEw",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C2",
+  "durationSec": 202,
+  "title": "CS Discoveries: Variables Part 2",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "discoveries",
+    "variables",
+    "part"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 6.38,
+      "end": 15.14,
+      "text": "in the first variables video we learned how to create a variable assign data value and then use it in a program now",
+      "translations": {
+        "fa": "در ویدیوی اول متغیرها یاد گرفتیم که چطور یک متغیر ایجاد کنیم، یک مقدار به آن اختصاص بدهیم و از آن در یک برنامه استفاده کنیم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 15.18,
+      "end": 19.49,
+      "text": "let's add some complexity one of the most powerful things that you can do in",
+      "translations": {
+        "fa": "حالا بیایید یک مقدار پیچیدگی اضافه کنیم. یکی از قوی‌ترین کارهایی که می‌توانید"
+      }
+    },
+    {
+      "id": 3,
+      "start": 19.53,
+      "end": 25.96,
+      "text": "a programming language is use variables in expressions for example VAR new store",
+      "translations": {
+        "fa": "در یک زبان برنامه‌نویسی انجام بدهید، استفاده از متغیرها در عبارات است. برای مثال «VAR امتیاز جدید»،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 26,
+      "end": 34.88,
+      "text": "new score equals score plus 100 with this code we're creating a new variable called new score but we're not just",
+      "translations": {
+        "fa": "«امتیاز جدید برابر است با امتیاز به اضافه صد». با این کد، یک متغییر جدید به نام امتیاز جدید درست می‌کنیم،"
+      }
+    },
+    {
+      "id": 5,
+      "start": 34.92,
+      "end": 41.51,
+      "text": "assigning it a number like we have in the past to calculate the value of our new variable the computer must first",
+      "translations": {
+        "fa": "ولی مثل قبل به آن یک عدد اختصاص نمی‌دهیم. برای محاسبه مقدار متغیر جدیدمان، کامپیوتر اول باید مقدار متغیر امتیاز را از حافظه بازیابی کند"
+      }
+    },
+    {
+      "id": 6,
+      "start": 41.55,
+      "end": 46.28,
+      "text": "retrieve the value of the variable score from memory and then add a hundred to it",
+      "translations": {
+        "fa": "کامپیوتر اول باید مقدار متغیر امتیاز را از حافظه بازیابی کند و بعد صد را به آن اضافه کند."
+      }
+    },
+    {
+      "id": 7,
+      "start": 46.32,
+      "end": 52.07,
+      "text": "the resulting number is the value of new score what if we want to create a game",
+      "translations": {
+        "fa": "عدد به دست آمده، مقدار امتیاز جدید است. اگر بخواهیم بازی‌ای بسازیم"
+      }
+    },
+    {
+      "id": 8,
+      "start": 52.11,
+      "end": 59.99,
+      "text": "where we increase the user's current score by one point every time a coin is acquired we could do this by updating",
+      "translations": {
+        "fa": "که در آن امتیاز فعلی کاربر هر بار که سکه‌ای به دست میاورد، افزایش پیدا کند چی؟ می‌توانیم این کار را با بروزرسانی"
+      }
+    },
+    {
+      "id": 9,
+      "start": 60.03,
+      "end": 68.63,
+      "text": "the value stored inside the variable score based on its current value like this this line of code can be read as",
+      "translations": {
+        "fa": "مقادیر ذخیره شده داخل متغیر امتیاز بر اساس مقدار فعلیش انجام بدهیم. اینجوری. این خط کد را میشود اینطور خواند؛"
+      }
+    },
+    {
+      "id": 10,
+      "start": 68.67,
+      "end": 77.87,
+      "text": "score gets the current value of score plus one so if the current score is seven and the user requires a coin the",
+      "translations": {
+        "fa": "امتیاز مقدار فعلی امتیاز به اضافه یک را می‌گیرد. پس اگر امتیاز فعلی هفت باشد و کاربر یک سکه به دست بیاورد،"
+      }
+    },
+    {
+      "id": 11,
+      "start": 77.91,
+      "end": 82.01,
+      "text": "computer must retrieve the current value of the score which is seven add one to",
+      "translations": {
+        "fa": "کامپیوتر باید مقدار فعلی امتیاز که هفت است را بازیابی کند و یک را به آن اضافه کند"
+      }
+    },
+    {
+      "id": 12,
+      "start": 82.05,
+      "end": 86.72,
+      "text": "it making eight and then store the new value back into memory similarly in our",
+      "translations": {
+        "fa": "که هفت است را بازیابی کند و یک را به آن اضافه کند که می‌شود هشت، و بعد مقدار جدید را دوباره در حافظه ذخیره کند. به همین شکل اگر در بازی‌مان بازیکن کار بدی انجام دهد،"
+      }
+    }
+  ]
+}

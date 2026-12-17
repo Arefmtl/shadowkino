@@ -1,0 +1,126 @@
+{
+  "id": "the-hour-of-code-is-here",
+  "youtubeId": "FC5FbmsH4fw",
+  "targetLang": "en",
+  "category": "tech-coding",
+  "level": "A2",
+  "durationSec": 143,
+  "title": "The Hour of Code is Here",
+  "channel": "Code.org",
+  "tags": [
+    "stories",
+    "hour",
+    "code",
+    "here"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.9,
+      "end": 7.92,
+      "text": "Hi, I'm Leigha, and I'm Tanya, and we're lucky enough to be studying computer science.",
+      "translations": {
+        "fa": "سلام، من لیا هستم، من هم تانیا هستم، و ما از اینکه در حال تحصیل در رشته علوم کامپیوتر هستیم، خوشحالیم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.8,
+      "end": 11.36,
+      "text": "We think it's terrible that 90% of schools don't teach it.",
+      "translations": {
+        "fa": "به نظر ما، این خیلی بده که 90% از مدارس، این موضوع رو تدریس نمی کنن."
+      }
+    },
+    {
+      "id": 3,
+      "start": 11.4,
+      "end": 13.12,
+      "text": "They definitely didn't offer it at my high school.",
+      "translations": {
+        "fa": "لااقل تو دبیرستان ما که ارائه نشد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.5,
+      "end": 16.46,
+      "text": "So we're trying to make this video to show that anybody can learn.",
+      "translations": {
+        "fa": "پس هدف ما از درست کردن این فیلم، اینه که نشون بدیم هر کس می تونه یاد بگیره."
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.5,
+      "end": 18.96,
+      "text": "We want to get 10 million students to do the Hour of Code.",
+      "translations": {
+        "fa": "ما قصد داریم از 10 میلیون دانش آموز بخوایم که در «ساعت کد نویسی» شرکت کنن."
+      }
+    },
+    {
+      "id": 6,
+      "start": 19,
+      "end": 28.26,
+      "text": "Hour of Code (repeats) How do you get him to get to the sunflower?",
+      "translations": {
+        "fa": "«ساعت کد نویسی» (تکرار) چطوری ازش می خوای این کار بزرگ رو انجام بده؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 28.3,
+      "end": 29.96,
+      "text": "He needs to do some actions.",
+      "translations": {
+        "fa": "خوب باید یک کارایی انجام بده."
+      }
+    },
+    {
+      "id": 8,
+      "start": 30,
+      "end": 32.62,
+      "text": "I got it ... YAY! Oh!",
+      "translations": {
+        "fa": "حالا فهمیدم... عالیه! اوه! (می خندد)"
+      }
+    },
+    {
+      "id": 9,
+      "start": 33,
+      "end": 36.76,
+      "text": "And then we'll run it and see what happens Haha, that's amazing!",
+      "translations": {
+        "fa": "و بعد اجراش می کنیم، و نگاه می کنیم که چه اتفاقی می افته. هاها، شگفت انگیزه!"
+      }
+    },
+    {
+      "id": 10,
+      "start": 36.8,
+      "end": 38.96,
+      "text": "Yeah! There we go!",
+      "translations": {
+        "fa": "آره! درست انجامش دادیم!"
+      }
+    },
+    {
+      "id": 11,
+      "start": 39,
+      "end": 42.12,
+      "text": "That's pretty easy. -You just wrote your first program I wrote it? -Yeah!",
+      "translations": {
+        "fa": "خیلی آسونه. - تو الان اولین برنامه ات رو نوشتی. من نوشتم؟ - آره!"
+      }
+    },
+    {
+      "id": 12,
+      "start": 42.2,
+      "end": 45.06,
+      "text": "This is the code that you just wrote -Very awesome.",
+      "translations": {
+        "fa": "- این کد رو خیلی عالی نوشتی."
+      }
+    }
+  ]
+}

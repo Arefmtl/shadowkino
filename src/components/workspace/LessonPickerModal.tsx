@@ -6,9 +6,13 @@ import { useEffect, useMemo, useState } from "react";
 import { LessonThumbnail } from "@/components/ui/LessonThumbnail";
 import { LevelBadge } from "@/components/ui/LevelBadge";
 import {
+  CEFR_LEVELS,
+  type CefrLevel,
+  type DurationBucket,
   LESSON_CATEGORIES,
   type LessonCategory,
   type LessonSummary,
+  matchesDurationBucket,
 } from "@/core/types/lesson";
 import { cn } from "@/lib/cn";
 import { useFavorites } from "@/store/useFavorites";
@@ -45,6 +49,8 @@ export function LessonPickerModal({
   const [category, setCategory] = useState<
     LessonCategory | "all" | "custom" | "favorites"
   >("all");
+  const [levelFilter, setLevelFilter] = useState<CefrLevel | "all">("all");
+  const [durationFilter, setDurationFilter] = useState<DurationBucket>("all");
   const [search, setSearch] = useState("");
 
   useEffect(() => {
@@ -83,6 +89,8 @@ export function LessonPickerModal({
       ) {
         return false;
       }
+      if (levelFilter !== "all" && l.level !== levelFilter) return false;
+      if (!matchesDurationBucket(l.durationSec, durationFilter)) return false;
       if (!q) return true;
       return (
         l.title.toLowerCase().includes(q) ||
@@ -90,7 +98,7 @@ export function LessonPickerModal({
         l.tags.some((tag) => tag.toLowerCase().includes(q))
       );
     });
-  }, [lessons, category, favoriteIds, search]);
+  }, [lessons, category, levelFilter, durationFilter, favoriteIds, search]);
 
   if (!open) return null;
 
@@ -207,6 +215,50 @@ export function LessonPickerModal({
                 {tCat(cat)} ({categoryCounts.get(cat) ?? 0})
               </button>
             ))}
+          </div>
+
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
+            <button
+              type="button"
+              onClick={() => setLevelFilter("all")}
+              className={cn(
+                "min-h-[32px] shrink-0 rounded-lg px-2.5 py-1 text-[11px] font-bold transition-colors",
+                levelFilter === "all"
+                  ? "bg-accent-soft text-accent"
+                  : "border border-border bg-surface text-secondary hover:text-primary"
+              )}
+            >
+              {tLib("allLevels")}
+            </button>
+            {CEFR_LEVELS.map((lvl) => (
+              <button
+                key={lvl}
+                type="button"
+                onClick={() => setLevelFilter(lvl)}
+                className={cn(
+                  "min-h-[32px] shrink-0 rounded-lg px-2.5 py-1 font-en text-[11px] font-extrabold transition-colors",
+                  levelFilter === lvl
+                    ? "bg-accent-soft text-accent"
+                    : "border border-border bg-surface text-secondary hover:text-primary"
+                )}
+              >
+                {lvl}
+              </button>
+            ))}
+            <select
+              value={durationFilter}
+              onChange={(e) =>
+                setDurationFilter(e.target.value as DurationBucket)
+              }
+              aria-label={tLib("durationAll")}
+              className="min-h-[32px] shrink-0 rounded-lg border border-border bg-surface px-2 py-1 text-[11px] font-semibold text-primary focus:border-accent focus:outline-none"
+            >
+              <option value="all">{tLib("durationAll")}</option>
+              <option value="short">{tLib("durationShort")}</option>
+              <option value="medium">{tLib("durationMedium")}</option>
+              <option value="standard">{tLib("durationStandard")}</option>
+              <option value="long">{tLib("durationLong")}</option>
+            </select>
           </div>
         </div>
 

@@ -1,0 +1,126 @@
+{
+  "id": "csp-conditionals-pt-2a-if-statements",
+  "youtubeId": "0oG3Wck2fRU",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C2",
+  "durationSec": 108,
+  "title": "CSP: Conditionals pt 2A - if statements",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "conditionals",
+    "statements",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.43,
+      "end": 12.29,
+      "text": "our daily lives are filled with decisions big and small even simple choices like what to wear usually are",
+      "translations": {
+        "fa": "زندگی روزمره ما پر از تصمیمات کوچک و بزرگ است، حتی انتخاب‌های ساده‌ای مثل اینکه چه لباسی بپوشیم هم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 12.33,
+      "end": 16.7,
+      "text": "the result of complex considerations what's the weather going to be like what",
+      "translations": {
+        "fa": "معمولاً نتیجه‌ی ملاحظات پیچیده‌ هستند، مثلاً اینکه آب و هوا چطور خواهد بود،"
+      }
+    },
+    {
+      "id": 3,
+      "start": 16.74,
+      "end": 23.15,
+      "text": "will you be doing today do you feel like making an impression or keeping it casual but the world around us is",
+      "translations": {
+        "fa": "امروز قرار است چه کار کنید، می‌خواهید دیده شوید یا لباس عادی بپوشید. ولی دنیای اطراف ما دائماً در حال تغییر است،"
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.19,
+      "end": 29.36,
+      "text": "constantly changing so we want to adapt the choices we make to match the changing conditions what's true for",
+      "translations": {
+        "fa": "ولی دنیای اطراف ما دائماً در حال تغییر است، پس باید انتخاب‌هایمان را با شرایط متغیر، تطبیق دهیم."
+      }
+    },
+    {
+      "id": 5,
+      "start": 29.4,
+      "end": 35.78,
+      "text": "humans is also true for computer programs we don't want our programs to always run in the same way they should",
+      "translations": {
+        "fa": "آن چیزی که برای انسان‌ها صادق است، برای برنامه‌های کامپیوتری هم صادق است. ما نمی خواهیم برنامه‌های ما همیشه به یک شکل اجرا شوند."
+      }
+    },
+    {
+      "id": 6,
+      "start": 35.82,
+      "end": 43.34,
+      "text": "respond to changing conditions in the last video we learned how to use boolean expressions to establish whether",
+      "translations": {
+        "fa": "آنها باید به شرایط متغیر پاسخ دهند. در ویدیوی آخر یاد گرفتیم که چطور از عبارات بولین برای تعیین"
+      }
+    },
+    {
+      "id": 7,
+      "start": 43.38,
+      "end": 50.06,
+      "text": "something is true or false we can now add something called a conditional statement to help guide the computers",
+      "translations": {
+        "fa": "از عبارات بولین برای تعیین درست یا نادرست بودن چیزی استفاده کنیم. حالا می‌توانیم یک چیز جدید به اسم «دستور شرطی» اضافه کنیم"
+      }
+    },
+    {
+      "id": 8,
+      "start": 50.1,
+      "end": 55.1,
+      "text": "decisions based on that information the simplest conditional statement is an if",
+      "translations": {
+        "fa": "تا به هدایت کامپیوتر در تصمیم‌گیری بر اساس اطلاعات کمک کنیم. ساده‌ترین عبارت شرطی، عبارت «if» است"
+      }
+    },
+    {
+      "id": 9,
+      "start": 55.14,
+      "end": 60.53,
+      "text": "statement it says that if something is true the computer should run a specific",
+      "translations": {
+        "fa": "ساده‌ترین عبارت شرطی، عبارت «if» است که اگر چیزی درست باشد به کامپیوتر می‌گوید که باید یک بلوک کد خاص را اجرا کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 60.57,
+      "end": 65.42,
+      "text": "block of code let's say that you want to create a program that displays whether",
+      "translations": {
+        "fa": "به کامپیوتر می‌گوید که باید یک بلوک کد خاص را اجرا کند. فرض کنید می‌خواهید برنامه‌ای بنویسید که نشان دهد"
+      }
+    },
+    {
+      "id": 11,
+      "start": 65.46,
+      "end": 73.16,
+      "text": "or not you are old enough to see a pg-13 movie so the question we want the computer to evaluate is if age is",
+      "translations": {
+        "fa": "برنامه‌ای بنویسید که نشان دهد سن‌تان مناسب تماشای یک فیلم رده سنی بالای 13 سال هست یا نه. پس سوالی که می‌خواهیم کامپیوتر ارزیابیش کند این است که"
+      }
+    },
+    {
+      "id": 12,
+      "start": 73.2,
+      "end": 79.61,
+      "text": "greater than or equal to 13 the question or boolean expression goes next to the",
+      "translations": {
+        "fa": "آیا سن، بزرگتر یا مساوی با 13 هست یا نه. سوال یا عبارت بولین در کنار «if» قرار می‌گیرد."
+      }
+    }
+  ]
+}

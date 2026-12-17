@@ -1,0 +1,126 @@
+{
+  "id": "outbreak-simulator-introduction",
+  "youtubeId": "ZHA2_dOktVY",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 125,
+  "title": "Outbreak Simulator: Introduction",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "outbreak",
+    "simulator",
+    "introduction"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.5,
+      "end": 3.75,
+      "text": "Hi, my name is Helena, and I'm a public health scientist.",
+      "translations": {
+        "fa": "سلام اسم من هلناست ومن یک دانشمند سلامت عمومی هستم به این معنی که بررسی می کنم"
+      }
+    },
+    {
+      "id": 2,
+      "start": 4.09,
+      "end": 7.42,
+      "text": "This means I study how diseases spread in populations.",
+      "translations": {
+        "fa": "ومن یک دانشمند سلامت عمومی هستم به این معنی که بررسی می کنم چگونه بیماریها در جمعیت منتشر می شوند"
+      }
+    },
+    {
+      "id": 3,
+      "start": 8.13,
+      "end": 11.18,
+      "text": "What I love about public health is that it brings together",
+      "translations": {
+        "fa": "آنچه درباره سلامت عمومی دوست دارم این است که علاقه من به کامپیوتر و داده را"
+      }
+    },
+    {
+      "id": 4,
+      "start": 11.22,
+      "end": 17.18,
+      "text": "my love for computer science and data to make an impact on people in a positive way.",
+      "translations": {
+        "fa": "علاقه من به کامپیوتر و داده را ترکیب می کند تا تاثیری مثبت بر مردم بگذارد"
+      }
+    },
+    {
+      "id": 5,
+      "start": 18.35,
+      "end": 22.06,
+      "text": "Scientists use the power of computer science all the time.",
+      "translations": {
+        "fa": "دانشمندان از قدرت علوم کامپیوتری همیشه استفاده می کنند"
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.56,
+      "end": 27.06,
+      "text": "We use computer simulations to understand the spread of new viruses.",
+      "translations": {
+        "fa": "ما از شبیه سازی کامپیوتری برای درک گسترش ویروسهای جدید استفاده می کنیم"
+      }
+    },
+    {
+      "id": 7,
+      "start": 27.78,
+      "end": 32.4,
+      "text": "A simulation is a computer model of a process or a system.",
+      "translations": {
+        "fa": "شبیه سازی مدل کامپیوتری از یک فرایند یا سیستم است"
+      }
+    },
+    {
+      "id": 8,
+      "start": 32.99,
+      "end": 37.99,
+      "text": "Simulations are a great way to learn things that can be hard to observe in the real world.",
+      "translations": {
+        "fa": "شبیه سازی شیوه بسیار خوبی برای یادگیری چیزهاست که مشاهده آنها در جهان واقعی سخت است."
+      }
+    },
+    {
+      "id": 9,
+      "start": 38.66,
+      "end": 43.95,
+      "text": "They help scientists solve problems and test new ideas safely and efficiently.",
+      "translations": {
+        "fa": "آنها به دانشمندان کمک می کنند مشکلات را حل و ایده های جدید را به صورت امن و کارآمدی آزمایش کنند"
+      }
+    },
+    {
+      "id": 10,
+      "start": 45,
+      "end": 47.88,
+      "text": "This graph represents the amount of people infected.",
+      "translations": {
+        "fa": "این نمودار تعداد افراد مبتلا"
+      }
+    },
+    {
+      "id": 11,
+      "start": 48.3,
+      "end": 50.79,
+      "text": "In this case, we want to flatten the curve.",
+      "translations": {
+        "fa": "را نشان می دهد در این مورد ما می خواهیم منحنی را مسطح کنیم"
+      }
+    },
+    {
+      "id": 12,
+      "start": 51.38,
+      "end": 55.26,
+      "text": "Flattening the curve means that we slow the rate of people getting sick.",
+      "translations": {
+        "fa": "مسطح سازی منحنی به این معنی است که ما نرخ بیمار شدن افراد را کاهش می دهیم"
+      }
+    }
+  ]
+}

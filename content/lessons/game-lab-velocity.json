@@ -1,0 +1,126 @@
+{
+  "id": "game-lab-velocity",
+  "youtubeId": "zcP94yMYqrI",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "C1",
+  "durationSec": 162,
+  "title": "Game Lab: Velocity",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "game",
+    "velocity",
+    "codeorg"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.88,
+      "end": 11.1,
+      "text": "I'm originally from South Carolina and now I'm all the way over in California in",
+      "translations": {
+        "fa": "من اصالتاً اهل کارولینای جنوبی‌ام و حالا در کالیفرنیا،"
+      }
+    },
+    {
+      "id": 2,
+      "start": 11.14,
+      "end": 15.64,
+      "text": "Silicon Valley and here software is all about optimism.",
+      "translations": {
+        "fa": "در Silicon Valley ساکن هستم، و اینجا نگاه کاملاً خوش‌بینانه‌ای به نرم افزار وجود دارد."
+      }
+    },
+    {
+      "id": 3,
+      "start": 15.68,
+      "end": 23.98,
+      "text": "It's not just a means to an end, it's this thing that gives us hope to solve every problem that the world potentially has.",
+      "translations": {
+        "fa": "نرم افزار فقط وسیله‌ای برای رسیدن به هدف نیست، بلکه به ما امید می‌دهد تا هر مشکلی که به طور بالقوه در جهان هست را حل کنیم."
+      }
+    },
+    {
+      "id": 4,
+      "start": 25.1,
+      "end": 30.32,
+      "text": "Moving your sprites around the screen means using a very familiar pattern, the counter pattern.",
+      "translations": {
+        "fa": "حرکت دادن اسپرایت‌ها در صفحه به معنی استفاده از یک الگوی خیلی آشنا، یعنی «الگوی شمارنده‌»‌ ست."
+      }
+    },
+    {
+      "id": 5,
+      "start": 30.36,
+      "end": 32.85,
+      "text": "This pattern lets you add to the position or",
+      "translations": {
+        "fa": "این الگو اجازه می‌دهد به موقعیت یا چرخش اسپرایت‌"
+      }
+    },
+    {
+      "id": 6,
+      "start": 32.89,
+      "end": 39.64,
+      "text": "rotation of your sprite on each tick of the draw loop, so it looks like it's moving or rotating at different speeds.",
+      "translations": {
+        "fa": "این الگو اجازه می‌دهد به موقعیت یا چرخش اسپرایت‌ در هر دوره‌ی اجرای حلقه‌ی ترسیم اضافه کنید، تا به نظر برسد که با سرعت‌های مختلف در حال حرکت یا چرخش است."
+      }
+    },
+    {
+      "id": 7,
+      "start": 40.58,
+      "end": 42.44,
+      "text": "Here's an example you've seen before.",
+      "translations": {
+        "fa": "این نمونه‌ای‌ست که قبلاً دیدید."
+      }
+    },
+    {
+      "id": 8,
+      "start": 42.48,
+      "end": 48.4,
+      "text": "Using the counter pattern with sprite's 'X' property we can control the sprite's velocity.",
+      "translations": {
+        "fa": "با استفاده از الگوی شمارنده با ویژگی X اسپرایت می‌توانیم سرعت اسپرایت را کنترل کنیم؛"
+      }
+    },
+    {
+      "id": 9,
+      "start": 48.44,
+      "end": 52.36,
+      "text": "How fast it's moving in a particular direction.",
+      "translations": {
+        "fa": "که چقدر سریع می‌تواند در یک جهت خاص حرکت کند."
+      }
+    },
+    {
+      "id": 10,
+      "start": 53.74,
+      "end": 59.66,
+      "text": "If we add a larger amount to the 'X' position, the sprite looks like it's moving faster.",
+      "translations": {
+        "fa": "اگر مقدار بیشتری را به موقعیت X اضافه کنیم، اینطور به نظر می‌رسد که اسپرایت سریعتر حرکت می‌کند."
+      }
+    },
+    {
+      "id": 11,
+      "start": 61.12,
+      "end": 66.48,
+      "text": "Adding a smaller amount, makes the sprite look like it's moving more slowly.",
+      "translations": {
+        "fa": "با افزودن مقدار کمتر، سرعت حرکت اسپرایت کندتر به نظر می‌رسد."
+      }
+    },
+    {
+      "id": 12,
+      "start": 66.52,
+      "end": 70.86,
+      "text": "You've been using the counter pattern to control a sprite's velocity a lot.",
+      "translations": {
+        "fa": "شما بارها از الگوی شمارنده برای کنترل سرعت اسپرایت استفاده کردید"
+      }
+    }
+  ]
+}

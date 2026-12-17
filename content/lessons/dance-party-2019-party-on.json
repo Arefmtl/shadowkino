@@ -1,0 +1,108 @@
+{
+  "id": "dance-party-2019-party-on",
+  "youtubeId": "b-MXzZNhD0w",
+  "targetLang": "en",
+  "category": "daily-life",
+  "level": "B2",
+  "durationSec": 86,
+  "title": "Dance Party 2019 - Party On!",
+  "channel": "Code.org",
+  "tags": [
+    "daily-life",
+    "dance",
+    "party",
+    "2019"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 8.92,
+      "end": 13.54,
+      "text": "Congratulations! You've just learned the basics of computer science.",
+      "translations": {
+        "fa": "تبریک! الان دیگه مبانی علوم کامپیوتر رو یاد گرفتید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 13.74,
+      "end": 19.34,
+      "text": "Now you can use these blocks to create a dance party of your own design, to share with your friends.",
+      "translations": {
+        "fa": "حالا می‌تونید با این بلوک‌ها مهمونی رقص خودتون رو طراحی کنید و اون رو با دوستانتون به اشتراک بذارید."
+      }
+    },
+    {
+      "id": 3,
+      "start": 21.62,
+      "end": 26.18,
+      "text": "If you look in the toolbox, you'll find some brand new blocks you haven't seen before.",
+      "translations": {
+        "fa": "اگر به جعبه ابزار نگاه کنید، بلوک‌های کاملاً جدیدی رو می‌بینید که قبلاً ندیدید."
+      }
+    },
+    {
+      "id": 4,
+      "start": 27,
+      "end": 31.9,
+      "text": "For instance, you can use the Layout block to arrange dancers in different ways on the screen.",
+      "translations": {
+        "fa": "مثلاً می‌تونید با بلوک «چیدمان»، رقصندگان رو جاهای مختلفی بچینید."
+      }
+    },
+    {
+      "id": 5,
+      "start": 32.58,
+      "end": 37.02,
+      "text": "Have a look around, and try experimenting with these new blocks and features.",
+      "translations": {
+        "fa": "نگاهی به اطراف بندازید و این بلوک‌ها و قابلیت‌های جدید رو آزمایش کنید."
+      }
+    },
+    {
+      "id": 6,
+      "start": 42.72,
+      "end": 46.6,
+      "text": "Will you create a carefully choreographed dance to your favorite song?",
+      "translations": {
+        "fa": "آیا رقصی رو با آهنگ موردعلاقه‌تون به دقت طراحی می‌کنید؟"
+      }
+    },
+    {
+      "id": 7,
+      "start": 51.12,
+      "end": 53.96,
+      "text": "or a dance-off with your friends?",
+      "translations": {
+        "fa": "یا رقصی با دوستانتون؟"
+      }
+    },
+    {
+      "id": 8,
+      "start": 57.86,
+      "end": 60.74,
+      "text": "Or something else altogether?",
+      "translations": {
+        "fa": "یا کلاً چیز دیگه‌ای؟"
+      }
+    },
+    {
+      "id": 9,
+      "start": 67.36,
+      "end": 72.5,
+      "text": "At the end of the tutorial, you can share a link to your creation with your friends.",
+      "translations": {
+        "fa": "در پایان آموزش، می‌تونید لینک طراحی‌تون رو با دوستانتون به اشتراک بذارید."
+      }
+    },
+    {
+      "id": 10,
+      "start": 74.92,
+      "end": 79.37,
+      "text": "Stretch your imagination and just have fun!",
+      "translations": {
+        "fa": "تخیل‌تون رو به کار بگیرید و خوش بگذرونید!"
+      }
+    }
+  ]
+}

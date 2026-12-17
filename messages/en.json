@@ -59,7 +59,12 @@
     "emptySearch": "No lessons match your current filters.",
     "startPractice": "Open in workspace",
     "loadMore": "Load More Lessons ({remaining} remaining)",
-    "showingCount": "Showing {shown} of {total} lessons"
+    "showingCount": "Showing {shown} of {total} lessons",
+    "durationAll": "All Lengths",
+    "durationShort": "< 2 min",
+    "durationMedium": "2–5 min",
+    "durationStandard": "5–10 min",
+    "durationLong": "10+ min"
   },
   "about": {
     "badge": "Open-Source & Free (MIT License)",
@@ -159,7 +164,7 @@
   },
   "footer": {
     "openSource": "Open-source under the MIT License — your data stays in your browser.",
-    "version": "v1.0 (Open Source)",
+    "version": "v1.0.1 (Open Source)",
     "exploreTitle": "Explore",
     "projectTitle": "Project",
     "builtBy": "Designed & built by",
@@ -172,7 +177,9 @@
     "tech-coding": "Tech & Coding",
     "stories": "Stories & Biography",
     "daily-life": "Daily Life & Focus",
-    "music": "Music & Lyrics"
+    "music": "Music & Lyrics",
+    "movies-tv": "Movies & TV",
+    "interviews": "Interviews & Talks"
   },
   "lessonPicker": {
     "trigger": "Switch Video",

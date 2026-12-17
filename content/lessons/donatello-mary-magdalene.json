@@ -1,0 +1,126 @@
+{
+  "id": "donatello-mary-magdalene",
+  "youtubeId": "-UZuG3XpAd0",
+  "targetLang": "en",
+  "category": "science",
+  "level": "A2",
+  "durationSec": 246,
+  "title": "Donatello, Mary Magdalene",
+  "channel": "Khan Academy",
+  "tags": [
+    "science",
+    "donatello",
+    "mary",
+    "magdalene"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.91,
+      "end": 9.73,
+      "text": "We're in the museum of the Duomo in Florence and we're looking at a Donatello.",
+      "translations": {
+        "fa": "مرد: ما در موزه دوئه‌مو در شهر فلورانس هستیم. و به یکی از آثار دوناتلو نگاه می‌کنیم."
+      }
+    },
+    {
+      "id": 2,
+      "start": 9.77,
+      "end": 13.8,
+      "text": "It's not marble. It's not bronze. It's wood.",
+      "translations": {
+        "fa": "جنس این مجسمه مرمر یا برنز نیست، بلکه از چوب ساخته شده است."
+      }
+    },
+    {
+      "id": 3,
+      "start": 13.84,
+      "end": 15.81,
+      "text": "It looks so frail.",
+      "translations": {
+        "fa": "و بسیار شکننده به نظر می‌آد."
+      }
+    },
+    {
+      "id": 4,
+      "start": 15.85,
+      "end": 18.16,
+      "text": "It's a sculpture of Mary Magdalene.",
+      "translations": {
+        "fa": "مجسمه‌ای از مریم مجدلیه هست."
+      }
+    },
+    {
+      "id": 5,
+      "start": 18.2,
+      "end": 21.98,
+      "text": "It's a very difficult sculpture to look at because it's ugly.",
+      "translations": {
+        "fa": "زن: نگاه کردن به این مجسمه خیلی دشواره. چونکه زشت هست."
+      }
+    },
+    {
+      "id": 6,
+      "start": 22.02,
+      "end": 30.32,
+      "text": "Mary Magdalene is shown as a hermit with her hands about to be clasped in prayer and she's old and wrinkled.",
+      "translations": {
+        "fa": "مریم مجدلیه به صورت یک تارک دنیا نشون داده شده دست‌هاش درحالت دعاکردن در حال بسته‌شدن هستند و ظاهری پیر و پرچین و چرک داره."
+      }
+    },
+    {
+      "id": 7,
+      "start": 30.36,
+      "end": 32.8,
+      "text": "Her body is exposed to us.",
+      "translations": {
+        "fa": "بدنش در معرض نگاه ماست."
+      }
+    },
+    {
+      "id": 8,
+      "start": 32.84,
+      "end": 34.8,
+      "text": "She's got these muscular arms.",
+      "translations": {
+        "fa": "بازوهایی عضلانی داره."
+      }
+    },
+    {
+      "id": 9,
+      "start": 34.84,
+      "end": 41.02,
+      "text": "But thin also. The skin on her chest and neck, and her face look like the skin of an old woman.",
+      "translations": {
+        "fa": "مرد: و در عین حال نحیف. زن: پوست روی سینه و گردن، و صورتش بیشتر مانند پوست یک پیرزن هست."
+      }
+    },
+    {
+      "id": 10,
+      "start": 41.05,
+      "end": 42.34,
+      "text": "It's difficult to look at.",
+      "translations": {
+        "fa": "نگاه کردن به صورتش دشواره."
+      }
+    },
+    {
+      "id": 11,
+      "start": 42.38,
+      "end": 48.3,
+      "text": "I think it's difficult because there is a whole series of contrast that we're not used to being shown in sculpture.",
+      "translations": {
+        "fa": "مرد: فکر می‌کنم دلیل این دشواری این هست که ما مجموعه کاملی از کنتراست‌ها در اینجا داریم که معمولاً عادت نداریم در مجسمه‌سازی با آن مواجه شویم."
+      }
+    },
+    {
+      "id": 12,
+      "start": 48.34,
+      "end": 52.34,
+      "text": "You have a body that clearly was once very beautiful.",
+      "translations": {
+        "fa": "بدنی رو می‌بینیم که به وضوح زمانی بسیار زیبا بوده است."
+      }
+    }
+  ]
+}

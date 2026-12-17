@@ -5,7 +5,7 @@ import type { CefrLevel } from "@/core/types/lesson";
 import { cn } from "@/lib/cn";
 
 const LEVEL_STYLES: Record<CefrLevel, string> = {
-  A1: "bg-emerald-600 text-white border-emerald-300/60 shadow-sm shadow-emerald-950/20",
+  A1: "bg-teal-600 text-white border-teal-300/60 shadow-sm shadow-teal-950/20",
   A2: "bg-emerald-600 text-white border-emerald-300/60 shadow-sm shadow-emerald-950/20",
   B1: "bg-sky-600 text-white border-sky-300/60 shadow-sm shadow-sky-950/20",
   B2: "bg-violet-600 text-white border-violet-300/60 shadow-sm shadow-violet-950/20",

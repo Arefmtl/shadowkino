@@ -1,0 +1,90 @@
+{
+  "id": "teamwork-dealing-with-disagreements",
+  "youtubeId": "6GgrUeVT-xs",
+  "targetLang": "en",
+  "category": "career",
+  "level": "C1",
+  "durationSec": 80,
+  "title": "Teamwork - Dealing with Disagreements",
+  "channel": "Code.org",
+  "tags": [
+    "career",
+    "teamwork",
+    "dealing",
+    "disagreements"
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 7.08,
+      "text": "I think it's definitely okay to disagree with people that you're working with, in a respectable way of course!",
+      "translations": {
+        "fa": "به نظر من اصلاً اشکالی ندارد با همکارهایتان مخالفت کنید، البته به شیوه محترمانه! واقعاً مهم است که اختلاف‌نظر، آن هم اختلاف نظر خلاقانه داشته باشید."
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.32,
+      "end": 12.38,
+      "text": "It's really important to have disagreements, and have creative disagreements.",
+      "translations": {
+        "fa": "واقعاً مهم است که اختلاف‌نظر، آن هم اختلاف نظر خلاقانه داشته باشید. اختلاف‌نظر منجر به عرضه محصولات بهتر می‌شود."
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.44,
+      "end": 15.64,
+      "text": "As a result of disagreements, we put out better products.",
+      "translations": {
+        "fa": "اختلاف‌نظر منجر به عرضه محصولات بهتر می‌شود."
+      }
+    },
+    {
+      "id": 4,
+      "start": 15.86,
+      "end": 19.82,
+      "text": "When you're working on a team, there are 3 important things you wanna remember:",
+      "translations": {
+        "fa": "وقتی در قالب یک تیم کار می‌کنید، سه چیز مهم را باید به خاطر بسپرید: قدردانی، کنجکاوی و سازش."
+      }
+    },
+    {
+      "id": 5,
+      "start": 20.18,
+      "end": 23.22,
+      "text": "Appreciation, curiosity, compromise.",
+      "translations": {
+        "fa": "قدردانی، کنجکاوی و سازش."
+      }
+    },
+    {
+      "id": 6,
+      "start": 57.42,
+      "end": 62.1,
+      "text": "Everybody has something they can bring to your team, even if don't see it at first, it's there.",
+      "translations": {
+        "fa": "هر عضو تیم، چیزی برای عرضه دارد، حتی اگر در شروع کار آن را نبینید"
+      }
+    },
+    {
+      "id": 7,
+      "start": 62.54,
+      "end": 66.9,
+      "text": "You have to find it, because once you do, then the project is so much better,",
+      "translations": {
+        "fa": "باید آن را پیدا کنید، چون وقتی این کار را انجام دهید، پروژه‌تان بهتر پیش می‌رود"
+      }
+    },
+    {
+      "id": 8,
+      "start": 67.1,
+      "end": 70.05,
+      "text": "and everybody on the team is a lot happier.",
+      "translations": {
+        "fa": "و اعضای تیم خوشحال‌تر می‌شوند."
+      }
+    }
+  ]
+}
