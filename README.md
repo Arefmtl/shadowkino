@@ -8,6 +8,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8)
 ![Tests: Vitest](https://img.shields.io/badge/Tests-Vitest-6e9f18)
+[![GitHub stars](https://img.shields.io/github/stars/Arefmtl/shadowkino)](https://github.com/Arefmtl/shadowkino/stargazers)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
 ![ShadowKino Social Preview](./public/og-image.png)
 
@@ -17,10 +19,33 @@
 
 ---
 
+## Contents
+
+- [How Shadowing Works](#how-shadowing-works)
+- [Key Features](#key-features)
+- [Keyboard Shortcuts](#keyboard-shortcuts)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Adding or Expanding Curated Lessons](#adding-or-expanding-curated-lessons)
+- [Content Notice](#content-notice)
+- [Author](#author)
+- [License](#license)
+
+---
+
+## How Shadowing Works
+
+![The language shadowing learning loop — Watch, Listen, Type, Repeat, Review (illustration, not a screenshot)](./assets/shadowing-loop.webp)
+
+*Illustration of the shadowing loop: watch a real video, listen to the audio, type what you hear, repeat it out loud, and review your mistakes — every lesson in ShadowKino follows this cycle.*
+
+---
+
 ## Key Features
 
 ### 1. Real Audio-Synced Catalog + On-Demand Loading
-- **68 curated bilingual lessons** across **7 categories** (`ted-talks`, `career`, `science`, `tech-coding`, `stories`, `daily-life`, `music`). The catalog is currently weighted toward `tech-coding` (46) and `stories` (12), and covers CEFR levels **A2–B2** — more categories and levels are welcome contributions.
+- **146 curated bilingual lessons** across **9 categories** (`tech-coding`, `daily-life`, `movies-tv`, `career`, `music`, `science`, `interviews`, `ted-talks`, `stories`). The catalog is currently weighted toward `tech-coding` (52), `daily-life` (47), and `movies-tv` (22), and covers CEFR levels **A1–C2** — more categories and levels are welcome contributions.
 - Color-coded CEFR difficulty badges (`A1`–`C2`) with localized difficulty labels across cards, pickers, workspaces, and progress dashboards.
 - Lightweight summary index (`content/lessons-index.json`) paired with on-demand segment loading via `GET /api/lessons/[id]`.
 - Smart YouTube player cueing that starts right at the first spoken line (skipping silent intros/title cards) and enforces segment boundaries cleanly.
@@ -149,6 +174,9 @@ shadowkino/
     │   ├── subtitles/           # Client-side SRT/VTT decoder, cleaner & YouTube ID parser
     │   ├── typing-engine/       # Pure state engine (Type, Fill, Arrange, Write, WPM)
     │   └── types/               # Zod schemas (Lesson, Segment, CEFR, DisplayMode)
+    ├── i18n/                    # Locale routing & message loading (`next-intl`)
+    ├── lib/                     # Shared helpers
+    ├── proxy.ts                 # Locale-aware routing middleware
     └── store/                   # Dexie v2 schema, Zustand preferences, JSON backup
 ```
 
@@ -183,6 +211,8 @@ Lesson JSON files contain verbatim timed captions from publicly available videos
 ## Author
 
 Designed and built by **Abolfazl Javadinia** — frontend engineer focused on Next.js, TypeScript, and AI-powered interfaces. See the in-app Developer page (`/en/developer`, `/fa/developer`), [GitHub](https://github.com/MrJs6781), or [LinkedIn](https://www.linkedin.com/in/abolfazl-javadineya).
+
+This fork, ShadowKino, is maintained by **Ali Kazemi** ([@Arefmtl](https://github.com/Arefmtl)).
 
 ---
 
